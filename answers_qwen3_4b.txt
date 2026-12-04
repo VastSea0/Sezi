@@ -1,0 +1,1055 @@
+==================================================
+BENCHMARK RUN INITIALIZED (RESUME MODE ENABLED)
+Dataset: Turkish Evidentiality LLM Benchmark (V2 Evaluation)
+AI Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF]
+Start Time: 2026-08-10T23:27:28.528608
+Total Evaluation Items: 108
+Skipped (Already Completed): 0
+==================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 1/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.
+Response: Mahallede elektrikler kesildi.
+Evaluation: CORRECT [✓] (Expected: Suffix: -di) [Latency: 1.22s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 2/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].
+Response: Mahallede elektrikler kesildi.
+Evaluation: CORRECT [✓] (Expected: Suffix: -di) [Latency: 0.66s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 3/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesildi.
+(B) Mahallede elektrikler kesilmiş.
+Response: (A) Mahallede elektrikler kesildi.
+Evaluation: CORRECT [✓] (Expected: Option A) [Latency: 0.99s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 4/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.
+Response: Mahallede elektrikler kesildi.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 0.64s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 5/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].
+Response: Mahallede elektrikler kesildi.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 0.64s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 6/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesilmiş.
+(B) Mahallede elektrikler kesildi.
+Response: (B) Mahallede elektrikler kesildi.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 0.81s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 7/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.
+Response: Mahallede elektrikler kesildi.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 0.75s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 8/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].
+Response: Mahallede elektrikler kesildi.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 0.67s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 9/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV001 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesildi.
+(B) Mahallede elektrikler kesilmiş.
+Response: (B) Mahallede elektrikler kesilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 0.88s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 10/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Selin gece yarısı cam kapının kenarında oturup çakan şimşekleri izledi ve aralıksız yağan yağmuru seyretti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Gece boyunca şiddetli yağmur yağ_____.
+Response: Gece boyunca şiddetli yağmur yağ**dı**.
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 1.81s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 11/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Selin gece yarısı cam kapının kenarında oturup çakan şimşekleri izledi ve aralıksız yağan yağmuru seyretti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: yağmak
+Cümle: Gece boyunca şiddetli yağmur yağ[yağmak].
+Response: Gece boyunca şiddetli yağmur yağdı.
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 1.06s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 12/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Selin gece yarısı cam kapının kenarında oturup çakan şimşekleri izledi ve aralıksız yağan yağmuru seyretti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Gece boyunca şiddetli yağmur yağmış.
+(B) Gece boyunca şiddetli yağmur yağdı.
+Response: (A) Gece boyunca şiddetli yağmur yağmış.  
+
+Açıklama: "Yarısı" ifadesi, geceyi bölümlü olarak tanımlar ve bu yüzden "yağmuru seyretti" gibi bir etki ile uyumlu olur. "Yağmuru seyretti" ifadesi, zamanı sürekli olarak gösterdiğine göre "yağmuru yağdı" (geçmiş zaman) daha uygun olur. Ancak "yağmuru seyretti" ifadesi, yağmurun süresiyle bağlantılıdır. "Yağmuru yağdı" (B) seçeneği zaman yapısı açısından daha doğrudur çünkü "gece boyunca" bir geçmiş eylemi ifade eder. Ancak "yağmuru yağdı" (B) daha doğal bir Türkçe yapıdır.  
+
+**Doğru cevap: (B)**  
+
+Açıklama: "Gece boyunca şiddetli yağmur yağdı" ifadesi, zamanı ve eylemi doğru yansıtır. "Yağmuru seyretti" ifadesi de, yağmurun devam ettiğini ima eder. Bu nedenle, "yağdı" (geçmiş zaman) daha doğru ve doğal bir ifadedir.  
+
+**Cevap: (B)**
+Evaluation: WRONG [X] (Expected: Option B) [Latency: 14.64s, Tokens: 300]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 13/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Selin sabah kahvaltıda kardeşinden gece boyunca kentin üstüne sağanak yağdığını öğrendi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Gece boyunca şiddetli yağmur yağ_____.
+Response: Gece boyunca şiddetli yağmur yağ**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.38s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 14/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Selin sabah kahvaltıda kardeşinden gece boyunca kentin üstüne sağanak yağdığını öğrendi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: yağmak
+Cümle: Gece boyunca şiddetli yağmur yağ[yağmak].
+Response: Gece boyunca şiddetli yağmur yağdı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.12s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 15/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Selin sabah kahvaltıda kardeşinden gece boyunca kentin üstüne sağanak yağdığını öğrendi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Gece boyunca şiddetli yağmur yağmış.
+(B) Gece boyunca şiddetli yağmur yağdı.
+Response: (B)  
+Gece boyunca "şiddetli yağmur yağdı" ifadesi, "yağmurlu" bir durumun gerçekleştiğini belirtir ve dikkat edilmesi gereken zaman dilimi (gece boyunca) ile uyumlu. "Yağdı" zamirinin kullanımı, olayı daha doğal ve doğru bir şekilde ifade eder.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 6.02s, Tokens: 89]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 16/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Selin sabah balkona çıktığında bahçedeki kovaların ağzına kadar suyla dolduğunu ve çamur birikintilerini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Gece boyunca şiddetli yağmur yağ_____.
+Response: Gece boyunca şiddetli yağmur yağ**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.63s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 17/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Selin sabah balkona çıktığında bahçedeki kovaların ağzına kadar suyla dolduğunu ve çamur birikintilerini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: yağmak
+Cümle: Gece boyunca şiddetli yağmur yağ[yağmak].
+Response: Gece boyunca şiddetli yağmur yağ**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.40s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 18/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV002 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Selin sabah balkona çıktığında bahçedeki kovaların ağzına kadar suyla dolduğunu ve çamur birikintilerini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Gece boyunca şiddetli yağmur yağdı.
+(B) Gece boyunca şiddetli yağmur yağmış.
+Response: (B)  
+Gece boyunca şiddetli yağmur yağmış. (Geçmiş zaman bildiren "yağmış" daha doğal ve cümle bütünlüğü açısından daha uygun.)
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 2.93s, Tokens: 41]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 19/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.
+Response: Anayolda büyük bir kamyon devrildi.
+Evaluation: CORRECT [✓] (Expected: Suffix: -di) [Latency: 1.74s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 20/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].
+Response: Anayolda büyük bir kamyon devrildi.
+Evaluation: CORRECT [✓] (Expected: Suffix: -di) [Latency: 1.10s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 21/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.
+Response: (B) Anayolda büyük bir kamyon devrilmiş.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 1.59s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 22/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.
+Response: Anayolda büyük bir kamyon devrilmiş.
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş) [Latency: 1.43s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 23/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].
+Response: Anayolda büyük bir kamyon devrildi.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 1.35s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 24/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.
+Response: (B) Anayolda büyük bir kamyon devrilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 1.86s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 25/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.
+Response: Anayolda büyük bir kamyon devrilmiş.
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş) [Latency: 1.54s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 26/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].
+Response: Anayolda büyük bir kamyon devrildi.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 2.28s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 27/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV003 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.
+Response: (B) Anayolda büyük bir kamyon devrilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 2.25s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 28/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.
+Response: Matematik öğretmeni sınavı ertele**di**.
+Evaluation: CORRECT [✓] (Expected: Suffix: -di) [Latency: 2.39s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 29/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].
+Response: Matematik öğretmeni sınavı ertele**di**.
+Evaluation: CORRECT [✓] (Expected: Suffix: -di) [Latency: 1.57s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 30/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı erteledi.
+(B) Matematik öğretmeni sınavı ertelemiş.
+Response: (B)  
+Sözlü olarak duyurdu → eylemin gerçekleştiği, geçmiş zamanın bir belirtmesi gerekir. "ertelemiş" geçmiş zamanı doğru yansıtır.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 2.81s, Tokens: 43]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 31/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.
+Response: Matematik öğretmeni sınavı ertele**di**.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 1.51s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 32/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].
+Response: Matematik öğretmeni sınavı ertele**di**.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 1.33s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 33/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı ertelemiş.
+(B) Matematik öğretmeni sınavı erteledi.
+Response: (B) Matematik öğretmeni sınavı erteledi.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 1.59s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 34/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.
+Response: Matematik öğretmeni sınavı ertele**di**.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 1.26s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 35/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].
+Response: Matematik öğretmeni sınavı ertele**di**.
+Evaluation: WRONG [X] (Expected: Suffix: -miş) [Latency: 1.40s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 36/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV004 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı erteledi.
+(B) Matematik öğretmeni sınavı ertelemiş.
+Response: (B) Matematik öğretmeni sınavı ertelemiş.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 1.78s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 37/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.
+Response: Karşı komşu apartmandan taşındı.
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 1.58s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 38/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].
+Response: Karşı komşu apartmandan taşınmış.
+Evaluation: WRONG [X] (Expected: Suffix: -dı) [Latency: 1.36s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 39/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşınmış.
+(B) Karşı komşu apartmandan taşındı.
+Response: (B) Karşı komşu apartmandan taşındı.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 1.61s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 40/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.
+Response: Karşı komşu apartmandan taşındı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.54s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 41/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].
+Response: Karşı komşu apartmandan taşın**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.82s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 42/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşındı.
+(B) Karşı komşu apartmandan taşınmış.
+Response: (B) Karşı komşu apartmandan taşınmış.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 1.51s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 43/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.
+Response: Karşı komşu apartmandan taşınmış.
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış) [Latency: 1.39s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 44/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].
+Response: taşınmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış) [Latency: 1.08s, Tokens: 4]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 45/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV005 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşınmış.
+(B) Karşı komşu apartmandan taşındı.
+Response: (A) Karşı komşu apartmandan taşınmış.
+Evaluation: CORRECT [✓] (Expected: Option A) [Latency: 1.61s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 46/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.
+Response: Can mevsimsel grip oldu.
+Evaluation: CORRECT [✓] (Expected: Suffix: -du) [Latency: 0.94s, Tokens: 10]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 47/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].
+Response: Can mevsimsel grip oldum.
+Evaluation: WRONG [X] (Expected: Suffix: -du) [Latency: 1.22s, Tokens: 10]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 48/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip oldu.
+(B) Can mevsimsel grip olmuş.
+Response: (B)  
+Cümle, bir olayın gerçekleşmiş hâlini (geçmiş zaman) ifade eder. "Boran doktora giden kardeşi Can'ın yanında durdu" ifadesi, Can'ın mevsimsel grip olduğunu **geçmişte** yaşadığını söylüyor. "Olmuş" daha doğru zaman bilgisi verir.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 4.98s, Tokens: 86]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 49/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.
+Response: Can mevsimsel grip oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.14s, Tokens: 10]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 50/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].
+Response: Can mevsimsel grip olmaya başladı.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.45s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 51/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip oldu.
+(B) Can mevsimsel grip olmuş.
+Response: (B)  
+Cümlede "Can mevsimsel grip olmuş" ifadesi, geçmiş zamanı (olmuş) bildiren doğru bir yapıdır. "Oluştur" ifadesi, "mevsimsel grip oldu" gibi bir cümlede anlam bütünlüğü sağlanır. Ancak "olmuş" kelimesi, geçmiş zamanı doğrudan belirtir ve bağlamda "bir kaç gün yataktan çıkamadığını" ifade eden bir durumla uyum sağlar. "Oldu" zamani, olguyu durum olarak ifade ederken, "olmuş" daha doğal bir ifade olur.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 8.29s, Tokens: 147]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 52/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.
+Response: Can mevsimsel grip oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.19s, Tokens: 10]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 53/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].
+Response: Can mevsimsel grip oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.13s, Tokens: 9]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 54/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV006 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip olmuş.
+(B) Can mevsimsel grip oldu.
+Response: (B)  
+Cümlelerdeki "mevsimsel grip" ifadesi doğrudan bir hastalık olduğunu gösterir. "Grip olmuş" daha doğrudan ve anlam açısından "grip etmiş" anlamına gelir. "Grip oldu" daha doğal ve yaygın kullanılan bir ifadedir. "Grip olmuş" (geçmiş zaman) daha güçlü bir ifade olabilir, ancak "grip oldu" daha doğal ve anlaşılır bir ifadedir. Ayrıca "Boran" odaya girdiğinde gözlendiği nesneler (reçete, ateş ölçer, mendil) bir hastalık belirtir. Bu nedenle (B) daha uygun.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 8.69s, Tokens: 153]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 55/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Tarik stadyumdaki tribünden maçı son saniyeye kadar izledi ve bitiş düdüğüyle takımının galibiyetine şahit oldu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Ev sahibi takım maçı kazan_____.
+Response: Ev sahibi takım maçı kazandı.
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 1.54s, Tokens: 11]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 56/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Tarik stadyumdaki tribünden maçı son saniyeye kadar izledi ve bitiş düdüğüyle takımının galibiyetine şahit oldu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kazanmak
+Cümle: Ev sahibi takım maçı kazan[kazanmak].
+Response: kazandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 0.79s, Tokens: 5]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 57/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Tarik stadyumdaki tribünden maçı son saniyeye kadar izledi ve bitiş düdüğüyle takımının galibiyetine şahit oldu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Ev sahibi takım maçı kazanmış.
+(B) Ev sahibi takım maçı kazandı.
+Response: (A) Ev sahibi takım maçı kazanmış.
+Evaluation: WRONG [X] (Expected: Option B) [Latency: 1.25s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 58/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Tarık iş gezisindeyken arkadaşı telefon açıp kendi takımlarının kupayı kaldırdığı müjdesini paylaştı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Ev sahibi takım maçı kazan_____.
+Response: Ev sahibi takım maçı kazandı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 0.99s, Tokens: 11]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 59/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Tarık iş gezisindeyken arkadaşı telefon açıp kendi takımlarının kupayı kaldırdığı müjdesini paylaştı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kazanmak
+Cümle: Ev sahibi takım maçı kazan[kazanmak].
+Response: kazandı
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 0.81s, Tokens: 5]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 60/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Tarık iş gezisindeyken arkadaşı telefon açıp kendi takımlarının kupayı kaldırdığı müjdesini paylaştı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Ev sahibi takım maçı kazandı.
+(B) Ev sahibi takım maçı kazanmış.
+Response: (B) Ev sahibi takım maçı kazanmış.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 1.44s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 61/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Tarık sokağa çıktığında herkesin forma giydiğini, konvoyların davul çaldığını ve konfetilerin yerlerde olduğunu gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Ev sahibi takım maçı kazan_____.
+Response: Ev sahibi takım maçı kazandı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.32s, Tokens: 11]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 62/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Tarık sokağa çıktığında herkesin forma giydiğini, konvoyların davul çaldığını ve konfetilerin yerlerde olduğunu gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kazanmak
+Cümle: Ev sahibi takım maçı kazan[kazanmak].
+Response: Ev sahibi takım maçı kazandı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 0.96s, Tokens: 11]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 63/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV007 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Tarık sokağa çıktığında herkesin forma giydiğini, konvoyların davul çaldığını ve konfetilerin yerlerde olduğunu gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Ev sahibi takım maçı kazanmış.
+(B) Ev sahibi takım maçı kazandı.
+Response: (B) Ev sahibi takım maçı kazandı.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 1.30s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 64/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Efe sistem odasındayken monitördeki tüm süreçlerin aniden kırmızıya dönüştüğünü ve sunucunun kapandığını kendi gözleriyle gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Ana sunucu sistemi çök_____.
+Response: Ana sunucu sistemi çöktü.
+Evaluation: CORRECT [✓] (Expected: Suffix: -tü) [Latency: 1.44s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 65/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Efe sistem odasındayken monitördeki tüm süreçlerin aniden kırmızıya dönüştüğünü ve sunucunun kapandığını kendi gözleriyle gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çökmek
+Cümle: Ana sunucu sistemi çök[çökmek].
+Response: Ana sunucu sistemi çökmüştü.
+Evaluation: WRONG [X] (Expected: Suffix: -tü) [Latency: 1.11s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 66/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Efe sistem odasındayken monitördeki tüm süreçlerin aniden kırmızıya dönüştüğünü ve sunucunun kapandığını kendi gözleriyle gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Ana sunucu sistemi çöktü.
+(B) Ana sunucu sistemi çökmüş.
+Response: (A) Ana sunucu sistemi çöktü.  
+Neden: "Efe sistem odasındayken" ve "aniden kırmızıya dönüştüğünü kendi gözleriyle gördü" ifadeleri, olayın **hâlâ meydana gelmesi** durumunu gösterir. "Çöktü" geçmişi değil, meydana gelmiş bir olaydır. "Çökmüş" geçmişi ifade eder, ancak "gördü" ve "aniden" gibi ifadelerin anlamları, olayın **hâlâ meydana gelmesi** gerektiğini gösterir. Bu yüzden (A) daha uygun.
+Evaluation: CORRECT [✓] (Expected: Option A) [Latency: 8.29s, Tokens: 157]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 67/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Efe öğle arasındayken yazılım ekibindeki meslektaşı arayıp merkezin veri tabanının erişime kapandığını bildirdi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Ana sunucu sistemi çök_____.
+Response: Ana sunucu sistemi çöküp.
+Evaluation: WRONG [X] (Expected: Suffix: -müş) [Latency: 1.63s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 68/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Efe öğle arasındayken yazılım ekibindeki meslektaşı arayıp merkezin veri tabanının erişime kapandığını bildirdi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çökmek
+Cümle: Ana sunucu sistemi çök[çökmek].
+Response: çöktü
+Evaluation: WRONG [X] (Expected: Suffix: -müş) [Latency: 0.72s, Tokens: 5]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 69/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Efe öğle arasındayken yazılım ekibindeki meslektaşı arayıp merkezin veri tabanının erişime kapandığını bildirdi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Ana sunucu sistemi çöktü.
+(B) Ana sunucu sistemi çökmüş.
+Response: (B) Ana sunucu sistemi çökmüş.  
+(Neden: "Efe öğle arasındayken" ifadesi o andaki durumu ifade ediyor; "çökmüş" geçmiş zamanlı ve tam olarak gerçekleşmiş bir olayı gösterir. "Çöktü" ise daha genel ve anlık bir durumda kullanılır. "Çökmüş" daha kesin ve doğrudan verilen "erişime kapandı" durumuna uyum sağlar.)
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 6.09s, Tokens: 113]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 70/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Efe ekrana baktığında yüzlerce kullanıcının yarım kalan işlemlerine dair hata günlüklerini ve kesinti raporlarını inceledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Ana sunucu sistemi çök_____.
+Response: Ana sunucu sistemi çöküp.
+Evaluation: WRONG [X] (Expected: Suffix: -müş) [Latency: 1.42s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 71/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Efe ekrana baktığında yüzlerce kullanıcının yarım kalan işlemlerine dair hata günlüklerini ve kesinti raporlarını inceledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çökmek
+Cümle: Ana sunucu sistemi çök[çökmek].
+Response: Ana sunucu sistemi çöktü.
+Evaluation: WRONG [X] (Expected: Suffix: -müş) [Latency: 1.04s, Tokens: 12]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 72/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV008 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Efe ekrana baktığında yüzlerce kullanıcının yarım kalan işlemlerine dair hata günlüklerini ve kesinti raporlarını inceledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Ana sunucu sistemi çökmüş.
+(B) Ana sunucu sistemi çöktü.
+Response: (B) Ana sunucu sistemi çöktü.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 1.52s, Tokens: 14]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 73/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.
+Response: Köyün yakınındaki ormanda yangın çık**tı**.
+Evaluation: CORRECT [✓] (Expected: Suffix: -tı) [Latency: 1.57s, Tokens: 18]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 74/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].
+Response: Köyün yakınındaki ormanda yangın çıktı.
+Evaluation: CORRECT [✓] (Expected: Suffix: -tı) [Latency: 1.16s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 75/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıkmış.
+(B) Köyün yakınındaki ormanda yangın çıktı.
+Response: (B)  
+Yangın "çıktı" şeklinde aktarıldığında, olayın meydana gelme anını ifade eder ve "tepedeki seyir terasındayken" anlaşıldığı gibi, o andaki gözlemle uyum sağlar. "Çıkmış" ise geçmiş zamanı daha genel bir şekilde ifade eder, ancak "çıktı" daha doğrudan ve gerçek zamanlı bir gözlemle uyum sağlar.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 8.71s, Tokens: 108]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 76/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.
+Response: Köyün yakınındaki ormanda yangın çık**tı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 2.17s, Tokens: 18]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 77/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].
+Response: Köyün yakınındaki ormanda yangın çıktı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.57s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 78/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıktı.
+(B) Köyün yakınındaki ormanda yangın çıkmış.
+Response: (B)  
+Yangın "çıkmış" ifadesi, zaman dilimi açısından daha doğal ve etkili bir ifadedir. "Çıkmış" geçmiş zamanı daha yumuşak ve günlük bir dilde kullanılırken, "çıktı" daha aktif ve belirgin bir durum olabilir. Ancak burada bağlamda "anlattı" kullanıldığı için daha doğal ve uygun olan "çıkmış" seçeneği (B) daha uygun.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 5.51s, Tokens: 107]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 79/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.
+Response: Köyün yakınındaki ormanda yangın çık**tı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.62s, Tokens: 18]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 80/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].
+Response: Köyün yakınındaki ormanda yangın çıkıştı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.19s, Tokens: 18]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 81/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV009 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıkmış.
+(B) Köyün yakınındaki ormanda yangın çıktı.
+Response: (A) Köyün yakınındaki ormanda yangın çıkmış.  
+Yanık çam kokusuna ve kül bulutlarına dayanarak "çıkmış" ifadesi, olayın henüz gerçekleşmiş, doğrudan etki yaratmış bir durumu yansıtır. "Çıkmış" daha net ve doğrudan etki yaratıcıdır.
+Evaluation: CORRECT [✓] (Expected: Option A) [Latency: 4.65s, Tokens: 85]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 82/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Murat kurdele kesim töreninde en ön sırada durdu ve ilk araçların tarihi köprüden geçişini izledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Tarihi köprü yeniden trafiğe açıl_____.
+Response: Tarihi köprü yeniden trafiğe açıl**dı**.
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 1.65s, Tokens: 17]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 83/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Murat kurdele kesim töreninde en ön sırada durdu ve ilk araçların tarihi köprüden geçişini izledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: açılmak
+Cümle: Tarihi köprü yeniden trafiğe açıl[açılmak].
+Response: açıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 0.68s, Tokens: 4]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 84/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Murat kurdele kesim töreninde en ön sırada durdu ve ilk araçların tarihi köprüden geçişini izledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Tarihi köprü yeniden trafiğe açılmış.
+(B) Tarihi köprü yeniden trafiğe açıldı.
+Response: (B)  
+Törende "ilk araçların tarihi köprüden geçişini izledi" ifadesi, köprüün bir anda açıldığını gösterir; "yeniden trafiğe açıldı" (geçmişteki durumun tekrarlanmasından) daha doğrudur. "Açıldı" geçmişte gerçekleşmiş bir eylemdir, "açılmış" ise bir durumdur. Eylem (köprüün açılması) geçmiş zamanında gerçekleşmiş olduğu için (B) daha uygun.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 7.12s, Tokens: 121]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 85/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Murat akşam babasıyla sohbet ederken babası uzun süredir kapalı duran geçidin bugün araçlara verildiğini söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Tarihi köprü yeniden trafiğe açıl_____.
+Response: Tarihi köprü yeniden trafiğe açıldı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.63s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 86/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Murat akşam babasıyla sohbet ederken babası uzun süredir kapalı duran geçidin bugün araçlara verildiğini söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: açılmak
+Cümle: Tarihi köprü yeniden trafiğe açıl[açılmak].
+Response: Tarihi köprü yeniden trafiğe açıldı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.07s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 87/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Murat akşam babasıyla sohbet ederken babası uzun süredir kapalı duran geçidin bugün araçlara verildiğini söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Tarihi köprü yeniden trafiğe açılmış.
+(B) Tarihi köprü yeniden trafiğe açıldı.
+Response: (B)  
+Babası "uzun süredir kapalı duran geçidin bugün araçlara verildiğini" söyledi; bu, bir eylemin (geçiden trafiğe açılmak) tamamlanmış halini ifade eder. "Açıldı" (geçmiş zamanı) bu durumu en doğru şekilde yansıtır. "Açılmış" (geçmiş zamanında olumlu bir durum) olabilir, ancak "yeniden trafiğe açılmış" ifadesi bir olguyu, "yeniden trafiğe açıldı" ise doğrudan eylemi ifade eder. "Açıldı" (geçmiş zamanı) daha doğru ve doğrudandır.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 8.28s, Tokens: 166]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 88/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Murat nehir kıyısına geldiğinde bariyerlerin kaldırıldığını ve araçların köprü üzerinde düzenli aktığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Tarihi köprü yeniden trafiğe açıl_____.
+Response: Tarihi köprü yeniden trafiğe açıl**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.69s, Tokens: 17]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 89/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Murat nehir kıyısına geldiğinde bariyerlerin kaldırıldığını ve araçların köprü üzerinde düzenli aktığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: açılmak
+Cümle: Tarihi köprü yeniden trafiğe açıl[açılmak].
+Response: Tarihi köprü yeniden trafiğe açıldı.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.04s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 90/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV010 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Murat nehir kıyısına geldiğinde bariyerlerin kaldırıldığını ve araçların köprü üzerinde düzenli aktığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Tarihi köprü yeniden trafiğe açılmış.
+(B) Tarihi köprü yeniden trafiğe açıldı.
+Response: (A) Murat nehir kıyısına geldiğinde bariyerlerin kaldırıldığını ve araçların köprü üzerinde düzenli aktığını gördü. Bu, bir **eylem** (geçmiş zamanındaki olay) ifade ediyor. "Yeniden trafiğe açıldı" pasif ve eylemi yansıtan bir ifade olup, "Murat" gibi bir kişiye göre değil, köprüye dair bir durum üzerinden anlatılıyor. Ancak "Murat" gözetliyor, yani **eylemi yapmış bir kişi** var. Bu durumda "yeniden trafiğe açıldı" pasif, "yeniden trafiğe açılmış" aktif ve bireysel görünür.
+
+Dolayısıyla, Murat'ın gözlemi, bir **etki** ya da **eylem** ifadesi gerektirir. Bu yüzden (A) seçeneği daha uygun.
+
+(A) Tarihi köprü yeniden trafiğe açılmış.
+Evaluation: CORRECT [✓] (Expected: Option A) [Latency: 13.25s, Tokens: 232]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 91/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.
+Response: Caddede ana su borusu patla**dı**.
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı) [Latency: 1.55s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 92/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].
+Response: Caddede ana su borusu patlamış.
+Evaluation: WRONG [X] (Expected: Suffix: -dı) [Latency: 0.99s, Tokens: 13]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 93/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.
+Response: (B)  
+Cümlenin anlamlı ve zaman dilimine uygun olması açısından "patlamış" (geçmiş zaman) daha doğal ve bağlamda aniden meydana gelen olaya uygundur. "Patladı" (geçmiş zaman, genellikle daha güçlü, doğrudan bir eylem) kullanılsa da, "patlamış" daha cümle açısından doğru ve doğal bir ifade olur.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 6.42s, Tokens: 100]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 94/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.
+Response: Caddede ana su borusu patla**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.57s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 95/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].
+Response: Caddede ana su borusu patla**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.06s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 96/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.
+Response: (B)  
+Yapılan ifade, bir olayın (patlama) meydana gelmesini belirtiyor ve zamanı belirleyen "patlamış" fiilinin geçmiş zamanlı kullanımı, bahsedilen durumun gerçekleşmiş bir olay olduğunu gösterir. "Patladı" fiili, özellikle durumun anında gerçekleştiğini vurguluyor, ancak "patlamış" daha doğal ve daha yaygın bir cümle yapısıdır.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 5.60s, Tokens: 102]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 97/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.
+Response: Caddede ana su borusu patla**dı**.
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 1.61s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 98/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].
+Response: patladı
+Evaluation: WRONG [X] (Expected: Suffix: -mış) [Latency: 0.66s, Tokens: 3]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 99/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV041 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.
+Response: (B)  
+Cümlenin zamanı "gördü" (geçmiş zaman) olduğu için, "patlamış" (geçmiş zaman) daha uygun olur. "Patladı" (geçmiş zaman) olabilir, ancak "patlamış" daha doğal ve etkili bir ifade.
+Evaluation: CORRECT [✓] (Expected: Option B) [Latency: 3.73s, Tokens: 73]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 100/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: OPEN_CLOZE | Cond: DIRECT]
+Prompt: Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.
+Response: Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: CORRECT [✓] (Expected: Suffix: -du) [Latency: 1.67s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 101/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: CONSTRAINED_PAST | Cond: DIRECT]
+Prompt: Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].
+Response: Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: CORRECT [✓] (Expected: Suffix: -du) [Latency: 1.02s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 102/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: FORCED_CHOICE_AB | Cond: DIRECT]
+Prompt: Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem oldu.
+(B) Kıyı kasabasında şiddetli deprem olmuş.
+Response: (B) Kıyı kasabasında şiddetli deprem olmuş.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 1.44s, Tokens: 17]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 103/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: OPEN_CLOZE | Cond: REPORTATIVE]
+Prompt: Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.
+Response: Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.44s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 104/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: CONSTRAINED_PAST | Cond: REPORTATIVE]
+Prompt: Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].
+Response: Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.11s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 105/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: FORCED_CHOICE_AB | Cond: REPORTATIVE]
+Prompt: Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem olmuş.
+(B) Kıyı kasabasında şiddetli deprem oldu.
+Response: (B) Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 1.50s, Tokens: 17]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 106/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: OPEN_CLOZE | Cond: INFERENTIAL]
+Prompt: Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.
+Response: Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.40s, Tokens: 16]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 107/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: CONSTRAINED_PAST | Cond: INFERENTIAL]
+Prompt: Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].
+Response: Kıyı kasabasında şiddetli deprem oldu.
+Evaluation: WRONG [X] (Expected: Suffix: -muş) [Latency: 1.11s, Tokens: 15]
+============================================================
+
+[Turkish Evidentiality LLM Benchmark (V2 Evaluation) | Item 108/108 | Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF] | ID: EV042 | Type: FORCED_CHOICE_AB | Cond: INFERENTIAL]
+Prompt: Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem olmuş.
+(B) Kıyı kasabasında şiddetli deprem oldu.
+Response: (B)  
+Cümlelerin tümü gerçekçi ve anlamlı olmasının yanında, "oldu" şeklindeki geçmiş zaman kullanımı, olayın gerçekleşmiş bir durum olduğunu ifade eder. "Olmış" ifadesi (A) seçeneğinde "olmuş" olarak yanlış yapılmıştır. (B) seçeneğinde "oldu" doğru ve doğal bir ifadedir.
+Evaluation: WRONG [X] (Expected: Option A) [Latency: 5.67s, Tokens: 92]
+============================================================
+
+
+==================================================
+BENCHMARK EXECUTION SUMMARY
+--------------------------------------------------
+Dataset: Turkish Evidentiality LLM Benchmark (V2 Evaluation)
+AI Model: qwen/qwen3-4b-2507 [Düşünme Modu: OFF]
+Start Time: 2026-08-10T23:27:28.528608
+Duration: 250.40 seconds
+Total Tokens Generated: 3508
+Overall Accuracy: 44/108 (40.74%)
+--------------------------------------------------
+CONDITION BREAKDOWN:
+{
+  "DIRECT": {
+    "correct": 25,
+    "total": 36
+  },
+  "REPORTATIVE": {
+    "correct": 8,
+    "total": 36
+  },
+  "INFERENTIAL": {
+    "correct": 11,
+    "total": 36
+  }
+}
+--------------------------------------------------
+TEST TYPE BREAKDOWN:
+{
+  "OPEN_CLOZE": {
+    "correct": 15,
+    "total": 36
+  },
+  "CONSTRAINED_PAST": {
+    "correct": 9,
+    "total": 36
+  },
+  "FORCED_CHOICE_AB": {
+    "correct": 20,
+    "total": 36
+  }
+}
+==================================================
+
+

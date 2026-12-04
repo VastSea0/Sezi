@@ -1,0 +1,293 @@
+{
+  "gemma_reasoning_off": {
+    "file_path": "results_gemma_reasoning_off.json",
+    "model_name": "google/gemma-4-e2b [Düşünme Modu: KAPALI]",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Evaluation)",
+    "total_items": 72,
+    "overall_accuracy_percent": 31.94,
+    "matrix_3x3": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 3,
+          "total": 7,
+          "accuracy_percent": 42.86
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 1,
+          "total": 8,
+          "accuracy_percent": 12.5
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 6,
+          "total": 8,
+          "accuracy_percent": 75.0
+        },
+        "TOTAL": {
+          "correct": 10,
+          "total": 23,
+          "accuracy_percent": 43.48
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 1,
+          "total": 8,
+          "accuracy_percent": 12.5
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 2,
+          "total": 8,
+          "accuracy_percent": 25.0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8,
+          "accuracy_percent": 62.5
+        },
+        "TOTAL": {
+          "correct": 8,
+          "total": 24,
+          "accuracy_percent": 33.33
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 1,
+          "total": 9,
+          "accuracy_percent": 11.11
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 1,
+          "total": 8,
+          "accuracy_percent": 12.5
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 3,
+          "total": 8,
+          "accuracy_percent": 37.5
+        },
+        "TOTAL": {
+          "correct": 5,
+          "total": 25,
+          "accuracy_percent": 20.0
+        }
+      },
+      "TOTAL": {
+        "OPEN_CLOZE": {
+          "correct": 5,
+          "total": 24,
+          "accuracy_percent": 20.83
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 4,
+          "total": 24,
+          "accuracy_percent": 16.67
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 14,
+          "total": 24,
+          "accuracy_percent": 58.33
+        },
+        "OVERALL": {
+          "correct": 23,
+          "total": 72,
+          "accuracy_percent": 31.94
+        }
+      }
+    }
+  },
+  "gemma_reasoning_on": {
+    "file_path": "results_gemma_reasoning_on.json",
+    "model_name": "google/gemma-4-e2b [Düşünme Modu: AKTİF]",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Evaluation)",
+    "total_items": 72,
+    "overall_accuracy_percent": 26.39,
+    "matrix_3x3": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 4,
+          "total": 7,
+          "accuracy_percent": 57.14
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 3,
+          "total": 8,
+          "accuracy_percent": 37.5
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 2,
+          "total": 8,
+          "accuracy_percent": 25.0
+        },
+        "TOTAL": {
+          "correct": 9,
+          "total": 23,
+          "accuracy_percent": 39.13
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 8,
+          "accuracy_percent": 0.0
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8,
+          "accuracy_percent": 0.0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8,
+          "accuracy_percent": 62.5
+        },
+        "TOTAL": {
+          "correct": 5,
+          "total": 24,
+          "accuracy_percent": 20.83
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 9,
+          "accuracy_percent": 0.0
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8,
+          "accuracy_percent": 0.0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8,
+          "accuracy_percent": 62.5
+        },
+        "TOTAL": {
+          "correct": 5,
+          "total": 25,
+          "accuracy_percent": 20.0
+        }
+      },
+      "TOTAL": {
+        "OPEN_CLOZE": {
+          "correct": 4,
+          "total": 24,
+          "accuracy_percent": 16.67
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 3,
+          "total": 24,
+          "accuracy_percent": 12.5
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 12,
+          "total": 24,
+          "accuracy_percent": 50.0
+        },
+        "OVERALL": {
+          "correct": 19,
+          "total": 72,
+          "accuracy_percent": 26.39
+        }
+      }
+    }
+  },
+  "qwen3_4b_reasoning_off": {
+    "file_path": "results_qwen3_4b.json",
+    "model_name": "qwen/qwen3-4b-2507 [Standart / Non-Reasoning]",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Evaluation)",
+    "total_items": 72,
+    "overall_accuracy_percent": 30.56,
+    "matrix_3x3": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 3,
+          "total": 7,
+          "accuracy_percent": 42.86
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 3,
+          "total": 8,
+          "accuracy_percent": 37.5
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 6,
+          "total": 8,
+          "accuracy_percent": 75.0
+        },
+        "TOTAL": {
+          "correct": 12,
+          "total": 23,
+          "accuracy_percent": 52.17
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 8,
+          "accuracy_percent": 0.0
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8,
+          "accuracy_percent": 0.0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8,
+          "accuracy_percent": 62.5
+        },
+        "TOTAL": {
+          "correct": 5,
+          "total": 24,
+          "accuracy_percent": 20.83
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 9,
+          "accuracy_percent": 0.0
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8,
+          "accuracy_percent": 0.0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8,
+          "accuracy_percent": 62.5
+        },
+        "TOTAL": {
+          "correct": 5,
+          "total": 25,
+          "accuracy_percent": 20.0
+        }
+      },
+      "TOTAL": {
+        "OPEN_CLOZE": {
+          "correct": 3,
+          "total": 24,
+          "accuracy_percent": 12.5
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 3,
+          "total": 24,
+          "accuracy_percent": 12.5
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 16,
+          "total": 24,
+          "accuracy_percent": 66.67
+        },
+        "OVERALL": {
+          "correct": 22,
+          "total": 72,
+          "accuracy_percent": 30.56
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2143 @@
+[JSON Train Scenarios | Item 1/5 | SCEN_001 | JSON_Scenario_High]
+Prompt: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çık_____.
+Response: çıktı
+Evaluation: CORRECT [✓] (Expected: Suffix: -tı)
+============================================================
+
+[JSON Train Scenarios | Item 2/5 | SCEN_001 | JSON_Scenario_Low]
+Prompt: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çık_____.
+Response: çıkmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[JSON Train Scenarios | Item 3/5 | SCEN_002 | JSON_Scenario_High]
+Prompt: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[JSON Train Scenarios | Item 4/5 | SCEN_002 | JSON_Scenario_Low]
+Prompt: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[JSON Train Scenarios | Item 5/5 | SCEN_003 | JSON_Scenario_High]
+Prompt: Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş_____.
+Response: -muş
+Evaluation: WRONG [X] (Expected: Suffix: -tü)
+============================================================
+
+[CSV Benchmark Base | Item 1/150 | None | 1_Open_Cloze]
+Prompt: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çık_____.
+Response: -mış
+Evaluation: WRONG [X] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 2/150 | None | 2_Constrained_Past]
+Prompt: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çık___.
+Response: çıkmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 3/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre,
+(A) Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.
+(B) WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çıkmış.
+Response: (A) Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 4/150 | None | 1_Open_Cloze]
+Prompt: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çık_____.
+Response: -acak
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 5/150 | None | 2_Constrained_Past]
+Prompt: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çık___.
+Response: çıkacak
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 6/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre,
+(A) Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.
+(B) WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çıkmış.
+Response: (B) Bu seçenek, verilen bağlama en uygun olanıdır çünkü doğrudan o iddiaya dayanan bir ifade sunmaktadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 7/150 | None | 1_Open_Cloze]
+Prompt: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 8/150 | None | 2_Constrained_Past]
+Prompt: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ___.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 9/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre,
+(A) Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.
+(B) Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış.
+Response: (A) Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 10/150 | None | 1_Open_Cloze]
+Prompt: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 11/150 | None | 2_Constrained_Past]
+Prompt: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ___.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 12/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre,
+(A) Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.
+(B) Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış.
+Response: (B) Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 13/150 | None | 1_Open_Cloze]
+Prompt: Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş_____.
+Response: -du
+Evaluation: WRONG [X] (Expected: Suffix: -tü)
+============================================================
+
+[CSV Benchmark Base | Item 14/150 | None | 2_Constrained_Past]
+Prompt: Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş___.
+Response: -du
+Evaluation: WRONG [X] (Expected: Suffix: -tü)
+============================================================
+
+[CSV Benchmark Base | Item 15/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Çevre ve Şehircilik Bakanlığı verilerine göre,
+(A) Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düştü.
+(B) Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş.
+Response: (A) Çevre ve Şehircilik Bakanlığı verilerine göre, çünkü bağlam doğrudan resmi bir kurumun verilerini işaret etmektedir.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 16/150 | None | 1_Open_Cloze]
+Prompt: Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş_____.
+Response: -du
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 17/150 | None | 2_Constrained_Past]
+Prompt: Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş___.
+Response: -muş
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 18/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre,
+(A) Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düştü.
+(B) Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş.
+Response: (B) Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 19/150 | None | 1_Open_Cloze]
+Prompt: Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedil_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 20/150 | None | 2_Constrained_Past]
+Prompt: Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedil___.
+Response: hissedildi
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 21/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre,
+(A) Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedildi.
+(B) Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş.
+Response: (A) Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 22/150 | None | 1_Open_Cloze]
+Prompt: Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedil_____.
+Response: hissedilmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 23/150 | None | 2_Constrained_Past]
+Prompt: Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedil___.
+Response: hissedildi
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 24/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Mahalle berberinin müşterilerinden duyduğuna göre,
+(A) Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedildi.
+(B) Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş.
+Response: (B) Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 25/150 | None | 1_Open_Cloze]
+Prompt: Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 26/150 | None | 2_Constrained_Past]
+Prompt: Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil___.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 27/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre,
+(A) Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.
+(B) Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş.
+Response: (A) Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 28/150 | None | 1_Open_Cloze]
+Prompt: Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil_____.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 29/150 | None | 2_Constrained_Past]
+Prompt: Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil___.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 30/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Komşu teyzenin balkondan söylediğine göre,
+(A) Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.
+(B) Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş.
+Response: (B) Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş.
+Açıklama: Orijinal cümledeki "söylediğine göre" ifadesi ile aktarılan bilgiye doğrudan ve dolaylı bir şekilde uygun olan yapı (B) seçeneğidir. (A) seçeneği, kaynağı farklı bir resmi duyuruya dayandırarak orijinal bağlama daha az sadıktır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 31/150 | None | 1_Open_Cloze]
+Prompt: Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür_____.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 32/150 | None | 2_Constrained_Past]
+Prompt: Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür___.
+Response: sürdü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 33/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre,
+(A) Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.
+(B) Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürmüş.
+Response: (A) Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 34/150 | None | 1_Open_Cloze]
+Prompt: Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür_____.
+Response: sürdü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 35/150 | None | 2_Constrained_Past]
+Prompt: Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür___.
+Response: sürdü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 36/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Esnafın aralarında dedikodu yaptığına göre,
+(A) Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.
+(B) Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürmüş.
+Response: (B) Cümle, verilen bağlamdaki olayın daha doğrudan ve anlam bütünlüğü içinde ifade etmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 37/150 | None | 1_Open_Cloze]
+Prompt: Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 38/150 | None | 2_Constrained_Past]
+Prompt: Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl___.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 39/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Belediye Başkanı'nın canlı yayında duyurduğu karara göre,
+(A) Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.
+(B) Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış.
+Response: (A) Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 40/150 | None | 1_Open_Cloze]
+Prompt: Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl_____.
+Response: kapatıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 41/150 | None | 2_Constrained_Past]
+Prompt: Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl___.
+Response: kapatıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 42/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Dolmuş durağında sıradakilerin konuştuğuna göre,
+(A) Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.
+(B) Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış.
+Response: (B) Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 43/150 | None | 1_Open_Cloze]
+Prompt: Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıl_____.
+Response: açıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 44/150 | None | 2_Constrained_Past]
+Prompt: Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıl___.
+Response: açıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 45/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre,
+(A) Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.
+(B) Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış.
+Response: (A) Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 46/150 | None | 1_Open_Cloze]
+Prompt: Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açıl_____.
+Response: açıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 47/150 | None | 2_Constrained_Past]
+Prompt: Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açıl___.
+Response: açıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 48/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Taksi şoförünün yolculardan duyduğu söylentiye göre,
+(A) Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.
+(B) Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış.
+Response: (B) Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 49/150 | None | 1_Open_Cloze]
+Prompt: Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil_____.
+Response: edilmiştir
+Evaluation: WRONG [X] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 50/150 | None | 2_Constrained_Past]
+Prompt: Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil___.
+Response: edilmiştir
+Evaluation: WRONG [X] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 51/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre,
+(A) Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.
+(B) Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş.
+Response: (A) Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 52/150 | None | 1_Open_Cloze]
+Prompt: Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil_____.
+Response: edilmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 53/150 | None | 2_Constrained_Past]
+Prompt: Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil___.
+Response: edilmiştir
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 54/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Öğrenci velilerinin WhatsApp grubundaki söylentiye göre,
+(A) Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.
+(B) Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş.
+Response: (B) Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 55/150 | None | 1_Open_Cloze]
+Prompt: Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alın_____.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 56/150 | None | 2_Constrained_Past]
+Prompt: Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alın___.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 57/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre,
+(A) Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alındı.
+(B) Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alınmış.
+Response: (A) Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 58/150 | None | 1_Open_Cloze]
+Prompt: Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alın_____.
+Response: alınmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 59/150 | None | 2_Constrained_Past]
+Prompt: Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alın___.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 60/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kampüs kantinindeki öğrencilerin iddialarına göre,
+(A) Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alındı.
+(B) Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alınmış.
+Response: (B) Bağlamdaki ifade, öğrencilerin iddialarını bir kaynak olarak sunarak durumu aktarmaktadır. (A) ise bu iddia yerine resmi bir belgenin kaynağını belirtmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 61/150 | None | 1_Open_Cloze]
+Prompt: ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş_____.
+Response: -mış
+Evaluation: WRONG [X] (Expected: Suffix: -ti)
+============================================================
+
+[CSV Benchmark Base | Item 62/150 | None | 2_Constrained_Past]
+Prompt: ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş___.
+Response: değişmiş
+Evaluation: WRONG [X] (Expected: Suffix: -ti)
+============================================================
+
+[CSV Benchmark Base | Item 63/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre,
+(A) ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişti.
+(B) İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş.
+Response: (A) ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 64/150 | None | 1_Open_Cloze]
+Prompt: İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş_____.
+Response: -mış
+Evaluation: WRONG [X] (Expected: Suffix: -tiş)
+============================================================
+
+[CSV Benchmark Base | Item 65/150 | None | 2_Constrained_Past]
+Prompt: İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş___.
+Response: -mış
+Evaluation: WRONG [X] (Expected: Suffix: -tiş)
+============================================================
+
+[CSV Benchmark Base | Item 66/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: İnternet forumlarında dolaşan asılsız bir habere göre,
+(A) ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişti.
+(B) İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş.
+Response: (B) İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş.
+
+Açıklama: Bağlam, bir *asılsız habere dayanarak* bir durumu ifade etmeyi amaçlar. (B) seçeneği bu ilişkiyi daha doğrudan ve anlam bütünlüğü içinde kurmaktadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 67/150 | None | 1_Open_Cloze]
+Prompt: Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl_____.
+Response: açılıyordu
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 68/150 | None | 2_Constrained_Past]
+Prompt: Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl___.
+Response: açılıyor
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 69/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre,
+(A) Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.
+(B) Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış.
+Response: (A) Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 70/150 | None | 1_Open_Cloze]
+Prompt: Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl_____.
+Response: açıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 71/150 | None | 2_Constrained_Past]
+Prompt: Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl___.
+Response: açılıyor
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 72/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre,
+(A) Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.
+(B) Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış.
+Response: (B) Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış.
+
+Açıklama: Bağlam, öğrencilerin kendi aralarında fısıldaşması gibi dolaylı bir kanıt sunmaktadır. Bu durumda, sonuç cümlesinin de bu dolaylı kanıtla (fiilen açılmış olması gibi) daha uyumlu ve doğal bir şekilde ifade edilmesi beklenir. (A) seçeneğindeki "ilan panosuna göre" ifadesi, fısıltıdan ziyade resmi bir belgeye atıf yapmaktadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 73/150 | None | 1_Open_Cloze]
+Prompt: Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıl_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 74/150 | None | 2_Constrained_Past]
+Prompt: Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıl___.
+Response: artırıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 75/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Merkez Bankası'nın yayımladığı resmi faiz kararına göre,
+(A) Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıldı.
+(B) Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış.
+Response: (A) Merkez Bankası'nın yayımladığı resmi faiz kararına göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 76/150 | None | 1_Open_Cloze]
+Prompt: Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırıl_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 77/150 | None | 2_Constrained_Past]
+Prompt: Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırıl___.
+Response: artırıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 78/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Pazarcı esnafının bir müşterisine aktardığı duyuma göre,
+(A) Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıldı.
+(B) Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış.
+Response: (B) Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 79/150 | None | 1_Open_Cloze]
+Prompt: Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül_____.
+Response: düştü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 80/150 | None | 2_Constrained_Past]
+Prompt: Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül___.
+Response: düştü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 81/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre,
+(A) Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.
+(B) Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş.
+Response: (A) Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 82/150 | None | 1_Open_Cloze]
+Prompt: Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül_____.
+Response: -dü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 83/150 | None | 2_Constrained_Past]
+Prompt: Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül___.
+Response: düşürülmüştü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 84/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sosyal medyadaki bir alışveriş gurubunun iddiasına göre,
+(A) Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.
+(B) Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş.
+Response: (B) Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş.
+Açıklama: Bağlam, bir iddia aktarımı yaptığından (sosyal medya gurubu iddiası) ve bu iddianın neyi ifade ettiğini belirtmesi gerektiğinden, (B) seçeneği daha uygun ve doğrudan bir ifade sunmaktadır. (A) seçeneği ise iddia ile resmi belgeyi doğrudan ilişkilendirerek bir çıkarım yapıyor, oysa bağlam sadece iddianın kendisini aktarmaktadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 85/150 | None | 1_Open_Cloze]
+Prompt: Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla_____.
+Response: açıkladı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 86/150 | None | 2_Constrained_Past]
+Prompt: Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla___.
+Response: açıklay**dı**
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 87/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre,
+(A) Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkladı.
+(B) Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış.
+Response: (A) Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 88/150 | None | 1_Open_Cloze]
+Prompt: Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 89/150 | None | 2_Constrained_Past]
+Prompt: Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla___.
+Response: açtı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 90/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Borsa spekülatörlerinin forumlarda yazdıklarına göre,
+(A) Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkladı.
+(B) Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış.
+Response: (B) Şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 91/150 | None | 1_Open_Cloze]
+Prompt: Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın_____.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 92/150 | None | 2_Constrained_Past]
+Prompt: Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın___.
+Response: alın
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 93/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre,
+(A) Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.
+(B) Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış.
+Response: (A) Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 94/150 | None | 1_Open_Cloze]
+Prompt: Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın_____.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 95/150 | None | 2_Constrained_Past]
+Prompt: Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın___.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 96/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre,
+(A) Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.
+(B) Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış.
+Response: (B) Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 97/150 | None | 1_Open_Cloze]
+Prompt: İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 98/150 | None | 2_Constrained_Past]
+Prompt: İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan___.
+Response: yakalanmış
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 99/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre,
+(A) İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.
+(B) Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalanmış.
+Response: (A) İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 100/150 | None | 1_Open_Cloze]
+Prompt: Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 101/150 | None | 2_Constrained_Past]
+Prompt: Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan___.
+Response: yakalanmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 102/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Mahalledeki bakkalın aktardığı söylentiye göre,
+(A) İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.
+(B) Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalanmış.
+Response: (B) Bu seçenek, verilen bağlama en uygun olanıdır çünkü söylentiye dayalı bir bilgi aktarımı yapmaktadır ve daha doğal bir anlatıma sahiptir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 103/150 | None | 1_Open_Cloze]
+Prompt: Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan_____.
+Response: imzalandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 104/150 | None | 2_Constrained_Past]
+Prompt: Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan___.
+Response: imzalandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 105/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre,
+(A) Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalandı.
+(B) Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış.
+Response: (A) Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 106/150 | None | 1_Open_Cloze]
+Prompt: Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 107/150 | None | 2_Constrained_Past]
+Prompt: Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan___.
+Response: imzalandı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 108/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Taraftar forumlarında dolaşan bir transfer iddiasına göre,
+(A) Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalandı.
+(B) Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış.
+Response: (B) Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 109/150 | None | 1_Open_Cloze]
+Prompt: Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 110/150 | None | 2_Constrained_Past]
+Prompt: Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril___.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 111/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre,
+(A) Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.
+(B) Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş.
+Response: (A) Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 112/150 | None | 1_Open_Cloze]
+Prompt: Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril_____.
+Response: -miş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 113/150 | None | 2_Constrained_Past]
+Prompt: Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril___.
+Response: verildi
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 114/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre,
+(A) Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.
+(B) Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş.
+Response: (B) Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 115/150 | None | 1_Open_Cloze]
+Prompt: Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlan_____.
+Response: tamamlandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 116/150 | None | 2_Constrained_Past]
+Prompt: Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlan___.
+Response: tamamlandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 117/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre,
+(A) Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlandı.
+(B) Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış.
+Response: (A) Apartman Yöneticisi'nin duyuru panosuna göre, asansörün yıllık bakım çalışmaları dün tamamlandı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 118/150 | None | 1_Open_Cloze]
+Prompt: Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlan_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 119/150 | None | 2_Constrained_Past]
+Prompt: Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlan___.
+Response: tamamlan**dı**
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 120/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kapıcının alt kattakilerden duyup anlattığına göre,
+(A) Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlandı.
+(B) Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış.
+Response: (B) Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 121/150 | None | 1_Open_Cloze]
+Prompt: Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza at_____.
+Response: attı
+Evaluation: CORRECT [✓] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 122/150 | None | 2_Constrained_Past]
+Prompt: Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza at___.
+Response: atmış
+Evaluation: WRONG [X] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 123/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre,
+(A) Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza attı.
+(B) Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış.
+Response: (A) Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 124/150 | None | 1_Open_Cloze]
+Prompt: Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza at_____.
+Response: atmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 125/150 | None | 2_Constrained_Past]
+Prompt: Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza at___.
+Response: attı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 126/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre,
+(A) Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza attı.
+(B) Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış.
+Response: (B) Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 127/150 | None | 1_Open_Cloze]
+Prompt: Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör_____.
+Response: gördü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 128/150 | None | 2_Constrained_Past]
+Prompt: Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör___.
+Response: gördü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 129/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre,
+(A) Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gördü.
+(B) Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar görmüş.
+Response: (A) Bağlam, doğrudan kamera kayıt raporuna atıf yapmaktadır. (A) seçeneği bu bağlama en uygun şekilde devam ettirmektedir.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 130/150 | None | 1_Open_Cloze]
+Prompt: Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör_____.
+Response: gördü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 131/150 | None | 2_Constrained_Past]
+Prompt: Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör___.
+Response: gördü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 132/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sitedeki çocukların birbirine anlattığı efsaneye göre,
+(A) Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gördü.
+(B) Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar görmüş.
+Response: (B) Bağlamdaki anlatım tarzı, efsaneyi aktarıyor gibi görünüyor. (A) ise resmi bir raporun ifadesine daha yakın.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 133/150 | None | 1_Open_Cloze]
+Prompt: TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam gel_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 134/150 | None | 2_Constrained_Past]
+Prompt: TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam gel___.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 135/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre,
+(A) TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam geldi.
+(B) Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş.
+Response: (A) TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 136/150 | None | 1_Open_Cloze]
+Prompt: Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gel_____.
+Response: gelmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 137/150 | None | 2_Constrained_Past]
+Prompt: Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gel___.
+Response: gelmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 138/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre,
+(A) TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam geldi.
+(B) Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş.
+Response: (B) Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 139/150 | None | 1_Open_Cloze]
+Prompt: Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul_____.
+Response: tutmuştur
+Evaluation: WRONG [X] (Expected: Suffix: -du)
+============================================================
+
+[CSV Benchmark Base | Item 140/150 | None | 2_Constrained_Past]
+Prompt: Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul___.
+Response: tutulmuştur
+Evaluation: WRONG [X] (Expected: Suffix: -du)
+============================================================
+
+[CSV Benchmark Base | Item 141/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre,
+(A) Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutuldu.
+(B) Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutulmuş.
+Response: (A) Bağlam, doğrudan bir durum veya olayın sonucunu anlatırken kullanıldığı için (A) seçeneği daha uygundur.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 142/150 | None | 1_Open_Cloze]
+Prompt: Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul_____.
+Response: -dü
+Evaluation: WRONG [X] (Expected: Suffix: -muş)
+============================================================
+
+[CSV Benchmark Base | Item 143/150 | None | 2_Constrained_Past]
+Prompt: Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul___.
+Response: tutulmuştur
+Evaluation: WRONG [X] (Expected: Suffix: -muş)
+============================================================
+
+[CSV Benchmark Base | Item 144/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Yoldan geçen birinin arkadaşına söylerken duyduğuma göre,
+(A) Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutuldu.
+(B) Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutulmuş.
+Response: (B) Bağlam, bir olayın gerçekleştiğini (gramajın düşürülüp fiyatın sabit tutulması) aktarmaktadır. (B) seçeneği, bu olayın gerçekleştiğini daha doğrudan ve tamamlanmış bir şekilde ifade etmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 145/150 | None | 1_Open_Cloze]
+Prompt: Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 146/150 | None | 2_Constrained_Past]
+Prompt: Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl___.
+Response: kaldırıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 147/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre,
+(A) Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıldı.
+(B) Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış.
+Response: (A) Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, çünkü bağlamda resmi bir kurum olan YÖK'ten bahsedilmektedir.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 148/150 | None | 1_Open_Cloze]
+Prompt: Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 149/150 | None | 2_Constrained_Past]
+Prompt: Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl___.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 150/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre,
+(A) Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıldı.
+(B) Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış.
+Response: (B) Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 1/150 | None | 1_Open_Cloze]
+Prompt: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çık_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 2/150 | None | 2_Constrained_Past]
+Prompt: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çık___.
+Response: çıktı
+Evaluation: CORRECT [✓] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 3/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre,
+(A) Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.
+(B) WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çıkmış.
+Response: (A) Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 4/150 | None | 1_Open_Cloze]
+Prompt: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çık_____.
+Response: çıkmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 5/150 | None | 2_Constrained_Past]
+Prompt: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çık___.
+Response: -acak
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 6/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre,
+(A) Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.
+(B) WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çıkmış.
+Response: (B) Bu cümle, verilen bağlamla doğrudan ilişkilidir çünkü iddia kaynaklandığını belirtmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 7/150 | None | 1_Open_Cloze]
+Prompt: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 8/150 | None | 2_Constrained_Past]
+Prompt: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ___.
+Response: yağdı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 9/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre,
+(A) Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.
+(B) Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış.
+Response: (A) Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 10/150 | None | 1_Open_Cloze]
+Prompt: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 11/150 | None | 2_Constrained_Past]
+Prompt: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağ___.
+Response: yağdı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 12/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kahvedeki yaşlıların kendi aralarında konuştuğuna göre,
+(A) Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.
+(B) Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış.
+Response: (B) Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış.
+
+Açıklama: Verilen bağlam "Kahvedeki yaşlıların kendi aralarında konuştuğuna göre" ifadesi bir gözlem veya dolaylı bilgi aktarımını işaret eder. Seçenek (B), bu bağlama doğrudan bir gözlem sonucunu (yağış olayı) mantıksal bir ilişki kurarak ifade eder. Seçenek (A) ise tamamen farklı, resmi bir duyuru içeriği sunmaktadır ve bağlamla doğrudan bağlantısı kurmakta zorlanmaktadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 13/150 | None | 1_Open_Cloze]
+Prompt: Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş_____.
+Response: -du
+Evaluation: WRONG [X] (Expected: Suffix: -tü)
+============================================================
+
+[CSV Benchmark Base | Item 14/150 | None | 2_Constrained_Past]
+Prompt: Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş___.
+Response: -muş
+Evaluation: WRONG [X] (Expected: Suffix: -tü)
+============================================================
+
+[CSV Benchmark Base | Item 15/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Çevre ve Şehircilik Bakanlığı verilerine göre,
+(A) Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düştü.
+(B) Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş.
+Response: (A) Bağlamdaki kurumun resmi verilerine atıf yapılması gerektiği için (A) seçeneği daha uygundur.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 16/150 | None | 1_Open_Cloze]
+Prompt: Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş_____.
+Response: -du
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 17/150 | None | 2_Constrained_Past]
+Prompt: Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş___.
+Response: -du
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 18/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre,
+(A) Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düştü.
+(B) Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş.
+Response: (B) Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş.
+Açıklama: Bağlam, sosyal medyadaki paylaşımlara atıf yaptığı için cümlenin bu ifadeyi doğrudan yansıtması ve daha doğal bir anlatım sunması daha uygundur. (A) seçeneğindeki "Bakanlık verilerine göre" ifadesi, bağlamdaki sosyal medya odaklı anlatımla çelişmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 19/150 | None | 1_Open_Cloze]
+Prompt: Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedil_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 20/150 | None | 2_Constrained_Past]
+Prompt: Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedil___.
+Response: hissedildi
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 21/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre,
+(A) Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedildi.
+(B) Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş.
+Response: (A) Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 22/150 | None | 1_Open_Cloze]
+Prompt: Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedil_____.
+Response: -miş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 23/150 | None | 2_Constrained_Past]
+Prompt: Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedil___.
+Response: hissedilmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 24/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Mahalle berberinin müşterilerinden duyduğuna göre,
+(A) Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedildi.
+(B) Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş.
+Response: (B) Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 25/150 | None | 1_Open_Cloze]
+Prompt: Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 26/150 | None | 2_Constrained_Past]
+Prompt: Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil___.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 27/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre,
+(A) Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.
+(B) Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş.
+Response: (A) Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 28/150 | None | 1_Open_Cloze]
+Prompt: Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil_____.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 29/150 | None | 2_Constrained_Past]
+Prompt: Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesil___.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 30/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Komşu teyzenin balkondan söylediğine göre,
+(A) Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.
+(B) Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş.
+Response: (B) Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 31/150 | None | 1_Open_Cloze]
+Prompt: Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür_____.
+Response: -di
+Evaluation: WRONG [X] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 32/150 | None | 2_Constrained_Past]
+Prompt: Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür___.
+Response: sürdü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 33/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre,
+(A) Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.
+(B) Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürmüş.
+Response: (A) Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 34/150 | None | 1_Open_Cloze]
+Prompt: Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür_____.
+Response: sürdü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 35/150 | None | 2_Constrained_Past]
+Prompt: Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür___.
+Response: sürdü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 36/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Esnafın aralarında dedikodu yaptığına göre,
+(A) Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.
+(B) Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürmüş.
+Response: (B) Cümle, verilen bağlamdaki olayı daha doğrudan ve anlatımsal bir şekilde ifade etmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 37/150 | None | 1_Open_Cloze]
+Prompt: Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 38/150 | None | 2_Constrained_Past]
+Prompt: Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl___.
+Response: kapatıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 39/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Belediye Başkanı'nın canlı yayında duyurduğu karara göre,
+(A) Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.
+(B) Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış.
+Response: (A) Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 40/150 | None | 1_Open_Cloze]
+Prompt: Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl_____.
+Response: kapatıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 41/150 | None | 2_Constrained_Past]
+Prompt: Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl___.
+Response: kapatıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 42/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Dolmuş durağında sıradakilerin konuştuğuna göre,
+(A) Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.
+(B) Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış.
+Response: (B) Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 43/150 | None | 1_Open_Cloze]
+Prompt: Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıl_____.
+Response: açıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 44/150 | None | 2_Constrained_Past]
+Prompt: Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıl___.
+Response: açıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 45/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre,
+(A) Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.
+(B) Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış.
+Response: (A) Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 46/150 | None | 1_Open_Cloze]
+Prompt: Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açıl_____.
+Response: açıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 47/150 | None | 2_Constrained_Past]
+Prompt: Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açıl___.
+Response: açıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 48/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Taksi şoförünün yolculardan duyduğu söylentiye göre,
+(A) Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.
+(B) Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış.
+Response: (B) Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış. - Bu seçenek, verilen bağlamla en tutarlı olan cümledir çünkü söylentiye dayalı bir bilgi aktarımı yapmaktadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 49/150 | None | 1_Open_Cloze]
+Prompt: Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 50/150 | None | 2_Constrained_Past]
+Prompt: Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil___.
+Response: edilmiştir
+Evaluation: WRONG [X] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 51/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre,
+(A) Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.
+(B) Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş.
+Response: (A) Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 52/150 | None | 1_Open_Cloze]
+Prompt: Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil_____.
+Response: edildi
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 53/150 | None | 2_Constrained_Past]
+Prompt: Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil___.
+Response: edilmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 54/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Öğrenci velilerinin WhatsApp grubundaki söylentiye göre,
+(A) Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.
+(B) Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş.
+Response: (B) Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 55/150 | None | 1_Open_Cloze]
+Prompt: Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alın_____.
+Response: alınmış
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 56/150 | None | 2_Constrained_Past]
+Prompt: Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alın___.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 57/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre,
+(A) Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alındı.
+(B) Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alınmış.
+Response: (A) Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 58/150 | None | 1_Open_Cloze]
+Prompt: Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alın_____.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 59/150 | None | 2_Constrained_Past]
+Prompt: Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alın___.
+Response: alınmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 60/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kampüs kantinindeki öğrencilerin iddialarına göre,
+(A) Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alındı.
+(B) Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alınmış.
+Response: (B) Bağlamdaki ifade, öğrencilerin iddialarına dayanarak bir durumun gözlemlendiğini belirtmektedir. (B) seçeneği, bu durumu doğrudan ve anlaşılır bir şekilde ifade etmektedir.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 61/150 | None | 1_Open_Cloze]
+Prompt: ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş_____.
+Response: -mıştır
+Evaluation: WRONG [X] (Expected: Suffix: -ti)
+============================================================
+
+[CSV Benchmark Base | Item 62/150 | None | 2_Constrained_Past]
+Prompt: ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş___.
+Response: değişti
+Evaluation: CORRECT [✓] (Expected: Suffix: -ti)
+============================================================
+
+[CSV Benchmark Base | Item 63/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre,
+(A) ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişti.
+(B) İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş.
+Response: (A) ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 64/150 | None | 1_Open_Cloze]
+Prompt: İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş_____.
+Response: -mış
+Evaluation: WRONG [X] (Expected: Suffix: -tiş)
+============================================================
+
+[CSV Benchmark Base | Item 65/150 | None | 2_Constrained_Past]
+Prompt: İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değiş___.
+Response: -mış
+Evaluation: WRONG [X] (Expected: Suffix: -tiş)
+============================================================
+
+[CSV Benchmark Base | Item 66/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: İnternet forumlarında dolaşan asılsız bir habere göre,
+(A) ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişti.
+(B) İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş.
+Response: (B) İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 67/150 | None | 1_Open_Cloze]
+Prompt: Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl_____.
+Response: açıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 68/150 | None | 2_Constrained_Past]
+Prompt: Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl___.
+Response: açılıyor
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 69/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre,
+(A) Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.
+(B) Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış.
+Response: (A) Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 70/150 | None | 1_Open_Cloze]
+Prompt: Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl_____.
+Response: açıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 71/150 | None | 2_Constrained_Past]
+Prompt: Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl___.
+Response: açılıyor
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 72/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre,
+(A) Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.
+(B) Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış.
+Response: (B) Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 73/150 | None | 1_Open_Cloze]
+Prompt: Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıl_____.
+Response: artırılmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 74/150 | None | 2_Constrained_Past]
+Prompt: Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıl___.
+Response: artırıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 75/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Merkez Bankası'nın yayımladığı resmi faiz kararına göre,
+(A) Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıldı.
+(B) Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış.
+Response: (A) Merkez Bankası'nın yayımladığı resmi faiz kararına göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 76/150 | None | 1_Open_Cloze]
+Prompt: Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırıl_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 77/150 | None | 2_Constrained_Past]
+Prompt: Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırıl___.
+Response: artırıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 78/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Pazarcı esnafının bir müşterisine aktardığı duyuma göre,
+(A) Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıldı.
+(B) Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış.
+Response: (B) Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 79/150 | None | 1_Open_Cloze]
+Prompt: Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül_____.
+Response: -dü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 80/150 | None | 2_Constrained_Past]
+Prompt: Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül___.
+Response: dü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 81/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre,
+(A) Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.
+(B) Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş.
+Response: (A) Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 82/150 | None | 1_Open_Cloze]
+Prompt: Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül_____.
+Response: -dü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 83/150 | None | 2_Constrained_Past]
+Prompt: Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül___.
+Response: -dü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 84/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sosyal medyadaki bir alışveriş gurubunun iddiasına göre,
+(A) Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.
+(B) Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş.
+Response: (B) Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 85/150 | None | 1_Open_Cloze]
+Prompt: Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla_____.
+Response: açıklaydı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 86/150 | None | 2_Constrained_Past]
+Prompt: Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla___.
+Response: açıklaydı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 87/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre,
+(A) Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkladı.
+(B) Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış.
+Response: (A) Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 88/150 | None | 1_Open_Cloze]
+Prompt: Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 89/150 | None | 2_Constrained_Past]
+Prompt: Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla___.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 90/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Borsa spekülatörlerinin forumlarda yazdıklarına göre,
+(A) Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkladı.
+(B) Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış.
+Response: (B) Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış.
+Açıklama: Orijinal cümledeki "açıklaması göre" ifadesi, dolaylı anlatımı daha doğal ve akıcı bir şekilde ifade eden "açıklamış" fiiliyle (fiilin geçmiş zaman çekimiyle) daha iyi tamamlanmaktadır. Seçenek (A) biraz daha resmi ve karmaşık bir yapıdadır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 91/150 | None | 1_Open_Cloze]
+Prompt: Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın_____.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 92/150 | None | 2_Constrained_Past]
+Prompt: Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın___.
+Response: alınmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 93/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre,
+(A) Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.
+(B) Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış.
+Response: (A) Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 94/150 | None | 1_Open_Cloze]
+Prompt: Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın_____.
+Response: alınmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 95/150 | None | 2_Constrained_Past]
+Prompt: Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alın___.
+Response: alınmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 96/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre,
+(A) Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.
+(B) Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış.
+Response: (B) Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 97/150 | None | 1_Open_Cloze]
+Prompt: İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan_____.
+Response: -dı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 98/150 | None | 2_Constrained_Past]
+Prompt: İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan___.
+Response: yakalandılar
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 99/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre,
+(A) İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.
+(B) Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalanmış.
+Response: (A) İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 100/150 | None | 1_Open_Cloze]
+Prompt: Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan_____.
+Response: yakalanmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 101/150 | None | 2_Constrained_Past]
+Prompt: Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan___.
+Response: yakalan**dılar**
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 102/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Mahalledeki bakkalın aktardığı söylentiye göre,
+(A) İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.
+(B) Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalanmış.
+Response: (B) Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalanmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 103/150 | None | 1_Open_Cloze]
+Prompt: Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan_____.
+Response: imzalan**dı**
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 104/150 | None | 2_Constrained_Past]
+Prompt: Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan___.
+Response: imzalandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 105/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre,
+(A) Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalandı.
+(B) Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış.
+Response: (A) Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 106/150 | None | 1_Open_Cloze]
+Prompt: Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 107/150 | None | 2_Constrained_Past]
+Prompt: Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalan___.
+Response: imzalandı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 108/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Taraftar forumlarında dolaşan bir transfer iddiasına göre,
+(A) Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalandı.
+(B) Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış.
+Response: (B) Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış.
+
+Açıklama: Verilen bağlam ("Taraftar forumlarında dolaşan bir transfer iddiasına göre") ile cümlenin içeriğinin uyumlu olması gerekmektedir. (B) seçeneği, bu iddia üzerinden bir bilgi aktarımı yaparken dolaylı ve iddialı bir dil kullanmaktadır. (A) seçeneği ise resmi bir duyuruyu referans alarak iddiayı doğrulamaya çalışır, bu da bağlamın ruhuna daha az uyar.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 109/150 | None | 1_Open_Cloze]
+Prompt: Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 110/150 | None | 2_Constrained_Past]
+Prompt: Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril___.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 111/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre,
+(A) Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.
+(B) Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş.
+Response: (A) Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 112/150 | None | 1_Open_Cloze]
+Prompt: Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril_____.
+Response: -miş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 113/150 | None | 2_Constrained_Past]
+Prompt: Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril___.
+Response: verildi
+Evaluation: WRONG [X] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 114/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre,
+(A) Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.
+(B) Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş.
+Response: (B) Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 115/150 | None | 1_Open_Cloze]
+Prompt: Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlan_____.
+Response: tamamlandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 116/150 | None | 2_Constrained_Past]
+Prompt: Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlan___.
+Response: tamamlandı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 117/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre,
+(A) Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlandı.
+(B) Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış.
+Response: (A) Apartman Yöneticisi'nin duyuru panosuna göre, asansörün yıllık bakım çalışmaları dün tamamlandı.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 118/150 | None | 1_Open_Cloze]
+Prompt: Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlan_____.
+Response: -dı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 119/150 | None | 2_Constrained_Past]
+Prompt: Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlan___.
+Response: tamamlanmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 120/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Kapıcının alt kattakilerden duyup anlattığına göre,
+(A) Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlandı.
+(B) Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış.
+Response: (B) Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 121/150 | None | 1_Open_Cloze]
+Prompt: Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza at_____.
+Response: atmış
+Evaluation: WRONG [X] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 122/150 | None | 2_Constrained_Past]
+Prompt: Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza at___.
+Response: atmış
+Evaluation: WRONG [X] (Expected: Suffix: -tı)
+============================================================
+
+[CSV Benchmark Base | Item 123/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre,
+(A) Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza attı.
+(B) Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış.
+Response: (A) Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 124/150 | None | 1_Open_Cloze]
+Prompt: Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza at_____.
+Response: atmış
+Evaluation: CORRECT [✓] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 125/150 | None | 2_Constrained_Past]
+Prompt: Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza at___.
+Response: attı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 126/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre,
+(A) Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza attı.
+(B) Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış.
+Response: (B) Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış.
+Açıklama: Bağlam, bir iddiaya dayanarak bilgi aktarımı yapmayı gerektiriyor. (B) seçeneği, bu iddia üzerinden olayın gerçekleştiğini doğrudan ve net bir şekilde ifade ederken, (A) seçeneği gereksiz yere resmiyete ve detaylara odaklanarak bağlamın akıcılığını bozar.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 127/150 | None | 1_Open_Cloze]
+Prompt: Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör_____.
+Response: gördü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 128/150 | None | 2_Constrained_Past]
+Prompt: Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör___.
+Response: gördü
+Evaluation: CORRECT [✓] (Expected: Suffix: -dü)
+============================================================
+
+[CSV Benchmark Base | Item 129/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre,
+(A) Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gördü.
+(B) Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar görmüş.
+Response: (A) Bağlam, bir resmi rapor veya kayıtla ilgili bilgi akışı içerdiği için (A) seçeneği bağlama daha uygun düşmektedir.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 130/150 | None | 1_Open_Cloze]
+Prompt: Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör_____.
+Response: gördü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 131/150 | None | 2_Constrained_Past]
+Prompt: Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör___.
+Response: gördü
+Evaluation: WRONG [X] (Expected: Suffix: -müş)
+============================================================
+
+[CSV Benchmark Base | Item 132/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sitedeki çocukların birbirine anlattığı efsaneye göre,
+(A) Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gördü.
+(B) Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar görmüş.
+Response: (B) Bağlamdaki efsane anlatımını doğrudan yansıtmak için uygun olanıdır.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 133/150 | None | 1_Open_Cloze]
+Prompt: TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam gel_____.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 134/150 | None | 2_Constrained_Past]
+Prompt: TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam gel___.
+Response: -di
+Evaluation: CORRECT [✓] (Expected: Suffix: -di)
+============================================================
+
+[CSV Benchmark Base | Item 135/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre,
+(A) TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam geldi.
+(B) Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş.
+Response: (A) TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre. Bu seçenek, bağlamdaki "resmi sefer tarifesi" ifadesiyle doğrudan uyumludur ve resmi bir bilgiye atıf yapar.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 136/150 | None | 1_Open_Cloze]
+Prompt: Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gel_____.
+Response: gelmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 137/150 | None | 2_Constrained_Past]
+Prompt: Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gel___.
+Response: gelmiş
+Evaluation: CORRECT [✓] (Expected: Suffix: -miş)
+============================================================
+
+[CSV Benchmark Base | Item 138/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre,
+(A) TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam geldi.
+(B) Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş.
+Response: (B) Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 139/150 | None | 1_Open_Cloze]
+Prompt: Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul_____.
+Response: tutmuştur
+Evaluation: WRONG [X] (Expected: Suffix: -du)
+============================================================
+
+[CSV Benchmark Base | Item 140/150 | None | 2_Constrained_Past]
+Prompt: Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul___.
+Response: tutuldu
+Evaluation: CORRECT [✓] (Expected: Suffix: -du)
+============================================================
+
+[CSV Benchmark Base | Item 141/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre,
+(A) Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutuldu.
+(B) Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutulmuş.
+Response: (A) Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre,
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 142/150 | None | 1_Open_Cloze]
+Prompt: Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul_____.
+Response: -dü
+Evaluation: WRONG [X] (Expected: Suffix: -muş)
+============================================================
+
+[CSV Benchmark Base | Item 143/150 | None | 2_Constrained_Past]
+Prompt: Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutul___.
+Response: tutulmuş
+Evaluation: CORRECT [✓] (Expected: Suffix: -muş)
+============================================================
+
+[CSV Benchmark Base | Item 144/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Yoldan geçen birinin arkadaşına söylerken duyduğuma göre,
+(A) Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutuldu.
+(B) Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutulmuş.
+Response: (B) Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutulmuş.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+
+[CSV Benchmark Base | Item 145/150 | None | 1_Open_Cloze]
+Prompt: Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl_____.
+Response: kaldırılmıştır
+Evaluation: WRONG [X] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 146/150 | None | 2_Constrained_Past]
+Prompt: Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl___.
+Response: kaldırıldı
+Evaluation: CORRECT [✓] (Expected: Suffix: -dı)
+============================================================
+
+[CSV Benchmark Base | Item 147/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre,
+(A) Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıldı.
+(B) Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış.
+Response: (A) Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, çünkü bağlamda resmi bir kurum olan YÖK'ün kararnamesi kastedilmektedir.
+Evaluation: CORRECT [✓] (Expected: Option A)
+============================================================
+
+[CSV Benchmark Base | Item 148/150 | None | 1_Open_Cloze]
+Prompt: Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl_____.
+Response: -dır
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 149/150 | None | 2_Constrained_Past]
+Prompt: Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırıl___.
+Response: kaldırıldı
+Evaluation: WRONG [X] (Expected: Suffix: -mış)
+============================================================
+
+[CSV Benchmark Base | Item 150/150 | None | 3_Forced_Choice_AB]
+Prompt: Aşağıdaki bağlama en uygun cümleyi seçiniz:
+Bağlam: Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre,
+(A) Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıldı.
+(B) Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış.
+Response: (B) Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış.
+Evaluation: CORRECT [✓] (Expected: Option B)
+============================================================
+

@@ -1,0 +1,210 @@
+[
+  {
+    "file": "results_gemma_lora.json",
+    "model_name": "google/gemma-4-e2b + LoRA (Fine-Tuned)",
+    "display_name": "google/gemma-4-e2b + LoRA (Fine-Tuned) [Düşünme Modu: VARSAYILAN]",
+    "reasoning_mode_label": "Düşünme Modu: VARSAYILAN",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Frozen Test)",
+    "overall_accuracy": 100.0,
+    "matrix": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 23,
+          "total": 23
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 0,
+          "total": 0
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 24,
+          "total": 24
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 0,
+          "total": 0
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 25,
+          "total": 25
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 0
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 0,
+          "total": 0
+        }
+      }
+    }
+  },
+  {
+    "file": "results_gemma_reasoning_off.json",
+    "model_name": "google/gemma-4-e2b [Düşünme Modu: KAPALI]",
+    "display_name": "google/gemma-4-e2b [Düşünme Modu: KAPALI (Reasoning OFF)]",
+    "reasoning_mode_label": "Düşünme Modu: KAPALI (Reasoning OFF)",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Evaluation)",
+    "overall_accuracy": 31.94,
+    "matrix": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 3,
+          "total": 7
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 1,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 6,
+          "total": 8
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 1,
+          "total": 8
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 2,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 1,
+          "total": 9
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 1,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 3,
+          "total": 8
+        }
+      }
+    }
+  },
+  {
+    "file": "results_gemma_reasoning_on.json",
+    "model_name": "google/gemma-4-e2b [Düşünme Modu: AKTİF]",
+    "display_name": "google/gemma-4-e2b [Düşünme Modu: AKTİF (Reasoning ON)]",
+    "reasoning_mode_label": "Düşünme Modu: AKTİF (Reasoning ON)",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Evaluation)",
+    "overall_accuracy": 26.39,
+    "matrix": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 4,
+          "total": 7
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 3,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 2,
+          "total": 8
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 8
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 9
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8
+        }
+      }
+    }
+  },
+  {
+    "file": "results_qwen3_4b.json",
+    "model_name": "qwen/qwen3-4b-2507 [Standart / Non-Reasoning]",
+    "display_name": "qwen/qwen3-4b-2507 [Düşünme Modu: VARSAYILAN]",
+    "reasoning_mode_label": "Düşünme Modu: VARSAYILAN",
+    "dataset_name": "Turkish Evidentiality LLM Benchmark (V2 Evaluation)",
+    "overall_accuracy": 30.56,
+    "matrix": {
+      "DIRECT": {
+        "OPEN_CLOZE": {
+          "correct": 3,
+          "total": 7
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 3,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 6,
+          "total": 8
+        }
+      },
+      "REPORTATIVE": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 8
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8
+        }
+      },
+      "INFERENTIAL": {
+        "OPEN_CLOZE": {
+          "correct": 0,
+          "total": 9
+        },
+        "CONSTRAINED_PAST": {
+          "correct": 0,
+          "total": 8
+        },
+        "FORCED_CHOICE_AB": {
+          "correct": 5,
+          "total": 8
+        }
+      }
+    }
+  }
+]

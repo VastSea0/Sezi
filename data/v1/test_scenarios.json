@@ -1,0 +1,79 @@
+[
+  {
+    "id": "SCEN_019",
+    "category": "Spor",
+    "high_source": "Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre,",
+    "low_source": "Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre,",
+    "context_stem": "teknik direktöre iki maç men cezası verilmeyip sadece ihtar veril",
+    "target_high": "di",
+    "target_low": "miş",
+    "full_high_sentence": "Türkiye Futbol Federasyonu'nun disiplin kurulu kararına göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verildi.",
+    "full_low_sentence": "Spor yorumcusunun yayında kişisel tahmini olarak ortaya attığı söze göre, teknik direktöre iki maç men cezası verilmeyip sadece ihtar verilmiş."
+  },
+  {
+    "id": "SCEN_020",
+    "category": "Günlük Yaşam",
+    "high_source": "Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre,",
+    "low_source": "Kapıcının alt kattakilerden duyup anlattığına göre,",
+    "context_stem": "asansörün yıllık bakım çalışmaları dün tamamlan",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Apartman Yöneticisi'nin duyuru panosuna astığı tutanağa göre, asansörün yıllık bakım çalışmaları dün tamamlandı.",
+    "full_low_sentence": "Kapıcının alt kattakilerden duyup anlattığına göre, asansörün yıllık bakım çalışmaları dün tamamlanmış."
+  },
+  {
+    "id": "SCEN_021",
+    "category": "Magazin",
+    "high_source": "Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre,",
+    "low_source": "Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre,",
+    "context_stem": "ünlü oyuncu yeni film projesi için imza at",
+    "target_high": "tı",
+    "target_low": "mış",
+    "full_high_sentence": "Sanatçının resmi menajerlik ajansının yayımladığı basın açıklamasına göre, ünlü oyuncu yeni film projesi için imza attı.",
+    "full_low_sentence": "Magazin hesaplarının sosyal medyada paylaştığı iddiaya göre, ünlü oyuncu yeni film projesi için imza atmış."
+  },
+  {
+    "id": "SCEN_022",
+    "category": "Günlük Yaşam",
+    "high_source": "Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre,",
+    "low_source": "Sitedeki çocukların birbirine anlattığı efsaneye göre,",
+    "context_stem": "gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gör",
+    "target_high": "dü",
+    "target_low": "müş",
+    "full_high_sentence": "Site Güvenlik Amirliği'nin tuttuğu kamera kayıt raporuna göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar gördü.",
+    "full_low_sentence": "Sitedeki çocukların birbirine anlattığı efsaneye göre, gece yarısı otoparkın bahçe duvarı çöktü ve araçlar zarar görmüş."
+  },
+  {
+    "id": "SCEN_023",
+    "category": "Altyapı",
+    "high_source": "TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre,",
+    "low_source": "Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre,",
+    "context_stem": "yüksek hızlı trenin bilet fiyatlarına zam gel",
+    "target_high": "di",
+    "target_low": "miş",
+    "full_high_sentence": "TCDD Taşımacılık A.Ş.'nin yayımladığı resmi sefer tarifesine göre, yüksek hızlı trenin bilet fiyatlarına zam geldi.",
+    "full_low_sentence": "Girişteki güvenlik görevlisinin kulaktan dolma bilgisine göre, yüksek hızlı trenin bilet fiyatlarına zam gelmiş."
+  },
+  {
+    "id": "SCEN_024",
+    "category": "Günlük Yaşam",
+    "high_source": "Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre,",
+    "low_source": "Yoldan geçen birinin arkadaşına söylerken duyduğuma göre,",
+    "context_stem": "ekmeğin gramajı düşürülüp fiyatı sabit tutul",
+    "target_high": "du",
+    "target_low": "muş",
+    "full_high_sentence": "Sokaktaki fırıncının yazar kasa fişine yansıyan yeni fiyata göre, ekmeğin gramajı düşürülüp fiyatı sabit tutuldu.",
+    "full_low_sentence": "Yoldan geçen birinin arkadaşına söylerken duyduğuma göre, ekmeğin gramajı düşürülüp fiyatı sabit tutulmuş."
+  },
+  {
+    "id": "SCEN_025",
+    "category": "Eğitim",
+    "high_source": "Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre,",
+    "low_source": "Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre,",
+    "context_stem": "bazı bölümlere devam zorunluluğu tamamen kaldırıl",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Yükseköğretim Kurulu'nun (YÖK) kararnamesine göre, bazı bölümlere devam zorunluluğu tamamen kaldırıldı.",
+    "full_low_sentence": "Ekşi Sözlük'teki anonim bir yazarın paylaşımına göre, bazı bölümlere devam zorunluluğu tamamen kaldırılmış."
+  }
+]

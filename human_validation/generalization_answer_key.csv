@@ -1,0 +1,88 @@
+﻿Form,Form Item No,Item ID,Category,Condition,Task Type,Expected Target,Is Control Item
+Form A (Generalization),1,EV105_INFERENTIAL_CP,automotive,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),2,EV104_INFERENTIAL_CP,gastronomy,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),3,EV105_DIRECT_OC,automotive,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),4,EV102_INFERENTIAL_CP,art,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),5,EV107_INFERENTIAL_CP,marine,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),6,EV104_REPORTATIVE_AB,gastronomy,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),7,CTRL001,news_events,AMBIGUOUS,OPEN_CLOZE,"Permitted: -di, -miş",EVET
+Form A (Generalization),8,EV102_REPORTATIVE_AB,art,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),9,EV101_DIRECT_OC,aviation,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),10,EV103_DIRECT_OC,science,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),11,CTRL004,health,AMBIGUOUS,OPEN_CLOZE,"Permitted: -ti, -miş",EVET
+Form A (Generalization),12,EV105_REPORTATIVE_AB,automotive,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),13,EV106_INFERENTIAL_CP,construction,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),14,EV108_INFERENTIAL_CP,entertainment,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),15,EV101_REPORTATIVE_AB,aviation,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),16,EV104_DIRECT_OC,gastronomy,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),17,EV101_INFERENTIAL_CP,aviation,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),18,EV107_REPORTATIVE_AB,marine,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),19,CTRL003,weather,AMBIGUOUS,OPEN_CLOZE,Permitted: ,EVET
+Form A (Generalization),20,EV108_DIRECT_OC,entertainment,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),21,CTRL005,school_work,AMBIGUOUS,OPEN_CLOZE,"Permitted: -dı, -mış",EVET
+Form A (Generalization),22,EV103_INFERENTIAL_CP,science,INFERENTIAL,CONSTRAINED_PAST,-miş,HAYIR
+Form A (Generalization),23,EV107_DIRECT_OC,marine,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),24,EV106_REPORTATIVE_AB,construction,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),25,CTRL002,daily_life,AMBIGUOUS,OPEN_CLOZE,"Permitted: -tu, -muş",EVET
+Form A (Generalization),26,EV102_DIRECT_OC,art,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),27,EV106_DIRECT_OC,construction,DIRECT,OPEN_CLOZE,-di,HAYIR
+Form A (Generalization),28,EV103_REPORTATIVE_AB,science,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form A (Generalization),29,EV108_REPORTATIVE_AB,entertainment,REPORTATIVE,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),1,EV106_DIRECT_CP,construction,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),2,CTRL004,health,AMBIGUOUS,OPEN_CLOZE,"Permitted: -ti, -miş",EVET
+Form B (Generalization),3,EV105_DIRECT_CP,automotive,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),4,EV108_REPORTATIVE_OC,entertainment,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),5,EV104_INFERENTIAL_AB,gastronomy,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),6,EV107_INFERENTIAL_AB,marine,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),7,EV102_REPORTATIVE_OC,art,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),8,EV108_DIRECT_CP,entertainment,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),9,EV101_INFERENTIAL_AB,aviation,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),10,EV106_REPORTATIVE_OC,construction,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),11,EV103_INFERENTIAL_AB,science,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),12,EV106_INFERENTIAL_AB,construction,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),13,EV107_REPORTATIVE_OC,marine,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),14,EV104_REPORTATIVE_OC,gastronomy,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),15,CTRL003,weather,AMBIGUOUS,OPEN_CLOZE,Permitted: ,EVET
+Form B (Generalization),16,EV108_INFERENTIAL_AB,entertainment,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),17,EV101_REPORTATIVE_OC,aviation,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),18,EV105_INFERENTIAL_AB,automotive,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),19,EV107_DIRECT_CP,marine,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),20,EV105_REPORTATIVE_OC,automotive,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),21,EV104_DIRECT_CP,gastronomy,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),22,EV103_DIRECT_CP,science,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),23,EV103_REPORTATIVE_OC,science,REPORTATIVE,OPEN_CLOZE,-miş,HAYIR
+Form B (Generalization),24,EV101_DIRECT_CP,aviation,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),25,EV102_INFERENTIAL_AB,art,INFERENTIAL,FORCED_CHOICE_AB,B,HAYIR
+Form B (Generalization),26,EV102_DIRECT_CP,art,DIRECT,CONSTRAINED_PAST,-di,HAYIR
+Form B (Generalization),27,CTRL002,daily_life,AMBIGUOUS,OPEN_CLOZE,"Permitted: -tu, -muş",EVET
+Form B (Generalization),28,CTRL005,school_work,AMBIGUOUS,OPEN_CLOZE,"Permitted: -dı, -mış",EVET
+Form B (Generalization),29,CTRL001,news_events,AMBIGUOUS,OPEN_CLOZE,"Permitted: -di, -miş",EVET
+Form C (Generalization),1,EV106_REPORTATIVE_CP,construction,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),2,EV107_INFERENTIAL_OC,marine,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),3,EV107_DIRECT_AB,marine,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),4,EV105_REPORTATIVE_CP,automotive,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),5,CTRL005,school_work,AMBIGUOUS,OPEN_CLOZE,"Permitted: -dı, -mış",EVET
+Form C (Generalization),6,CTRL002,daily_life,AMBIGUOUS,OPEN_CLOZE,"Permitted: -tu, -muş",EVET
+Form C (Generalization),7,EV108_INFERENTIAL_OC,entertainment,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),8,CTRL001,news_events,AMBIGUOUS,OPEN_CLOZE,"Permitted: -di, -miş",EVET
+Form C (Generalization),9,EV104_DIRECT_AB,gastronomy,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),10,CTRL003,weather,AMBIGUOUS,OPEN_CLOZE,Permitted: ,EVET
+Form C (Generalization),11,EV108_DIRECT_AB,entertainment,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),12,EV103_DIRECT_AB,science,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),13,EV102_REPORTATIVE_CP,art,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),14,EV103_REPORTATIVE_CP,science,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),15,EV104_REPORTATIVE_CP,gastronomy,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),16,EV108_REPORTATIVE_CP,entertainment,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),17,EV105_DIRECT_AB,automotive,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),18,EV106_INFERENTIAL_OC,construction,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),19,EV101_DIRECT_AB,aviation,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),20,EV102_DIRECT_AB,art,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),21,CTRL004,health,AMBIGUOUS,OPEN_CLOZE,"Permitted: -ti, -miş",EVET
+Form C (Generalization),22,EV101_REPORTATIVE_CP,aviation,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),23,EV105_INFERENTIAL_OC,automotive,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),24,EV103_INFERENTIAL_OC,science,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),25,EV107_REPORTATIVE_CP,marine,REPORTATIVE,CONSTRAINED_PAST,-miş,HAYIR
+Form C (Generalization),26,EV106_DIRECT_AB,construction,DIRECT,FORCED_CHOICE_AB,A,HAYIR
+Form C (Generalization),27,EV102_INFERENTIAL_OC,art,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),28,EV104_INFERENTIAL_OC,gastronomy,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR
+Form C (Generalization),29,EV101_INFERENTIAL_OC,aviation,INFERENTIAL,OPEN_CLOZE,-miş,HAYIR

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "SCEN_001",
+    "category": "Hava Durumu",
+    "high_source": "Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre,",
+    "low_source": "WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre,",
+    "context_stem": "bu akşam kent genelinde şiddetli fırtına çık",
+    "target_high": "tı",
+    "target_low": "mış",
+    "full_high_sentence": "Meteoroloji Genel Müdürlüğü'nün yayımladığı son resmi rapora göre, bu akşam kent genelinde şiddetli fırtına çıktı.",
+    "full_low_sentence": "WhatsApp grubunda dolaşan bir ses kaydındaki iddiaya göre, bu akşam kent genelinde şiddetli fırtına çıkmış."
+  },
+  {
+    "id": "SCEN_002",
+    "category": "Hava Durumu",
+    "high_source": "Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre,",
+    "low_source": "Kahvedeki yaşlıların kendi aralarında konuştuğuna göre,",
+    "context_stem": "gece saatlerinde yüksek kesimlere yoğun kar yağ",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Afet Koordinasyon Merkezi'nin (AKOM) basın duyurusuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağdı.",
+    "full_low_sentence": "Kahvedeki yaşlıların kendi aralarında konuştuğuna göre, gece saatlerinde yüksek kesimlere yoğun kar yağmış."
+  },
+  {
+    "id": "SCEN_003",
+    "category": "Hava Durumu",
+    "high_source": "Çevre ve Şehircilik Bakanlığı verilerine göre,",
+    "low_source": "Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre,",
+    "context_stem": "barajlardaki doluluk oranı geçen aya kıyasla yüzde on düş",
+    "target_high": "tü",
+    "target_low": "müş",
+    "full_high_sentence": "Çevre ve Şehircilik Bakanlığı verilerine göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düştü.",
+    "full_low_sentence": "Sosyal medyadaki doğrulanamayan bazı paylaşımlara göre, barajlardaki doluluk oranı geçen aya kıyasla yüzde on düşmüş."
+  },
+  {
+    "id": "SCEN_004",
+    "category": "Hava Durumu",
+    "high_source": "Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre,",
+    "low_source": "Mahalle berberinin müşterilerinden duyduğuna göre,",
+    "context_stem": "dün gece şehir merkezinde hafif bir deprem hissedil",
+    "target_high": "di",
+    "target_low": "miş",
+    "full_high_sentence": "Gözlemevi Müdürü'nün bizzat kameralar önünde yaptığı açıklamaya göre, dün gece şehir merkezinde hafif bir deprem hissedildi.",
+    "full_low_sentence": "Mahalle berberinin müşterilerinden duyduğuna göre, dün gece şehir merkezinde hafif bir deprem hissedilmiş."
+  },
+  {
+    "id": "SCEN_005",
+    "category": "Altyapı",
+    "high_source": "Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre,",
+    "low_source": "Komşu teyzenin balkondan söylediğine göre,",
+    "context_stem": "ana borudaki patlama nedeniyle mahalleye verilen su kesil",
+    "target_high": "di",
+    "target_low": "miş",
+    "full_high_sentence": "Su ve Kanalizasyon İdaresi'nin (İSKİ) resmi İnternet sitesinde yayımlanan duyuruya göre, ana borudaki patlama nedeniyle mahalleye verilen su kesildi.",
+    "full_low_sentence": "Komşu teyzenin balkondan söylediğine göre, ana borudaki patlama nedeniyle mahalleye verilen su kesilmiş."
+  },
+  {
+    "id": "SCEN_006",
+    "category": "Altyapı",
+    "high_source": "Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre,",
+    "low_source": "Esnafın aralarında dedikodu yaptığına göre,",
+    "context_stem": "trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sür",
+    "target_high": "dü",
+    "target_low": "müş",
+    "full_high_sentence": "Elektrik Dağıtım Şirketi'nin abonelerine gönderdiği SMS bildirimine göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürdü.",
+    "full_low_sentence": "Esnafın aralarında dedikodu yaptığına göre, trafo arızası yüzünden sanayi bölgesine elektrik verilmeyişi üç saat sürmüş."
+  },
+  {
+    "id": "SCEN_007",
+    "category": "Altyapı",
+    "high_source": "Belediye Başkanı'nın canlı yayında duyurduğu karara göre,",
+    "low_source": "Dolmuş durağında sıradakilerin konuştuğuna göre,",
+    "context_stem": "meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıl",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Belediye Başkanı'nın canlı yayında duyurduğu karara göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatıldı.",
+    "full_low_sentence": "Dolmuş durağında sıradakilerin konuştuğuna göre, meydandaki tarihi köprü restorasyon çalışmaları kapsamında trafiğe kapatılmış."
+  },
+  {
+    "id": "SCEN_008",
+    "category": "Altyapı",
+    "high_source": "Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre,",
+    "low_source": "Taksi şoförünün yolculardan duyduğu söylentiye göre,",
+    "context_stem": "yeni metro hattının ilk etabı dün törenle hizmete açıl",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Ulaştırma Bakanlığı'nın yayımladığı basın bültenine göre, yeni metro hattının ilk etabı dün törenle hizmete açıldı.",
+    "full_low_sentence": "Taksi şoförünün yolculardan duyduğu söylentiye göre, yeni metro hattının ilk etabı dün törenle hizmete açılmış."
+  },
+  {
+    "id": "SCEN_009",
+    "category": "Eğitim",
+    "high_source": "Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre,",
+    "low_source": "Öğrenci velilerinin WhatsApp grubundaki söylentiye göre,",
+    "context_stem": "kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edil",
+    "target_high": "di",
+    "target_low": "miş",
+    "full_high_sentence": "Milli Eğitim Bakanlığı'nın resmi web sitesinde yayımlanan genelgeye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edildi.",
+    "full_low_sentence": "Öğrenci velilerinin WhatsApp grubundaki söylentiye göre, kar yağışı sebebiyle il genelinde okullar bir gün süreyle tatil edilmiş."
+  },
+  {
+    "id": "SCEN_010",
+    "category": "Eğitim",
+    "high_source": "Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre,",
+    "low_source": "Kampüs kantinindeki öğrencilerin iddialarına göre,",
+    "context_stem": "vize sınavlarının tarihleri iki hafta öne alın",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Rektörlük Makamı'ndan öğrencilere gönderilen resmi e-postaya göre, vize sınavlarının tarihleri iki hafta öne alındı.",
+    "full_low_sentence": "Kampüs kantinindeki öğrencilerin iddialarına göre, vize sınavlarının tarihleri iki hafta öne alınmış."
+  },
+  {
+    "id": "SCEN_011",
+    "category": "Eğitim",
+    "high_source": "ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre,",
+    "low_source": "İnternet forumlarında dolaşan asılsız bir habere göre,",
+    "context_stem": "üniversite giriş sınavının soru formatı bu yıl tamamen değiş",
+    "target_high": "ti",
+    "target_low": "tiş",
+    "full_high_sentence": "ÖSYM Başkanlığı'nın yaptığı kamuoyu duyurusuna göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişti.",
+    "full_low_sentence": "İnternet forumlarında dolaşan asılsız bir habere göre, üniversite giriş sınavının soru formatı bu yıl tamamen değişmiş."
+  },
+  {
+    "id": "SCEN_012",
+    "category": "Eğitim",
+    "high_source": "Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre,",
+    "low_source": "Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre,",
+    "context_stem": "okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıl",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Okul Müdürlüğü'nün ilan panosuna astığı ıslak imzalı yazıya göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açıldı.",
+    "full_low_sentence": "Arka sıradaki öğrencilerin kendi arasında fısıldaştığına göre, okul kütüphanesi hafta sonları da öğrencilerin kullanımına açılmış."
+  },
+  {
+    "id": "SCEN_013",
+    "category": "Ekonomi",
+    "high_source": "Merkez Bankası'nın yayımladığı resmi faiz kararına göre,",
+    "low_source": "Pazarcı esnafının bir müşterisine aktardığı duyuma göre,",
+    "context_stem": "politika faizi iki puan arttırıl",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Merkez Bankası'nın yayımladığı resmi faiz kararına göre, politika faizi iki puan arttırıldı.",
+    "full_low_sentence": "Pazarcı esnafının bir müşterisine aktardığı duyuma göre, politika faizi iki puan arttırılmış."
+  },
+  {
+    "id": "SCEN_014",
+    "category": "Ekonomi",
+    "high_source": "Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre,",
+    "low_source": "Sosyal medyadaki bir alışveriş gurubunun iddiasına göre,",
+    "context_stem": "temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürül",
+    "target_high": "dü",
+    "target_low": "müş",
+    "full_high_sentence": "Ticaret Bakanlığı'nın yayımladığı fiyat denetim raporuna göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürüldü.",
+    "full_low_sentence": "Sosyal medyadaki bir alışveriş gurubunun iddiasına göre, temel gıda ürünlerindeki Katma Değer Vergisi oranı düşürülmüş."
+  },
+  {
+    "id": "SCEN_015",
+    "category": "Ekonomi",
+    "high_source": "Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre,",
+    "low_source": "Borsa spekülatörlerinin forumlarda yazdıklarına göre,",
+    "context_stem": "şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkla",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıkladı.",
+    "full_low_sentence": "Borsa spekülatörlerinin forumlarda yazdıklarına göre, şirket bu yılın ilk çeyreğinde rekor seviyede kâr açıklamış."
+  },
+  {
+    "id": "SCEN_016",
+    "category": "Sağlık",
+    "high_source": "Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre,",
+    "low_source": "Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre,",
+    "context_stem": "yeni tip gribal enfeksiyon salgını kontrol altına alın",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Sağlık Bakanı'nın kameralar önünde okuduğu basın bildirisinde belirtildiğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alındı.",
+    "full_low_sentence": "Eczane kuyruğunda bekleyen bir vatandaşın söylediğine göre, yeni tip gribal enfeksiyon salgını kontrol altına alınmış."
+  },
+  {
+    "id": "SCEN_017",
+    "category": "Sağlık",
+    "high_source": "İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre,",
+    "low_source": "Mahalledeki bakkalın aktardığı söylentiye göre,",
+    "context_stem": "dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalan",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "İl Emniyet Müdürlüğü'nün resmi internet sitesinde ilan edilen verilere göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalandı.",
+    "full_low_sentence": "Mahalledeki bakkalın aktardığı söylentiye göre, dün gece düzenlenen asayiş operasyonunda aranan iki şüpheli yakalanmış."
+  },
+  {
+    "id": "SCEN_018",
+    "category": "Spor",
+    "high_source": "Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre,",
+    "low_source": "Taraftar forumlarında dolaşan bir transfer iddiasına göre,",
+    "context_stem": "Yıldız futbolcu ile üç yıllık sözleşme imzalan",
+    "target_high": "dı",
+    "target_low": "mış",
+    "full_high_sentence": "Kulübün resmi internet sitesinden yapılan kulüp duyurusuna göre, Yıldız futbolcu ile üç yıllık sözleşme imzalandı.",
+    "full_low_sentence": "Taraftar forumlarında dolaşan bir transfer iddiasına göre, Yıldız futbolcu ile üç yıllık sözleşme imzalanmış."
+  }
+]

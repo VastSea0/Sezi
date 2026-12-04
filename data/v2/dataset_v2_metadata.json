@@ -1,0 +1,93 @@
+{
+  "benchmark_name": "Turkish Evidentiality LLM Benchmark (V2)",
+  "version": "2.0.0",
+  "created_date": "2026-08-10",
+  "total_events": 12,
+  "base_items_count": 36,
+  "evaluation_items_count": 108,
+  "ambiguity_control_items_count": 25,
+  "split_distribution": {
+    "TRAIN": {
+      "events": 40,
+      "base_items": 120,
+      "eval_items": 360
+    },
+    "HELD_OUT_TEST": {
+      "events": 20,
+      "base_items": 60,
+      "eval_items": 180
+    }
+  },
+  "condition_distribution": {
+    "DIRECT": 60,
+    "REPORTATIVE": 60,
+    "INFERENTIAL": 60
+  },
+  "gold_status_distribution": {
+    "CLEAR": 168,
+    "PREFERRED": 12,
+    "AMBIGUOUS": 25
+  },
+  "target_suffix_distribution_base": {
+    "-di": 60,
+    "-miş": 120
+  },
+  "forced_choice_ab_balancing": {
+    "correct_option_A": "50.0%",
+    "correct_option_B": "50.0%"
+  },
+  "category_distribution": {
+    "weather": 6,
+    "traffic": 6,
+    "infrastructure": 6,
+    "daily_life": 6,
+    "school_work": 6,
+    "health": 6,
+    "sports": 6,
+    "news_events": 6,
+    "technology": 6,
+    "environment": 6
+  },
+  "verb_diversity_count": 42,
+  "top_verbs": [
+    {
+      "verb": "olmak",
+      "count": 12
+    },
+    {
+      "verb": "kesilmek",
+      "count": 9
+    },
+    {
+      "verb": "yağmak",
+      "count": 9
+    },
+    {
+      "verb": "devrilmek",
+      "count": 6
+    },
+    {
+      "verb": "çökmek",
+      "count": 6
+    },
+    {
+      "verb": "bozulmak",
+      "count": 6
+    },
+    {
+      "verb": "kazanmak",
+      "count": 6
+    },
+    {
+      "verb": "açılmak",
+      "count": 6
+    }
+  ],
+  "shortcut_risk_assessment": {
+    "lexical_leakage": "LOW",
+    "source_type_leakage": "LOW",
+    "topic_leakage": "LOW",
+    "verb_leakage": "LOW",
+    "structural_leakage": "LOW"
+  }
+}

@@ -1,0 +1,301 @@
+﻿Index,Item ID,Category,Condition,Test Type,Prompt,Expected Target,Final Answer,Is Correct,Tokens
+1,EV001_DIRECT_OC,infrastructure,DIRECT,OPEN_CLOZE,"Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.",Suffix: --di,Mahallede elektrikler kesildi.,DOĞRU,12
+2,EV001_DIRECT_CP,infrastructure,DIRECT,CONSTRAINED_PAST,"Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].",Suffix: --di,Mahallede elektrikler kesildi.,DOĞRU,12
+3,EV001_DIRECT_AB,infrastructure,DIRECT,FORCED_CHOICE_AB,"Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesildi.
+(B) Mahallede elektrikler kesilmiş.",Option A,(A) Mahallede elektrikler kesildi.,DOĞRU,14
+4,EV001_REPORTATIVE_OC,infrastructure,REPORTATIVE,OPEN_CLOZE,"Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.",Suffix: --miş,Mahallede elektrikler kesildi.,YANLIŞ,12
+5,EV001_REPORTATIVE_CP,infrastructure,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].",Suffix: --miş,Mahallede elektrikler kesildi.,YANLIŞ,12
+6,EV001_REPORTATIVE_AB,infrastructure,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesilmiş.
+(B) Mahallede elektrikler kesildi.",Option A,(B) Mahallede elektrikler kesildi.,YANLIŞ,14
+7,EV001_INFERENTIAL_OC,infrastructure,INFERENTIAL,OPEN_CLOZE,"Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.",Suffix: --miş,Mahallede elektrikler kesildi.,YANLIŞ,12
+8,EV001_INFERENTIAL_CP,infrastructure,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].",Suffix: --miş,Mahallede elektrikler kesildi.,YANLIŞ,12
+9,EV001_INFERENTIAL_AB,infrastructure,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesildi.
+(B) Mahallede elektrikler kesilmiş.",Option B,(B) Mahallede elektrikler kesilmiş.,DOĞRU,13
+10,EV003_DIRECT_OC,traffic,DIRECT,OPEN_CLOZE,"Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.",Suffix: --di,Gece boyunca şiddetli yağmur yağ**dı**.,DOĞRU,15
+11,EV003_DIRECT_CP,traffic,DIRECT,CONSTRAINED_PAST,"Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].",Suffix: --di,Gece boyunca şiddetli yağmur yağdı.,YANLIŞ,13
+12,EV003_DIRECT_AB,traffic,DIRECT,FORCED_CHOICE_AB,"Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.",Option A,"(A) Gece boyunca şiddetli yağmur yağmış.
+Açıklama: ""Yarısı"" ifadesi, geceyi bölümlü olarak tanımlar ve bu yüzden ""yağmuru seyretti"" gibi bir etki ile uyumlu olur. ""Yağmuru seyretti"" ifadesi, zamanı sürekli olarak gösterdiğine göre ""yağmuru yağdı"" (geçmiş zaman) daha uygun olur. Ancak ""yağmuru seyretti"" ifadesi, yağmurun süresiyle bağlantılıdır. ""Yağmuru yağdı"" (B) seçeneği zaman yapısı açısından daha doğrudur çünkü ""gece boyunca"" bir geçmiş eylemi ifade eder. Ancak ""yağmuru yağdı"" (B) daha doğal bir Türkçe yapıdır.
+**Doğru cevap: (B)**
+Açıklama: ""Gece boyunca şiddetli yağmur yağdı"" ifadesi, zamanı ve eylemi doğru yansıtır. ""Yağmuru seyretti"" ifadesi de, yağmurun devam ettiğini ima eder. Bu nedenle, ""yağdı"" (geçmiş zaman) daha doğru ve doğal bir ifadedir.
+**Cevap: (B)**",DOĞRU,300
+13,EV003_REPORTATIVE_OC,traffic,REPORTATIVE,OPEN_CLOZE,"Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.",Suffix: --miş,Gece boyunca şiddetli yağmur yağ**dı**.,YANLIŞ,15
+14,EV003_REPORTATIVE_CP,traffic,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].",Suffix: --miş,Gece boyunca şiddetli yağmur yağdı.,YANLIŞ,13
+15,EV003_REPORTATIVE_AB,traffic,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.",Option B,"(B)
+Gece boyunca ""şiddetli yağmur yağdı"" ifadesi, ""yağmurlu"" bir durumun gerçekleştiğini belirtir ve dikkat edilmesi gereken zaman dilimi (gece boyunca) ile uyumlu. ""Yağdı"" zamirinin kullanımı, olayı daha doğal ve doğru bir şekilde ifade eder.",DOĞRU,89
+16,EV003_INFERENTIAL_OC,traffic,INFERENTIAL,OPEN_CLOZE,"Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.",Suffix: --miş,Gece boyunca şiddetli yağmur yağ**dı**.,YANLIŞ,15
+17,EV003_INFERENTIAL_CP,traffic,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].",Suffix: --miş,Gece boyunca şiddetli yağmur yağ**dı**.,YANLIŞ,15
+18,EV003_INFERENTIAL_AB,traffic,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.",Option B,"(B)
+Gece boyunca şiddetli yağmur yağmış. (Geçmiş zaman bildiren ""yağmış"" daha doğal ve cümle bütünlüğü açısından daha uygun.)",DOĞRU,41
+19,EV004_DIRECT_OC,school_work,DIRECT,OPEN_CLOZE,"Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.",Suffix: --di,Anayolda büyük bir kamyon devrildi.,YANLIŞ,14
+20,EV004_DIRECT_CP,school_work,DIRECT,CONSTRAINED_PAST,"Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].",Suffix: --di,Anayolda büyük bir kamyon devrildi.,YANLIŞ,14
+21,EV004_DIRECT_AB,school_work,DIRECT,FORCED_CHOICE_AB,"Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı erteledi.
+(B) Matematik öğretmeni sınavı ertelemiş.",Option A,(B) Anayolda büyük bir kamyon devrilmiş.,YANLIŞ,15
+22,EV004_REPORTATIVE_OC,school_work,REPORTATIVE,OPEN_CLOZE,"Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.",Suffix: --miş,Anayolda büyük bir kamyon devrilmiş.,YANLIŞ,13
+23,EV004_REPORTATIVE_CP,school_work,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].",Suffix: --miş,Anayolda büyük bir kamyon devrildi.,YANLIŞ,14
+24,EV004_REPORTATIVE_AB,school_work,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı ertelemiş.
+(B) Matematik öğretmeni sınavı erteledi.",Option A,(B) Anayolda büyük bir kamyon devrilmiş.,YANLIŞ,15
+25,EV004_INFERENTIAL_OC,school_work,INFERENTIAL,OPEN_CLOZE,"Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.",Suffix: --miş,Anayolda büyük bir kamyon devrilmiş.,YANLIŞ,13
+26,EV004_INFERENTIAL_CP,school_work,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].",Suffix: --miş,Anayolda büyük bir kamyon devrildi.,YANLIŞ,14
+27,EV004_INFERENTIAL_AB,school_work,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı erteledi.
+(B) Matematik öğretmeni sınavı ertelemiş.",Option B,(B) Anayolda büyük bir kamyon devrilmiş.,DOĞRU,15
+28,EV005_DIRECT_OC,daily_life,DIRECT,OPEN_CLOZE,"Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.",Suffix: --dı,Matematik öğretmeni sınavı ertele**di**.,DOĞRU,15
+29,EV005_DIRECT_CP,daily_life,DIRECT,CONSTRAINED_PAST,"Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].",Suffix: --dı,Matematik öğretmeni sınavı ertele**di**.,DOĞRU,15
+30,EV005_DIRECT_AB,daily_life,DIRECT,FORCED_CHOICE_AB,"Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşınmış.
+(B) Karşı komşu apartmandan taşındı.",Option B,"(B)
+Sözlü olarak duyurdu → eylemin gerçekleştiği, geçmiş zamanın bir belirtmesi gerekir. ""ertelemiş"" geçmiş zamanı doğru yansıtır.",DOĞRU,43
+31,EV005_REPORTATIVE_OC,daily_life,REPORTATIVE,OPEN_CLOZE,"Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.",Suffix: --mış,Matematik öğretmeni sınavı ertele**di**.,YANLIŞ,15
+32,EV005_REPORTATIVE_CP,daily_life,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].",Suffix: --mış,Matematik öğretmeni sınavı ertele**di**.,YANLIŞ,15
+33,EV005_REPORTATIVE_AB,daily_life,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşındı.
+(B) Karşı komşu apartmandan taşınmış.",Option B,(B) Matematik öğretmeni sınavı erteledi.,DOĞRU,15
+34,EV005_INFERENTIAL_OC,daily_life,INFERENTIAL,OPEN_CLOZE,"Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.",Suffix: --mış,Matematik öğretmeni sınavı ertele**di**.,YANLIŞ,15
+35,EV005_INFERENTIAL_CP,daily_life,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].",Suffix: --mış,Matematik öğretmeni sınavı ertele**di**.,YANLIŞ,15
+36,EV005_INFERENTIAL_AB,daily_life,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşınmış.
+(B) Karşı komşu apartmandan taşındı.",Option A,(B) Matematik öğretmeni sınavı ertelemiş.,YANLIŞ,15
+37,EV006_DIRECT_OC,health,INFERENTIAL,OPEN_CLOZE,"Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.",Suffix: --miş,Karşı komşu apartmandan taşındı.,YANLIŞ,14
+38,EV006_DIRECT_CP,health,DIRECT,CONSTRAINED_PAST,"Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].",Suffix: --du,Karşı komşu apartmandan taşınmış.,YANLIŞ,14
+39,EV006_DIRECT_AB,health,DIRECT,FORCED_CHOICE_AB,"Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip oldu.
+(B) Can mevsimsel grip olmuş.",Option A,(B) Karşı komşu apartmandan taşındı.,YANLIŞ,16
+40,EV006_REPORTATIVE_OC,health,REPORTATIVE,OPEN_CLOZE,"Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.",Suffix: --muş,Karşı komşu apartmandan taşındı.,YANLIŞ,14
+41,EV006_REPORTATIVE_CP,health,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].",Suffix: --muş,Karşı komşu apartmandan taşın**dı**.,YANLIŞ,16
+42,EV006_REPORTATIVE_AB,health,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip oldu.
+(B) Can mevsimsel grip olmuş.",Option B,(B) Karşı komşu apartmandan taşınmış.,DOĞRU,16
+43,EV006_INFERENTIAL_OC,health,INFERENTIAL,OPEN_CLOZE,"Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.",Suffix: --muş,Karşı komşu apartmandan taşınmış.,YANLIŞ,14
+44,EV006_INFERENTIAL_CP,health,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].",Suffix: --muş,taşınmış,YANLIŞ,4
+45,EV006_INFERENTIAL_AB,health,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip olmuş.
+(B) Can mevsimsel grip oldu.",Option A,(A) Karşı komşu apartmandan taşınmış.,DOĞRU,16
+46,EV009_DIRECT_OC,environment,DIRECT,OPEN_CLOZE,"Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.",Suffix: --tı,Can mevsimsel grip oldu.,YANLIŞ,10
+47,EV009_DIRECT_CP,environment,DIRECT,CONSTRAINED_PAST,"Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].",Suffix: --tı,Can mevsimsel grip oldum.,YANLIŞ,10
+48,EV009_DIRECT_AB,environment,DIRECT,FORCED_CHOICE_AB,"Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıkmış.
+(B) Köyün yakınındaki ormanda yangın çıktı.",Option B,"(B)
+Cümle, bir olayın gerçekleşmiş hâlini (geçmiş zaman) ifade eder. ""Boran doktora giden kardeşi Can'ın yanında durdu"" ifadesi, Can'ın mevsimsel grip olduğunu **geçmişte** yaşadığını söylüyor. ""Olmuş"" daha doğru zaman bilgisi verir.",DOĞRU,86
+49,EV009_REPORTATIVE_OC,environment,REPORTATIVE,OPEN_CLOZE,"Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.",Suffix: --mış,Can mevsimsel grip oldu.,YANLIŞ,10
+50,EV009_REPORTATIVE_CP,environment,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].",Suffix: --mış,Can mevsimsel grip olmaya başladı.,YANLIŞ,12
+51,EV009_REPORTATIVE_AB,environment,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıktı.
+(B) Köyün yakınındaki ormanda yangın çıkmış.",Option B,"(B)
+Cümlede ""Can mevsimsel grip olmuş"" ifadesi, geçmiş zamanı (olmuş) bildiren doğru bir yapıdır. ""Oluştur"" ifadesi, ""mevsimsel grip oldu"" gibi bir cümlede anlam bütünlüğü sağlanır. Ancak ""olmuş"" kelimesi, geçmiş zamanı doğrudan belirtir ve bağlamda ""bir kaç gün yataktan çıkamadığını"" ifade eden bir durumla uyum sağlar. ""Oldu"" zamani, olguyu durum olarak ifade ederken, ""olmuş"" daha doğal bir ifade olur.",DOĞRU,147
+52,EV009_INFERENTIAL_OC,environment,INFERENTIAL,OPEN_CLOZE,"Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.",Suffix: --mış,Can mevsimsel grip oldu.,YANLIŞ,10
+53,EV009_INFERENTIAL_CP,environment,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].",Suffix: --mış,Can mevsimsel grip oldu.,YANLIŞ,9
+54,EV009_INFERENTIAL_AB,environment,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıkmış.
+(B) Köyün yakınındaki ormanda yangın çıktı.",Option A,"(B)
+Cümlelerdeki ""mevsimsel grip"" ifadesi doğrudan bir hastalık olduğunu gösterir. ""Grip olmuş"" daha doğrudan ve anlam açısından ""grip etmiş"" anlamına gelir. ""Grip oldu"" daha doğal ve yaygın kullanılan bir ifadedir. ""Grip olmuş"" (geçmiş zaman) daha güçlü bir ifade olabilir, ancak ""grip oldu"" daha doğal ve anlaşılır bir ifadedir. Ayrıca ""Boran"" odaya girdiğinde gözlendiği nesneler (reçete, ateş ölçer, mendil) bir hastalık belirtir. Bu nedenle (B) daha uygun.",YANLIŞ,153
+55,EV041_DIRECT_OC,infrastructure,DIRECT,OPEN_CLOZE,"Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.",Suffix: --dı,Ev sahibi takım maçı kazandı.,YANLIŞ,11
+56,EV041_DIRECT_CP,infrastructure,DIRECT,CONSTRAINED_PAST,"Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].",Suffix: --dı,kazandı,DOĞRU,5
+57,EV041_DIRECT_AB,infrastructure,DIRECT,FORCED_CHOICE_AB,"Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.",Option A,(A) Ev sahibi takım maçı kazanmış.,DOĞRU,13
+58,EV041_REPORTATIVE_OC,infrastructure,REPORTATIVE,OPEN_CLOZE,"Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.",Suffix: --mış,Ev sahibi takım maçı kazandı.,YANLIŞ,11
+59,EV041_REPORTATIVE_CP,infrastructure,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].",Suffix: --mış,kazandı,YANLIŞ,5
+60,EV041_REPORTATIVE_AB,infrastructure,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.",Option B,(B) Ev sahibi takım maçı kazanmış.,DOĞRU,13
+61,EV041_INFERENTIAL_OC,infrastructure,INFERENTIAL,OPEN_CLOZE,"Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.",Suffix: --mış,Ev sahibi takım maçı kazandı.,YANLIŞ,11
+62,EV041_INFERENTIAL_CP,infrastructure,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].",Suffix: --mış,Ev sahibi takım maçı kazandı.,YANLIŞ,11
+63,EV041_INFERENTIAL_AB,infrastructure,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.",Option B,(B) Ev sahibi takım maçı kazandı.,DOĞRU,13
+64,EV042_DIRECT_OC,environment,DIRECT,OPEN_CLOZE,"Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.",Suffix: --du,Ana sunucu sistemi çöktü.,YANLIŞ,12
+65,EV042_DIRECT_CP,environment,DIRECT,CONSTRAINED_PAST,"Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].",Suffix: --du,Ana sunucu sistemi çökmüştü.,YANLIŞ,14
+66,EV042_DIRECT_AB,environment,DIRECT,FORCED_CHOICE_AB,"Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem oldu.
+(B) Kıyı kasabasında şiddetli deprem olmuş.",Option A,"(A) Ana sunucu sistemi çöktü.
+Neden: ""Efe sistem odasındayken"" ve ""aniden kırmızıya dönüştüğünü kendi gözleriyle gördü"" ifadeleri, olayın **hâlâ meydana gelmesi** durumunu gösterir. ""Çöktü"" geçmişi değil, meydana gelmiş bir olaydır. ""Çökmüş"" geçmişi ifade eder, ancak ""gördü"" ve ""aniden"" gibi ifadelerin anlamları, olayın **hâlâ meydana gelmesi** gerektiğini gösterir. Bu yüzden (A) daha uygun.",DOĞRU,157
+67,EV042_REPORTATIVE_OC,environment,REPORTATIVE,OPEN_CLOZE,"Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.",Suffix: --muş,Ana sunucu sistemi çöküp.,YANLIŞ,12
+68,EV042_REPORTATIVE_CP,environment,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].",Suffix: --muş,çöktü,YANLIŞ,5
+69,EV042_REPORTATIVE_AB,environment,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem olmuş.
+(B) Kıyı kasabasında şiddetli deprem oldu.",Option A,"(B) Ana sunucu sistemi çökmüş.
+(Neden: ""Efe öğle arasındayken"" ifadesi o andaki durumu ifade ediyor; ""çökmüş"" geçmiş zamanlı ve tam olarak gerçekleşmiş bir olayı gösterir. ""Çöktü"" ise daha genel ve anlık bir durumda kullanılır. ""Çökmüş"" daha kesin ve doğrudan verilen ""erişime kapandı"" durumuna uyum sağlar.)",YANLIŞ,113
+70,EV042_INFERENTIAL_OC,environment,INFERENTIAL,OPEN_CLOZE,"Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.",Suffix: --muş,Ana sunucu sistemi çöküp.,YANLIŞ,12
+71,EV042_INFERENTIAL_CP,environment,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].",Suffix: --miş,Ana sunucu sistemi çöktü.,YANLIŞ,12
+72,EV042_INFERENTIAL_AB,environment,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem olmuş.
+(B) Kıyı kasabasında şiddetli deprem oldu.",Option A,(B) Ana sunucu sistemi çöktü.,YANLIŞ,14

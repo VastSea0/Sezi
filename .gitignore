@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local-only raw un-anonymized survey responses (never commit)
+data/answers_raw/

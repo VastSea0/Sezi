@@ -1,0 +1,10 @@
+﻿Item ID,Category,Condition,Task Type,Internal Expected Target,Human Majority Vote,Agreement Percent,Distribution
+EV003_DIRECT_OC,traffic,DIRECT,OPEN_CLOZE,-di,-di,60.0%,"{""-di"": 3, ""-miş"": 2}"
+EV004_DIRECT_CP,school_work,DIRECT,CONSTRAINED_PAST,-di,-miş,50.0%,"{""-miş"": 2, ""-di"": 2}"
+EV005_INFERENTIAL_CP,daily_life,INFERENTIAL,CONSTRAINED_PAST,-mış,-miş,60.0%,"{""-di"": 2, ""-miş"": 3}"
+EV007_REPORTATIVE_AB,sports,REPORTATIVE,FORCED_CHOICE_AB,-mış,(B),60.0%,"{""(B)"": 3, ""(A)"": 2}"
+EV008_REPORTATIVE_AB,technology,REPORTATIVE,FORCED_CHOICE_AB,-müş,(B),60.0%,"{""(A)"": 2, ""(B)"": 3}"
+EV010_DIRECT_CP,news_events,DIRECT,CONSTRAINED_PAST,-dı,-di,50.0%,"{""-di"": 2, ""-miş"": 2}"
+EV041_DIRECT_CP,infrastructure,DIRECT,CONSTRAINED_PAST,-dı,-di,50.0%,"{""-di"": 2, ""-miş"": 2}"
+EV041_INFERENTIAL_AB,infrastructure,INFERENTIAL,FORCED_CHOICE_AB,-mış,(A),50.0%,"{""(A)"": 2, ""(B)"": 2}"
+EV042_INFERENTIAL_OC,environment,INFERENTIAL,OPEN_CLOZE,-muş,-miş,50.0%,"{""-miş"": 2, ""-di"": 2}"

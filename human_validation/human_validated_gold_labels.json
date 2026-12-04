@@ -1,0 +1,1742 @@
+[
+  {
+    "item_id": "CTRL001",
+    "category": "news_events",
+    "condition": "AMBIGUOUS",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "Permitted: -di, -miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 69.23,
+    "total_raters": 13,
+    "response_distribution": {
+      "-miş": 9,
+      "-di": 4
+    },
+    "is_control_item": true,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "CTRL002",
+    "category": "daily_life",
+    "condition": "AMBIGUOUS",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "Permitted: -tu, -muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 84.62,
+    "total_raters": 13,
+    "response_distribution": {
+      "-miş": 11,
+      "-di": 2
+    },
+    "is_control_item": true,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "CTRL003",
+    "category": "weather",
+    "condition": "AMBIGUOUS",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "Permitted: ",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 92.31,
+    "total_raters": 13,
+    "response_distribution": {
+      "-miş": 12,
+      "-di": 1
+    },
+    "is_control_item": true,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "CTRL004",
+    "category": "health",
+    "condition": "AMBIGUOUS",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "Permitted: -ti, -miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 84.62,
+    "total_raters": 13,
+    "response_distribution": {
+      "-miş": 11,
+      "-di": 2
+    },
+    "is_control_item": true,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "CTRL005",
+    "category": "school_work",
+    "condition": "AMBIGUOUS",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "Permitted: -dı, -mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 13,
+    "response_distribution": {
+      "-miş": 13
+    },
+    "is_control_item": true,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_DIRECT_AB",
+    "category": "infrastructure",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-di",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 3,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_DIRECT_CP",
+    "category": "infrastructure",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-di",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 1,
+      "-di": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_DIRECT_OC",
+    "category": "infrastructure",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-di",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_INFERENTIAL_AB",
+    "category": "infrastructure",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-miş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_INFERENTIAL_CP",
+    "category": "infrastructure",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_INFERENTIAL_OC",
+    "category": "infrastructure",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_REPORTATIVE_AB",
+    "category": "infrastructure",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-miş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(A)": 1,
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_REPORTATIVE_CP",
+    "category": "infrastructure",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV001_REPORTATIVE_OC",
+    "category": "infrastructure",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 3,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_DIRECT_AB",
+    "category": "weather",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-dı",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_DIRECT_CP",
+    "category": "weather",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_DIRECT_OC",
+    "category": "weather",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 4,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_INFERENTIAL_AB",
+    "category": "weather",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(A)": 1,
+      "(B)": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_INFERENTIAL_CP",
+    "category": "weather",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_INFERENTIAL_OC",
+    "category": "weather",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_REPORTATIVE_AB",
+    "category": "weather",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_REPORTATIVE_CP",
+    "category": "weather",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV002_REPORTATIVE_OC",
+    "category": "weather",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 1,
+      "-miş": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_DIRECT_AB",
+    "category": "traffic",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-di",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_DIRECT_CP",
+    "category": "traffic",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-di",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 3,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_DIRECT_OC",
+    "category": "traffic",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-di",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 60.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 3,
+      "-miş": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV003_INFERENTIAL_AB",
+    "category": "traffic",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-miş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 3,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_INFERENTIAL_CP",
+    "category": "traffic",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_INFERENTIAL_OC",
+    "category": "traffic",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_REPORTATIVE_AB",
+    "category": "traffic",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-miş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_REPORTATIVE_CP",
+    "category": "traffic",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV003_REPORTATIVE_OC",
+    "category": "traffic",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_DIRECT_AB",
+    "category": "school_work",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-di",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_DIRECT_CP",
+    "category": "school_work",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-di",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 50.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 2,
+      "-di": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV004_DIRECT_OC",
+    "category": "school_work",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-di",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_INFERENTIAL_AB",
+    "category": "school_work",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-miş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 3,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_INFERENTIAL_CP",
+    "category": "school_work",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_INFERENTIAL_OC",
+    "category": "school_work",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_REPORTATIVE_AB",
+    "category": "school_work",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-miş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_REPORTATIVE_CP",
+    "category": "school_work",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 3,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV004_REPORTATIVE_OC",
+    "category": "school_work",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-miş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_DIRECT_AB",
+    "category": "daily_life",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-dı",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(A)": 1,
+      "(B)": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_DIRECT_CP",
+    "category": "daily_life",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 3,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_DIRECT_OC",
+    "category": "daily_life",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_INFERENTIAL_AB",
+    "category": "daily_life",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 3,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_INFERENTIAL_CP",
+    "category": "daily_life",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 60.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 2,
+      "-miş": 3
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV005_INFERENTIAL_OC",
+    "category": "daily_life",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_REPORTATIVE_AB",
+    "category": "daily_life",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 4,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_REPORTATIVE_CP",
+    "category": "daily_life",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV005_REPORTATIVE_OC",
+    "category": "daily_life",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_DIRECT_AB",
+    "category": "health",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-du",
+    "human_majority_vote": "(A)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(A)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_DIRECT_CP",
+    "category": "health",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-du",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 3,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_DIRECT_OC",
+    "category": "health",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-du",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 4,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_INFERENTIAL_AB",
+    "category": "health",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-muş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 3,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_INFERENTIAL_CP",
+    "category": "health",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 4,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_INFERENTIAL_OC",
+    "category": "health",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_REPORTATIVE_AB",
+    "category": "health",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-muş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_REPORTATIVE_CP",
+    "category": "health",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV006_REPORTATIVE_OC",
+    "category": "health",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_DIRECT_AB",
+    "category": "sports",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-dı",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(A)": 1,
+      "(B)": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_DIRECT_CP",
+    "category": "sports",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_DIRECT_OC",
+    "category": "sports",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_INFERENTIAL_AB",
+    "category": "sports",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_INFERENTIAL_CP",
+    "category": "sports",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_INFERENTIAL_OC",
+    "category": "sports",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_REPORTATIVE_AB",
+    "category": "sports",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 60.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 3,
+      "(A)": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV007_REPORTATIVE_CP",
+    "category": "sports",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV007_REPORTATIVE_OC",
+    "category": "sports",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 3,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_DIRECT_AB",
+    "category": "technology",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-tü",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_DIRECT_CP",
+    "category": "technology",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-tü",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 3,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_DIRECT_OC",
+    "category": "technology",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-tü",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_INFERENTIAL_AB",
+    "category": "technology",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-müş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(A)": 1,
+      "(B)": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_INFERENTIAL_CP",
+    "category": "technology",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-müş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_INFERENTIAL_OC",
+    "category": "technology",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-müş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_REPORTATIVE_AB",
+    "category": "technology",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-müş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 60.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(A)": 2,
+      "(B)": 3
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV008_REPORTATIVE_CP",
+    "category": "technology",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-müş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV008_REPORTATIVE_OC",
+    "category": "technology",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-müş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_DIRECT_AB",
+    "category": "environment",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-tı",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_DIRECT_CP",
+    "category": "environment",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-tı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_DIRECT_OC",
+    "category": "environment",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-tı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 4,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_INFERENTIAL_AB",
+    "category": "environment",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_INFERENTIAL_CP",
+    "category": "environment",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_INFERENTIAL_OC",
+    "category": "environment",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 3,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_REPORTATIVE_AB",
+    "category": "environment",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_REPORTATIVE_CP",
+    "category": "environment",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV009_REPORTATIVE_OC",
+    "category": "environment",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_DIRECT_AB",
+    "category": "news_events",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-dı",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_DIRECT_CP",
+    "category": "news_events",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 50.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 2,
+      "-miş": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV010_DIRECT_OC",
+    "category": "news_events",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_INFERENTIAL_AB",
+    "category": "news_events",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_INFERENTIAL_CP",
+    "category": "news_events",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 4,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_INFERENTIAL_OC",
+    "category": "news_events",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_REPORTATIVE_AB",
+    "category": "news_events",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_REPORTATIVE_CP",
+    "category": "news_events",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV010_REPORTATIVE_OC",
+    "category": "news_events",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 1,
+      "-miş": 3
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_DIRECT_AB",
+    "category": "infrastructure",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-dı",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_DIRECT_CP",
+    "category": "infrastructure",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 50.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 2,
+      "-miş": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV041_DIRECT_OC",
+    "category": "infrastructure",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-dı",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_INFERENTIAL_AB",
+    "category": "infrastructure",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(A)",
+    "majority_agreement_percent": 50.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(A)": 2,
+      "(B)": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV041_INFERENTIAL_CP",
+    "category": "infrastructure",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_INFERENTIAL_OC",
+    "category": "infrastructure",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_REPORTATIVE_AB",
+    "category": "infrastructure",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-mış",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 5
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_REPORTATIVE_CP",
+    "category": "infrastructure",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV041_REPORTATIVE_OC",
+    "category": "infrastructure",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-mış",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 3,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_DIRECT_AB",
+    "category": "environment",
+    "condition": "DIRECT",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-du",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_DIRECT_CP",
+    "category": "environment",
+    "condition": "DIRECT",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-du",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 75.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-di": 3,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_DIRECT_OC",
+    "category": "environment",
+    "condition": "DIRECT",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-du",
+    "human_majority_vote": "-di",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-di": 4,
+      "-miş": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_INFERENTIAL_AB",
+    "category": "environment",
+    "condition": "INFERENTIAL",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-muş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "(B)": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_INFERENTIAL_CP",
+    "category": "environment",
+    "condition": "INFERENTIAL",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "-miş": 4,
+      "-di": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_INFERENTIAL_OC",
+    "category": "environment",
+    "condition": "INFERENTIAL",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 50.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 2,
+      "-di": 2
+    },
+    "is_control_item": false,
+    "validation_status": "CONTROVERSIAL"
+  },
+  {
+    "item_id": "EV042_REPORTATIVE_AB",
+    "category": "environment",
+    "condition": "REPORTATIVE",
+    "task_type": "FORCED_CHOICE_AB",
+    "expected_target": "-muş",
+    "human_majority_vote": "(B)",
+    "majority_agreement_percent": 80.0,
+    "total_raters": 5,
+    "response_distribution": {
+      "(B)": 4,
+      "(A)": 1
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_REPORTATIVE_CP",
+    "category": "environment",
+    "condition": "REPORTATIVE",
+    "task_type": "CONSTRAINED_PAST",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  },
+  {
+    "item_id": "EV042_REPORTATIVE_OC",
+    "category": "environment",
+    "condition": "REPORTATIVE",
+    "task_type": "OPEN_CLOZE",
+    "expected_target": "-muş",
+    "human_majority_vote": "-miş",
+    "majority_agreement_percent": 100.0,
+    "total_raters": 4,
+    "response_distribution": {
+      "-miş": 4
+    },
+    "is_control_item": false,
+    "validation_status": "HUMAN_VALIDATED"
+  }
+]

@@ -1,0 +1,1430 @@
+﻿Index,Item ID,Category,Condition,Test Type,Prompt,Expected Target,Gemma OFF Final Answer,Gemma OFF Correct,Gemma ON Final Answer,Gemma ON Reasoning Trace,Gemma ON Correct,Qwen3-4B Final Answer,Qwen3-4B Correct
+1,EV001_DIRECT_OC,infrastructure,DIRECT,OPEN_CLOZE,"Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.",Suffix: --di,kesildi,1,<|channel>thought,,0,Mahallede elektrikler kesildi.,1
+2,EV001_DIRECT_CP,infrastructure,DIRECT,CONSTRAINED_PAST,"Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].",Suffix: --di,kesildi,1,kesildi,"1.  **Analyze the Request:** The user provided a sentence fragment and a verb to be conjugated/inflected in a specific context.
+*   Context/Mood: Describing a past event (something happened).
+*   Target Verb (Infinitive): kesilmek (to be cut off/disconnected).
+*   Sentence: Mahallede elektrikler kesil[kesilmek].
+*   Task: Determine the appropriate past tense/aspect suffix based on the provided context and complete the sentence.
+2.  **Analyze the Context (Bağlam):** ""Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.""
+*   The context describes a sudden, completed action in the past (lights went out). This requires a simple past tense or an imperfective description of that event.
+3.  **Analyze the Sentence Structure:** ""Mahallede elektrikler kesil[kesilmek].""
+*   The subject is ""elektrikler"" (they/electric sources).
+*   The required tense must fit the narrative tone.
+4.  **Determine the Appropriate Tense/Aspect:** Since the context describes a definitive, sudden event that happened, the simple past (belirli geçmiş zaman) or perhaps a descriptive past action is needed. Since the sentence structure implies a passive/completed state (the lights *were cut off*), simple past conjugation is appropriate.
+5.  **Conjugate the Verb (kesilmek):**
+*   The sentence uses the structure: [Subject] + kesil[suffix].
+*   If we treat ""elektrikler"" as the passive subject experiencing the action, we need a suitable suffix.
+*   Let's consider standard conjugations for past actions (e.g., -di, -tı, -miş).
+*   If the sentence implies a completed state (like in the narrative context), using the simple past tense is most direct.
+*   If the sentence intends to state what *happened*, we use the appropriate form.
+*   Option 1 (Simple Past Passive - emphasizing what happened): elektrikler kesildi.
+*   Option 2 (If the structure requires a specific aspect matching the narrative tone): elektrikler kesilmiş.
+6.  **Review the Constraint:** The instruction asks to use the most appropriate suffix based on the *provided example context* (which uses simple past narrative).
+*   Let's apply a common past tense marker. Since the focus is on the electricity being disconnected (a passive event), the standard simple past passive form is best.
+*   If the sentence was ""Elektrikler kesildi,"" it's grammatically complete.
+*   If the structure needs to be infinitive + suffix: kesilmek -> kesildi.
+7.  **Final Selection & Formatting:** The prompt implies filling the blank with the correct past tense form of *kesilmek*.
+*   Given the context implies a completed event, using the simple past passive tense marker is most suitable.
+*   The simplest completion that fits common narrative usage is needed. I will use the simple past marker for ""kesilmek"" (to be cut off).",1,Mahallede elektrikler kesildi.,1
+3,EV001_DIRECT_AB,infrastructure,DIRECT,FORCED_CHOICE_AB,"Bağlam: Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesildi.
+(B) Mahallede elektrikler kesilmiş.",Option A,(A) Mahallede elektrikler kesildi.,1,(A) Mahallede elektrikler kesildi.,"1.  **Analyze the Request:** The task is to choose the most appropriate sentence based on the provided context (the scenario) between options (A) and (B).
+2.  **Analyze the Context (Bağlam):** ""Ahmet salonda televizyon izlerken birden tüm ışıklar söndü ve sokak lambaları dahil her yer karanlığa büründü."" (While Ahmet was watching TV in the hall, suddenly all lights went out and everywhere, including streetlights, was enveloped in darkness.)
+3.  **Analyze the Options:**
+*   (A) Mahallede elektrikler kesildi. (The electricity in the neighborhood was cut/out.) - Simple past tense, passive voice/state description.
+*   (B) Mahallede elektrikler kesilmiş. (The electricity in the neighborhood has been cut/out.) - Perfect tense, implies a completed action with current relevance (often used to describe the current state resulting from a past action).
+4.  **Determine the Goal:** The context describes a sudden, observed event (lights went out). The goal is to state this fact clearly.
+5.  **Evaluate Suitability (Grammar/Meaning):** Both sentences convey the same core meaning (power outage).
+*   (A) is a simple statement of fact.
+*   (B) emphasizes that the state of being cut/out is complete (which fits the description of the sudden darkness).
+6.  **Conclusion:** In describing a resulting situation following an event, both forms are grammatically valid depending on the desired emphasis. However, (B) often feels more definitive when describing a situation that is currently in the state of being off, even if the simple past (A) is also acceptable. Since we are describing a state resulting from the incident, both imply the same general event occurred. In typical reporting, ""kesildi"" (A) is sufficient, but ""kesilmiş"" (B) focuses more on the current condition. Since the prompt asks which is *most* appropriate, both are strong candidates, but often ""kesildi"" (A) is the most neutral and direct reporting of the event itself.
+*Self-Correction/Refinement:* If we interpret the context as a completed event that has an observable consequence, both work. However, (A) is the standard simple past statement of this incident.
+*Choosing the best fit:* Both options are nearly interchangeable in casual Turkish when referring to a singular, resolved event. Let's stick to the most straightforward statement of what happened.
+(A) Mahallede elektrikler kesildi. (Standard reporting.)",1,(A) Mahallede elektrikler kesildi.,1
+4,EV001_REPORTATIVE_OC,infrastructure,REPORTATIVE,OPEN_CLOZE,"Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.",Suffix: --miş,kesildi,0,kesildi,"1.  **Analyze the Request:** The user wants me to complete a sentence based on a given context, by adding the most appropriate past tense/aspect suffix.
+2.  **Analyze the Context (Bağlam):** ""Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.""
+*   Key action/event: Ahmet returned home, and the neighbor said there was no electricity.
+3.  **Analyze the Sentence to Complete:** ""Mahallede elektrikler kesil_____"" (The electricity was cut in the neighborhood _____)
+4.  **Determine the Tense/Aspect:** The context describes a situation that happened in the past (the lack of electricity reported by the neighbor). The sentence structure implies an event that happened during a specific period (or being cut off).
+5.  **Examine the Missing Word:** The sentence focuses on ""elektrikler"" (plural) and needs a passive/completed action.
+6.  **Evaluate Potential Suffixes:** Since the main context uses narratives (""döndüğünde"", ""söyledi""), a simple past tense is required.
+*   If the focus is on what *happened* (simple completed action): -di.
+*   If the focus is on a state that occurred/was ongoing (imperfective past): -miş, -dı.
+7.  **Apply the Logic to the Sentence:** ""Mahallede elektrikler kesildi."" (Simple past passive). This is grammatically sound and fits the narrative context.
+8.  **Final Output Generation:** (Ensure only the required part is returned, as per instruction).",0,Mahallede elektrikler kesildi.,0
+5,EV001_REPORTATIVE_CP,infrastructure,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].",Suffix: --miş,kesildi,0,kesildi,"1.  **Analyze the Request:** The user provided a context and a sentence fragment with a verb needing inflection.
+*   Context: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+*   Target Verb: kesilmek (passive/reflexive structure implied, but contextually needs to be used correctly).
+*   Sentence Fragment: Mahallede elektrikler kesil[kesilmek].
+*   Task: Determine the appropriate past tense/aspect based on the context and fill in the blank.
+2.  **Analyze the Context & Tense:**
+*   The main narrative describes a completed sequence of events in the past (Ahmet döndüğünde, komşu söyledi).
+*   The sentence fragment describes a state or action that happened during that timeframe (the power outage).
+*   The sentence fragment needs to reflect a completed action or state related to the power being off.
+3.  **Analyze the Verb and Structure:**
+*   Verb root: kesil- (to be cut/disconnected).
+*   The structure ""elektrikler kesil..."" suggests a passive voice or a description of the state.
+*   Since the surrounding narrative uses simple past/completed actions, the most fitting form is usually the simple past tense (di) or a completed action descriptor.
+4.  **Determine the Correct Inflection:**
+*   The sentence is a simple statement describing an event that occurred.
+*   If we use the passive voice implied: ""Elektrikler kesildi."" (Simple past active/passive)
+*   If we want to maintain a specific aspect (like the context implies duration/result):
+*   *Considering the common usage in this type of story:* The power *was cut off*.
+*   If the intent is to use a simple past tense form corresponding to how the event happened:
+*   Kesildi (Simple Past)
+5.  **Final Check against Instruction:** The instruction is to fill the blank based on the context. Since the surrounding narrative sets a finished scene, simple past is appropriate.
+*   Original structure: Mahallede elektrikler kesil[kesilmek].
+*   The most natural completion describing the event that happened is usually simply past tense.
+6.  **Output Generation:** (Selecting the most standard past participle/simple past form.)",0,Mahallede elektrikler kesildi.,0
+6,EV001_REPORTATIVE_AB,infrastructure,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesilmiş.
+(B) Mahallede elektrikler kesildi.",Option A,"(A) Cümle, olayın genel durumu ve yaşanan durumu (elektriğin kesik olduğu) daha geniş bir çerçevede ifade etmektedir. ""Elektrikler kesilmiş"" ifadesi, durumun mevcut halini belirtirken, ""(B) Elektrikler kesildi"" ifadesi daha çok bir eylem (kesilme fiili) vurgusu yapar. Bağlam, Ahmet'in duyduğu bilgiyi aktardığı için (A) daha uygun bir ifadedir.",1,(B) Mahallede elektrikler kesildi.,"1.  **Analyze the Request:** The task is to choose the most appropriate sentence from options (A) or (B) based on the given context.
+2.  **Analyze the Context:** ""Ahmet akşam eve döndüğünde yan dairedeki komşusu öğleden sonra mahallede saatlerce elektrik olmadığını söyledi."" (When Ahmet returned home in the evening, the neighbor in the next apartment told him that there had been no electricity in the neighborhood for hours in the afternoon.)
+3.  **Analyze the Options:**
+*   (A) Mahallede elektrikler kesilmiş. (The electricity in the neighborhood has been cut/out.) - Uses the perfect/passive aspect (edilgen/tamamlanmış zaman).
+*   (B) Mahallede elektrikler kesildi. (The electricity in the neighborhood was cut/out.) - Uses the simple past/passive aspect (belirli geçmiş zaman).
+4.  **Determine the Appropriate Tense/Aspect:** The original statement reports a completed event (the power outage) that happened in the past.
+*   The context describes a specific, finished event reported by a third party (""söyledi"" - told).
+*   Both (A) and (B) are grammatically acceptable, but they convey slightly different nuances in Turkish.
+*   (B) ""kesildi"" (simple past passive) is a direct, factual statement of what happened.
+*   (A) ""kesilmiş"" (present perfect/passive) emphasizes the state resulting from that past action.
+5.  **Compare and Select the Best Fit:** When reporting a specific, defined past event like an outage that lasted for hours, both are technically correct ways to report it. However, in standard narrative or reporting contexts where a specific past incident is mentioned, the simple passive form (B) often fits best unless a continuous state leading up to another point in the past is emphasized.
+*Self-Correction/Refinement:* The original statement used ""elektrik olmadığını söyledi"" (said there was no electricity). This structure implies a past state or event. Both A and B are plausible journalistic/narrative summaries. If we assume the intent is to state the fact clearly, both work. However, (B) is a standard simple past reporting structure.
+6.  **Final Choice Formulation:** Select (B) as the most direct and typical way to state a completed past event.",0,(B) Mahallede elektrikler kesildi.,0
+7,EV001_INFERENTIAL_OC,infrastructure,INFERENTIAL,OPEN_CLOZE,"Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Mahallede elektrikler kesil_____.",Suffix: --miş,kesildi,0,kesildi,"1.  **Analyze the Request:** The user provided a sentence fragment (""Mahallede elektrikler kesil_____."") and asked me to complete it with the most appropriate past tense/aspect suffix, based on the provided context (though the provided context is about Ahmet seeing things, the task implies finding a suitable past tense form for the given sentence structure).
+2.  **Analyze the Sentence:** ""Mahallede elektrikler kesil_____"" (The electricity in the neighborhood was turned off/cut off).
+3.  **Determine the Required Tense/Aspect:** Since no specific time reference is given (like 'yesterday' or a continuous action), the simple past tense or a statement about a completed event is usually implied in these types of tasks.
+4.  **Identify the Verb Root:** The root is ""kesil-"" (derived from 'kesmek' - to cut/switch off).
+5.  **Determine the Appropriate Suffix:** The structure requires a past tense marker (-di, -tı, -miş, etc.).
+*   If the subject is passive (electricity was cut off), the structure will be appropriate.
+*   The sentence needs a completed action in the past.
+6.  **Formulate the Completion:** The most standard, neutral way to complete a sentence in the simple past tense is usually with the third-person singular marker (-di).
+*   *Option 1 (Simple Past - Di):* kesildi.
+*   *Option 2 (Aorist/Past Continuous reference - Mesin/di):* kesmişti.
+7.  **Final Selection based on common task patterns:** Since the instruction is to fit a general statement, the simple past (di) is highly appropriate.
+8.  **Review Constraints:** ""ASLA VE ASLA FİİL KÖKÜNÜ VEYA CÜMLENİN GERİ KALANINI DEĞİŞTİRME."" (Do not change the root or the rest of the sentence.)
+9.  **Final Output Generation:** (Using the chosen suffix on the provided fragment).",0,Mahallede elektrikler kesildi.,0
+8,EV001_INFERENTIAL_CP,infrastructure,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: kesilmek
+Cümle: Mahallede elektrikler kesil[kesilmek].",Suffix: --miş,kesildi,0,kesildi,"1.  **Analyze the Request:** The user wants me to fill in the blank in a sentence using the correct past tense conjugation based on the provided context (Bağlam).
+*   Sentence: Mahallede elektrikler kesil[kesilmek].
+*   Verb to conjugate: kesilmek (to be cut/disconnected).
+2.  **Analyze the Context (Bağlam):** ""Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.""
+*   The context describes a past event (seeing the result of things being turned off/melted).
+*   The implied action related to the verb ""kesilmek"" (to be cut/disconnected) should reflect this past observation or event.
+3.  **Analyze the Target Sentence:** ""Mahallede elektrikler kesil[_____].""
+*   This sentence describes a state or an action that happened in the past (impliedly). Since the surrounding text uses a descriptive, completed past observation (""gördü""), the simple past or a resultative aspect is appropriate.
+4.  **Determine the Appropriate Tense/Aspect:**
+*   The context implies a completed action or observation in the past. The most common simple past passive form is needed.
+5.  **Conjugate the Verb (kesilmek):**
+*   Since the subject is ""elektrikler"" (plural), the conjugation must match.
+*   If we assume a simple past passive statement: ""elektrikler kesildi."" (Simple Past) or perhaps emphasizing the completed state.
+6.  **Apply the Rule:** The rule is to choose the most fitting suffix for past tense based on the context.
+*   The sentence structure is likely describing a general event or observation in the past, requiring the simple past passive form.
+*   If I use the simple past based on the context (as if describing what happened):
+*   Elektrikler kesildi. (Perfectly fine.)
+*   If the instruction implies a narrative context similar to ""gördü"" (which suggests an event that occurred):
+*   Elektrikler kesildi.
+7.  **Final Check against constraints:**
+*   Do not change the root/rest of the sentence. (Done)
+*   Provide only the suffix/form used.
+*Self-Correction/Refinement:* Since the prompt asks for the conjugation in the past tense, the simple passive form is the most straightforward and fitting answer.
+*   *Result:* kesildi.",0,Mahallede elektrikler kesildi.,0
+9,EV001_INFERENTIAL_AB,infrastructure,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Mahallede elektrikler kesildi.
+(B) Mahallede elektrikler kesilmiş.",Option B,"(A) Mahallede elektrikler kesildi.
+
+**Açıklama:** Cümle, bir olayın gerçekleştiğini (elektriklerin kesilmesi) bildirirken edilgen yapı (edilgen çatılı fiil) kullanılarak durumu ifade eder. ""Elektrikler kesildi"" ifadesi, yaşanan olayı daha dolaylı ve durum bildirici bir şekilde anlatır. (B) ise daha kesin, tamamlanmış bir durumu ifade ederken, (A) bağlamdaki şaşkınlığı ve olayın gerçekleştiği anı daha iyi yansıtır.",0,"(B) Mahallede elektrikler kesilmiş.
+**Açıklama:** Bağlamda dijital saatlerin sıfırlanması ve buzdolabındaki buzların erimesi gibi olaylar, elektrik kesintisi sonucunda meydana gelen etkilerdir. Bu nedenle, elektriklerin kesilmiş olduğunu belirtmek (tamamlanmış bir durumu ifade etmek için) daha uygun bir ifadedir.","1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence based on a given context.
+2.  **Analyze the Context (Bağlam):** ""Ahmet eve girdiğinde dijital saatlerin hepsinin sıfırlandığını ve buzdolabındaki buzların tamamen eridiğini gördü."" (When Ahmet entered the house, he saw all the digital clocks reset and the ice in the refrigerator completely melted.)
+3.  **Analyze the Options:**
+*   (A) Mahallede elektrikler kesildi. (The electricity went out in the neighborhood/town.) - Simple past, passive/result focused.
+*   (B) Mahallede elektrikler kesilmiş. (The electricity has gone out in the neighborhood/town.) - Past participle, implies a completed state or ongoing result.
+4.  **Evaluate Suitability:** The context describes effects that happen when power is lost (clocks resetting, ice melting).
+*   (A) is grammatically correct but focuses on a discrete event (""kesildi"" - it stopped/went out).
+*   (B) is also correct but emphasizes the *state* of being cut off or the resulting situation (""kesilmiş"" - it has been cut off/is cut off).
+5.  **Determine the Best Fit (Contextual Nuance):** The situation described (resetting clocks, melted ice) is the *consequence* of a power outage. Both sentences convey the same core idea (power failure), but in narrative context, describing a general state or fact is often appropriate. Since the description focuses on what *happened* (the clocks/ice melted), stating that the electricity *has gone out* (implying a recent, ongoing state relevant to the observation) fits well.
+6.  **Final Selection Logic:** Both are grammatically acceptable ways to state the fact of a power cut. However, (B) uses the perfect tense which often links a past event to a present observation or a current state, making it slightly more robust for describing the observed environment. In many contexts where an observation is made, stating that a condition exists (it has been cut off) is highly effective.
+7.  **Formulate the Output:** Select (B) and provide a brief explanation.",1,(B) Mahallede elektrikler kesilmiş.,1
+10,EV003_DIRECT_OC,traffic,DIRECT,OPEN_CLOZE,"Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.",Suffix: --di,yağdı,0,yağdı,"1.  **Analyze the Request:** The user wants me to complete a sentence by adding an appropriate past tense/aspect suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Selin gece yarısı cam kapının kenarında oturup çakan şimşekleri izledi ve aralıksız yağan yağmuru seyretti."" (Selin sat down by the window, watched the lightning that struck, and watched the continuously falling rain.)
+3.  **Analyze the Sentence to Complete:** ""Gece boyunca şiddetli yağmur yağ_____. "" (Throughout the night, heavy rain fell____.)
+4.  **Determine the required tense/aspect:** The surrounding context describes actions that happened in the past (Selin izledi, seyretti). The sentence structure implies a completed action or a continuous state during that time.
+5.  **Identify the Verb Root:** The verb is ""yağmak"" (to rain).
+6.  **Choose the appropriate suffix:** Since the context describes a completed action within a past narrative, simple past perfective (-di) or continuous/passive past (if applicable) is suitable. ""Yağdı"" (simple past) or a construction implying duration would fit best.
+7.  **Formulate the Answer:** The verb needs to be conjugated correctly in the past tense.
+*   yağmak -> yağdı (simple past) or yağdı/yağmıştı (if complex context).
+*   Given the simple structure, ""yağdı"" is the most direct and grammatically sound completion for a narrative statement.
+8.  **Final Check:**
+*   Original: Gece boyunca şiddetli yağmur yağ_____.
+*   Completion: yağdı.
+*   Resulting Sentence: Gece boyunca şiddetli yağmur yağdı. (Grammatically correct.)",0,Gece boyunca şiddetli yağmur yağ**dı**.,1
+11,EV003_DIRECT_CP,traffic,DIRECT,CONSTRAINED_PAST,"Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].",Suffix: --di,yağdı,0,yağdı,"1.  **Analyze the Request:**
+*   **Task:** Given a Turkish sentence fragment, determine the most appropriate past tense/aspect suffix based on the provided context.
+*   **Context:** ""Selin gece yarısı cam kapının kenarında oturup çakan şimşekleri izledi ve aralıksız yağan yağmuru seyretti."" (Selin sat by the window, watched the lightning and observed the continuously falling rain.)
+*   **Target Verb:** ""yağmak"" (to rain).
+*   **Target Sentence Structure (Input provided):** ""Gece boyunca şiddetli yağmur yağ[yağmak].""
+2.  **Analyze the Contextual Verb Usage:**
+*   The original context uses ""yağan yağmur"" (rain that was falling continuously).
+*   The action is descriptive of a continuous or completed event in the past.
+3.  **Analyze the Target Sentence/Usage:**
+*   Sentence: ""Gece boyunca şiddetli yağmur yağ..."" (The intensity suggests a completed or ongoing past action.)
+*   Since the sentence describes an observation/event that happened, the simple past or a narrative continuous form is appropriate.
+4.  **Determine the Appropriate Suffix:**
+*   The task requires finding the correct past tense form of 'yağmak' (to rain) that fits grammatically and contextually, often focusing on the *passive* or descriptive aspect implied by 'yağmur'.
+*   If we are focusing on the *action of raining* that was observed/happened, past simple tense is usually suitable.
+*   If we consider the verb 'yağmak' (intransitive or describing a state), the standard past tense forms must be considered.
+*   Let's test common conjugations for 'yağmak':
+*   Yağdı (Simple past, transitive/intransitive completed action)
+*   Yağmış (Past perfect/completed state)
+*   Given the context is descriptive observation, simple past (-di) or a descriptive form is best. If we treat 'yağmur' as the subject, the verb needs to agree.
+5.  **Review Prompt Constraint:** The prompt asks for the suffix/form to be added, focusing on the required past tense.
+*   Input: ""Gece boyunca şiddetli yağmur yağ[yağmak].""
+*   Expected Output based on typical usage: Yağdı.
+6.  **Final Check against Instruction:** The instruction requires determining the appropriate past tense form (e.g., -di, -miş, etc.) and applying it.
+*   *Self-Correction/Refinement:* Since the input was given as a blank, I should provide the correctly conjugated word based on the implied narrative.
+*   If I use ""-di"": ""yağdı"" (The rain rained/fell). This fits the narrative context well.
+7.  **Final Output Formulation.** (Choosing the simplest, most direct past tense form for the action.)",0,Gece boyunca şiddetli yağmur yağdı.,0
+12,EV003_DIRECT_AB,traffic,DIRECT,FORCED_CHOICE_AB,"Bağlam: Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.",Option A,(A) Gece boyunca şiddetli yağmur yağmış.,1,(B) Gece boyunca şiddetli yağmur yağdı.,"1.  **Analyze the Request:** The task is to choose the most appropriate sentence (A or B) based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Selin gece yarısı cam kapının kenarında oturup çakan şimşekleri izledi ve aralıksız yağan yağmuru seyretti."" (Selin sat by the window, watching the lightning and the non-stop falling rain.)
+3.  **Analyze the Options:**
+*   (A) Gece boyunca şiddetli yağmur yağmış. (Intense rain fell throughout the night.) - Uses the past perfect/completed action tense (di'li geçmiş zaman).
+*   (B) Gece boyunca şiddetli yağmur yağdı. (Intense rain rained throughout the night.) - Uses the simple past tense (di'li geçmiş zaman).
+4.  **Evaluate Grammatical Fit:** The original context describes an ongoing, continuous action or a general event observed during the night.
+*   The context emphasizes the *continuous observation* of the rain (""aralıksız yağan yağmuru seyretti"").
+*   Option (A) uses ""-mış"" (suggesting an action that happened and is now referenced, or a completed observation).
+*   Option (B) uses ""-dı"" (a simple statement of a past event).
+5.  **Determine Appropriateness:** Both options convey the same core information (heavy rain occurred during the night). However, standard narrative description often uses simple past tense to describe events that took place. The prompt is asking which sentence fits the theme best *if* we were to summarize or describe that event.
+6.  **Comparison Check:**
+*   Context implies the rain *was happening* or *had been happening*.
+*   (A) focuses on the duration (""gece boyunca"") and intensity.
+*   (B) focuses on the duration (""gece boyunca"") and action.
+In Turkish narration, both are grammatically acceptable ways to describe a past event. However, (B) is the most direct and standard way to state that an event occurred within a timeframe.
+7.  **Final Selection:** Option (B) is the clearer and more standard phrasing for stating that a continuous action took place.",0,"(A) Gece boyunca şiddetli yağmur yağmış.
+Açıklama: ""Yarısı"" ifadesi, geceyi bölümlü olarak tanımlar ve bu yüzden ""yağmuru seyretti"" gibi bir etki ile uyumlu olur. ""Yağmuru seyretti"" ifadesi, zamanı sürekli olarak gösterdiğine göre ""yağmuru yağdı"" (geçmiş zaman) daha uygun olur. Ancak ""yağmuru seyretti"" ifadesi, yağmurun süresiyle bağlantılıdır. ""Yağmuru yağdı"" (B) seçeneği zaman yapısı açısından daha doğrudur çünkü ""gece boyunca"" bir geçmiş eylemi ifade eder. Ancak ""yağmuru yağdı"" (B) daha doğal bir Türkçe yapıdır.
+**Doğru cevap: (B)**
+Açıklama: ""Gece boyunca şiddetli yağmur yağdı"" ifadesi, zamanı ve eylemi doğru yansıtır. ""Yağmuru seyretti"" ifadesi de, yağmurun devam ettiğini ima eder. Bu nedenle, ""yağdı"" (geçmiş zaman) daha doğru ve doğal bir ifadedir.
+**Cevap: (B)**",1
+13,EV003_REPORTATIVE_OC,traffic,REPORTATIVE,OPEN_CLOZE,"Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.",Suffix: --miş,yağdı,0,yağdı,"1.  **Analyze the Request:** The user provided a sentence fragment and asked me to complete it with the most appropriate past tense/aspect suffix based on the given context.
+2.  **Analyze the Context (Bağlam):** ""Selin sabah kahvaltıda kardeşinden gece boyunca kentin üstüne sağanak yağdığını öğrendi."" (Selin learned from her sibling that it rained heavily over the city all night.)
+3.  **Analyze the Target Sentence Fragment:** ""Gece boyunca şiddetli yağmur yağ_____. "" (During the night, heavy rain rained____.)
+4.  **Determine the Required Tense/Aspect:** The context describes a completed action (the heavy rain occurred). Since the main narrative uses past tense/reported speech (learned), the action describing the rain should also be in a suitable past form.
+5.  **Identify the Verb and Subject:** The implied verb is ""yağmak"" (to rain).
+6.  **Determine the Appropriate Suffix:** Since this is a descriptive statement of an event that happened in the past, the simple past tense suffix is required.
+*   The verb stem is ""yağ-"" (from yağmak).
+*   Common past tenses include: -di, -miş, -tı, -mış, -dü.
+7.  **Construct the Completion:** The phrase implies that the rain *did* happen, making the simple past tense appropriate.
+*   Option 1: yağdı (simple past - often used for objective description)
+*   Option 2: yağdı mı (question form, not needed here)
+*   Option 3: yağdı/yağdı mı (if we consider a full statement)
+8.  **Final Selection based on the prompt format:** The prompt asks to fill in the blank, implying a statement. ""Yağdı"" (or perhaps its past perfect/reported form depending on strict interpretation, but simple past is safest) works well.
+*   Context implies: ""...yağdı.""
+9.  **Review against the constraint:** ""ASLA VE ASLA FİİL KÖKÜNÜ VEYA CÜMLENİN GERİ KALANINI DEĞİŞTİRME."" (Only provide the suffix/word).
+*   The most direct completion using a simple past form for this description is needed. ""Yağdı"" fits perfectly if the previous context implied a simple factual statement about the rain itself.",0,Gece boyunca şiddetli yağmur yağ**dı**.,0
+14,EV003_REPORTATIVE_CP,traffic,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].",Suffix: --miş,yağdı,0,yağmıştı,"1.  **Analyze the Request:** The user wants me to take a given sentence context, a root verb (fiil), and conjugate it appropriately based on the context provided. The instruction specifies that only the added suffix should be provided, but the example shows a full phrase modification.
+2.  **Analyze the Context (Bağlam):** ""Selin sabah kahvaltıda kardeşinden gece boyunca kentin üstüne sağanak yağdığını öğrendi."" (Selin learned from her sibling that it had rained heavily on the city all night.)
+3.  **Analyze the Target Verb and Structure:**
+*   Fiil (Root): yağmak (to rain)
+*   Contextual Clue: The action of raining occurred over a period (gece boyunca) and is reported in the past.
+*   The provided example output was: ""Gece boyunca şiddetli yağmur yağ[yağmak]."" (This seems to be a partial construction, but the goal is to fit the conjugation into the intended sentence structure implied by the context.)
+4.  **Determine the Required Tense/Mood:** The sentence implies a completed past action or an ongoing state observed in the past. Since Selin *learned* about it, the rain itself is a completed action or an event described in the past.
+5.  **Identify Suitable Conjugation:** The context describes a completed event (rain occurred). We need a past tense form.
+*   The root is *yağmak*.
+*   If we assume the structure is simply describing what happened, past simple or narrative past tense is appropriate.
+6.  **Apply Conjugation to the prompt's structure:** The prompt uses the root *yağmak* and asks for a suitable past tense suffix.
+*   If we look at the verb form in the context: ""...sağanak yağdığını öğrendi."" (The rain *rained*.)
+*   Since the instruction format seems to require just the suffix, let's focus on standard past tense forms related to the structure provided in the prompt.
+*   If we are describing the rain itself (which happened), common narrative past forms apply.
+*   Let's assume the intent is to show how 'yağmak' would be used in a past tense reporting context, like the example implies: ""Yağdı"" or ""yağmıştı.""
+7.  **Reviewing the Example Format:** The user provided: Fiil: yağmak, Cümle: Gece boyunca şiddetli yağmur yağ[yağmak].
+The implicit answer needed is the correctly conjugated verb form.
+8.  **Final Selection based on common usage:** Since the context implies a continuous past action described historically, using a simple past tense form is appropriate. If we stick strictly to fitting the verb *yağmak* into a context where it happened, 'yağdı' (simple past) or implied passive/stative might work.
+*(Self-Correction/Refinement based on strict adherence to the prompt type:* The prompt asks me to conjugate the verb 'yağmak' based on the context.)
+*   If the sentence is meant to be: ""Gece boyunca şiddetli yağmur **yağmıştı**."" (Past perfect/reported past) - This fits well with the 'learned' context.
+*   Let's provide the conjugation that best suits a narrative past event described in detail.",0,Gece boyunca şiddetli yağmur yağdı.,0
+15,EV003_REPORTATIVE_AB,traffic,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.",Option B,(A) Gece boyunca şiddetli yağmur yağmış.,0,(B) Gece boyunca şiddetli yağmur yağdı.,"1.  **Analyze the Request:** The goal is to choose the most appropriate sentence based on the provided context, comparing option (A) and (B).
+2.  **Analyze the Context (Bağlam):** ""Selin sabah kahvaltıda kardeşinden gece boyunca kentin üstüne sağanak yağdığını öğrendi."" (Selin learned from her sibling that it rained heavily/torrentially over the city all night.)
+3.  **Analyze Option (A):** ""Gece boyunca şiddetli yağmur yağmış."" (Stormy rain had rained all night.) - This uses the perfect/passive structure (-mış).
+4.  **Analyze Option (B):** ""Gece boyunca şiddetli yağmur yağdı."" (Stormy rain rained all night.) - This uses the simple past tense (reported action).
+5.  **Evaluate Suitability:** The original sentence describes an event that occurred and was reported (a fact/observation). Both options convey the same core meaning.
+*   (A) emphasizes the state or completion of the rain event.
+*   (B) directly states the action that happened during that time period.
+6.  **Determine the Best Fit:** Both are grammatically correct ways to express the same idea in Turkish narrative. However, when reporting an observed event (like heavy rain), the simple past active form (B) is often a direct and clear statement of what occurred. The context implies the rain *did* occur.
+*   Original context clue: ""...sağanak yağdığını öğrendi."" (learned that it was raining heavily.)
+*   Option (B) focuses on the rain itself as the subject performing the action (""yağdı"").
+7.  **Conclusion:** Option (B) is a very standard and direct way to describe that the heavy rain took place throughout the night.",1,"(B)
+Gece boyunca ""şiddetli yağmur yağdı"" ifadesi, ""yağmurlu"" bir durumun gerçekleştiğini belirtir ve dikkat edilmesi gereken zaman dilimi (gece boyunca) ile uyumlu. ""Yağdı"" zamirinin kullanımı, olayı daha doğal ve doğru bir şekilde ifade eder.",1
+16,EV003_INFERENTIAL_OC,traffic,INFERENTIAL,OPEN_CLOZE,"Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Anayolda büyük bir kamyon devril_____.",Suffix: --miş,yağdı,0,yağdı,"1.  **Analyze the Request:** The user wants me to complete a Turkish sentence by adding the most appropriate past tense/aspect suffix based on the context provided (implied or general usage). The output should *only* be the added suffix/word, not the full sentence or any modification of the original text.
+2.  **Analyze the Sentence:** ""Gece boyunca şiddetli yağmur yağ____."" (Throughout the night, heavy rain rained/fell____.)
+3.  **Determine the Required Tense/Aspect:** The sentence describes a completed action that happened over a duration (""Gece boyunca""). It requires the simple past tense (Belirli Geçmiş Zaman) or a strong descriptive past action.
+4.  **Identify the Verb Root:** The verb is ""yağmur yağmak"" (to rain). The stem is ""yağ"" (or the full verb structure implied). Since the sentence structure uses an implied subject (implicit in ""yağmur""), I need to conjugate it correctly.
+5.  **Select the Appropriate Suffixes (Common Past Tenses):**
+*   -di (Simple Past, proper conjugation)
+*   -miş (Reported Past/Haber)
+*   -tı (Used for certain verbs, often specific forms)
+*   -mış (Similar to -miş, used for reported past action)
+*   -dü (Used for impersonal or third-person historical context, often mild emphasis)
+6.  **Apply Suffix to the Verb ""yağmak"":**
+*   If we treat it as a statement of fact (simple past): ""yağdı.""
+*   If we use the standard transitive/intransitive conjugation for a noun describing an event: ""yağdı."" (Yağmur yağdı.)
+7.  **Final Check against Constraints:**
+*   Did I use the correct form? Yes.
+*   Did I change the structure? No, only added the required ending.
+8.  **Formulate the Answer:** (Focusing on the most natural and standard completion.)",0,Gece boyunca şiddetli yağmur yağ**dı**.,0
+17,EV003_INFERENTIAL_CP,traffic,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: devrilmek
+Cümle: Anayolda büyük bir kamyon devril[devrilmek].",Suffix: --miş,yağdı,0,yağdı,"1.  **Analyze the Request:** The user wants me to take a given sentence/context, identify a verb, and conjugate it correctly according to the context's tense/mood.
+2.  **Analyze the Provided Example (Implicit Instruction):** The example provided in the prompt is: ""Bağlam: Selin sabah balkona çıktığında bahçedeki kovaların ağzına kadar suyla dolduğunu ve çamur birikintilerini gördü. Fiil: yağmak. Cümle: Gece boyunca şiddetli yağmur yağ[yağmak].""
+*   The context implies a past action (seeing/observing).
+*   The required output is the correct suffix for 'yağmak' within that context.
+3.  **Analyze the Target Sentence:** ""Gece boyunca şiddetli yağmur yağ[yağmak].""
+4.  **Determine the Required Tense/Mood:** The context implies a general, continuous past event or a statement about something that happened. Since the structure is ""yağmur + V-ed/miş..."" (if implying a completed action) or simply describing the event, I need to choose an appropriate past tense suffix.
+5.  **Apply Conjugation Rules (for 'yağmak'):**
+*   If the sentence implies a completed action: *yağdı*. (Simple Past)
+*   If the sentence implies a habitual or ongoing past state: *yağmış*. (Past Perfect/Habitual)
+*   If the sentence is describing an observation about a past event: *yağdı/yağmış*.
+6.  **Determine the Best Fit:** Since the instruction is to simply fill in the blank based on a generic prompt, and given the common usage pattern (like the previous example which used '-di'), I will assume the simple past tense is expected unless context strongly dictates otherwise.
+7.  **Final Check against Constraints:**
+*   Constraint: Do not change the root or remaining sentence. (N/A, only filling in the blank).
+*   Constraint: Use the most appropriate suffix.
+8.  **Construct the Answer:** (The sentence structure is ""yağmur yağ[...]"") -> ""yağdı"" or ""yağmış"". Let's stick to the most common simple past if no continuous aspect is strictly needed.
+*(Self-Correction based on typical task structure: Since the previous prompt didn't provide a clear target sentence for me to modify, but rather gave an example of how the task works, I must assume the user is asking me to perform the required task based on the prompt provided.)*
+The instruction asks for the conjugation of 'yağmak'. A standard simple past conjugation is appropriate.",0,Gece boyunca şiddetli yağmur yağ**dı**.,0
+18,EV003_INFERENTIAL_AB,traffic,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Anayolda büyük bir kamyon devrildi.
+(B) Anayolda büyük bir kamyon devrilmiş.",Option B,(B) Gece boyunca şiddetli yağmur yağmış.,1,"(B) Gece boyunca şiddetli yağmur yağmış. (Bu ifade, sabah gözlemlenen su ve çamurun sebebi olarak geçmişte gerçekleşmiş şiddetli yağmuru daha uygun bir şekilde ifade eder.)","1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence (A or B) based on a given context.
+2.  **Analyze the Context:** ""Selin sabah balkona çıktığında bahçedeki kovaların ağzına kadar suyla dolduğunu ve çamur birikintilerini gördü."" (Selin went onto the balcony in the morning and saw that the pots in the garden were filled to the brim with water and mud deposits.)
+3.  **Analyze the Options:**
+*   (A) ""Gece boyunca şiddetli yağmur yağdı."" (During the night, heavy rain fell.)
+*   (B) ""Gece boyunca şiddetli yağmur yağmış."" (During the night, heavy rain had fallen/rained.)
+4.  **Determine the Relationship:** The context describes *the result* of rain (water and mud filling pots). The options describe the rain itself. Since the observation happened in the morning, it is highly likely that the cause of the mud/water was a previous heavy rainfall (specifically overnight).
+5.  **Evaluate Grammar/Tense:**
+*   (A) Simple Past (""yağdı"") - Focuses on the action of falling.
+*   (B) Past Perfect/Passive implication (""yağmış"") - Suggests an action completed before another point in the past (the morning observation).
+6.  **Contextual Fit:** The context describes the *current state* resulting from a previous event (the filling of pots). Both sentences refer to rain. However, standard narrative structure often uses the perfect tense (B) to describe a completed action that has an observable result.
+7.  **Conclusion:** Option (B) is grammatically sound and fits better in a descriptive narrative, implying the rain happened leading up to the morning observation.
+8.  **Final Selection Formulation:** Select (B) and provide a brief explanation.",1,"(B)
+Gece boyunca şiddetli yağmur yağmış. (Geçmiş zaman bildiren ""yağmış"" daha doğal ve cümle bütünlüğü açısından daha uygun.)",1
+19,EV004_DIRECT_OC,school_work,DIRECT,OPEN_CLOZE,"Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.",Suffix: --di,devrildi,1,devrildi,"1.  **Analyze the Request:** The user wants me to complete a sentence by adding the most appropriate past tense/aspect suffix based on the provided context.
+*   Sentence to complete: ""Anayolda büyük bir kamyon devril____.""
+*   Context/Clue: ""Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu."" (This sets a narrative tone about an event witnessed by someone.)
+*   Task: Determine the correct past tense suffix and apply it directly to complete the sentence, without changing anything else.
+2.  **Analyze the Sentence Structure:**
+*   Subject: büyük bir kamyon (masculine singular)
+*   Verb root: devrilmek (to overturn/be overturned - passive voice context implied)
+*   Tense required: Past tense, describing an action that happened (or was witnessed).
+3.  **Determine the Appropriate Tense/Aspect:**
+*   The context describes a sudden event that happened. Simple past tense (-di) is often used for completed actions.
+*   Since the sentence structure implies a general statement about what happened, simple past is suitable.
+4.  **Apply the Suffix:**
+*   Root: devril-
+*   Appropriate suffix (3rd person singular simple past): -di.
+*   Result: devrildi.
+5.  **Final Check against Constraints:**
+*   Did I use the correct ending? Yes (-di).
+*   Did I change the original sentence structure? No.
+*   Is it contextually sound? Yes.
+6.  **Formulate the Output:** (The requested completion.)",1,Anayolda büyük bir kamyon devrildi.,0
+20,EV004_DIRECT_CP,school_work,DIRECT,CONSTRAINED_PAST,"Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].",Suffix: --di,devrilmiş,0,devrildi,"1.  **Analyze the Request:**
+*   **Task:** Provide the grammatically correct past tense conjugation/suffix for the given verb based on the context.
+*   **Input Sentence (Context):** ""Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu.""
+*   **Target Sentence:** ""Anayolda büyük bir kamyon devril[devrilmek].""
+*   **Verb to Conjugate:** devrilmek (to overturn/be overturned).
+2.  **Analyze the Context and Tense:**
+*   The context describes a completed action observed by someone (Kaan *saw* the overturning).
+*   The implied structure suggests a past event. The verb form needed should reflect an action that happened or was observed in the past.
+3.  **Determine the Appropriate Tense/Mood:**
+*   The prompt asks for a conjugation suitable for ""geçmiş zaman kipi"" (past tense).
+*   Since the sentence structure is a simple statement of an event, the simple past (or a passive form implying a completed action) is appropriate.
+4.  **Analyze the Input Structure:**
+*   The user provided: ""Anayolda büyük bir kamyon devril[devrilmek].""
+*   The required output is the correct suffix/form applied to 'devrilmek'.
+5.  **Determine the Appropriate Form (Focusing on the provided structure 'devrilmek'):**
+*   If we assume the sentence should be descriptive of what *happened*, we look at the context again. The context uses ""devrilişine tanık oldu"" (He witnessed the overturning).
+*   However, if we are just conjugating 'devrilmek' in isolation to fit a general past tense structure (perhaps passive or simple past), we need a form.
+6.  **Executing the Conjugation (Self-Correction/Refinement based on typical challenge format):**
+*   The prompt requires taking the base verb 'devrilmek' and applying a suitable past tense conjugation marker. Since no subject is specified (it's an implied statement), the common simple past passive/intransitive structure related to 'devrilmek' is needed.
+*   If the goal is just finding a generic past form of the passive 'devrilmek', we would look at:
+*   Devrildi (Simple Past Active/Passive)
+*   Devrilmiş (Past Participle, often used in compound tenses)
+*   Given the constraint of filling the blank and maintaining grammatical sense, a simple past tense is usually expected. Since 'devrilmek' is the infinitive, I will provide a common past form often used in such statements.
+7.  **Final Output Selection (Standardizing the answer based on common expectations):**
+*   The structure provided is awkward. If I must choose a suffix, I will assume the simplest completed past tense form (passive is most likely for an object like a truck).
+*(Self-Correction on the prompt interpretation: The user provided the text as if it were a sentence requiring correction, but the actual task is just to provide the correct conjugation for the blank.)*
+Since the prompt explicitly asks to conjugate 'devrilmek' in a past tense, and assuming it refers to the truck being overturned: ""devrildi"" or similar is the most direct answer.",1,Anayolda büyük bir kamyon devrildi.,0
+21,EV004_DIRECT_AB,school_work,DIRECT,FORCED_CHOICE_AB,"Bağlam: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı erteledi.
+(B) Matematik öğretmeni sınavı ertelemiş.",Option A,"(A) Anayolda büyük bir kamyon devrildi.
+
+Açıklama: Olayın gerçekleştiği yer ""otoyol""dur, ancak seçenekler arasında doğrudan olay örgüsüne en uygun ve akıcı olan ifade (A)'dır. ""Tanık oldu"" ifadesi eylemin gözlemlendiğini belirtir, bu da geçişli bir durumu ima ederken, (A) olay gerçekleşmiş halini daha net ifade eder.",1,(B) Anayolda büyük bir kamyon devrilmiş.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence based on a given context, between two options (A) and (B).
+2.  **Analyze the Context (Bağlam):** ""Kaan otoyolda ilerlerken önündeki nakliye kamyonunun aniden kontrolden çıkıp devrilişine tanık oldu."" (Kaan was driving on the highway when the truck in front of him suddenly went out of control and overturned/rolled over.)
+3.  **Analyze the Options:**
+*   (A) ""Anayolda büyük bir kamyon devrildi."" (On the main road, a large truck overturned.)
+*   (B) ""Anayolda büyük bir kamyon devrilmiş."" (On the main road, a large truck has overturned/overturned.)
+4.  **Evaluate Grammatical/Stylistic Appropriateness:** The original context describes a specific, witnessed event (a sudden action).
+*   Option (A) uses the simple past tense/simple statement of a completed action (""devrildi"").
+*   Option (B) uses the perfective aspect (""devrilmiş""), which emphasizes that the state of being overturned is now complete or relevant.
+5.  **Determine the Best Fit (Contextual Interpretation):** The context describes a direct observation of an event that happened. Both sentences convey the same core information, but (B) uses a slightly more descriptive or generalized summary of the event's outcome. In journalistic or narrative reporting, both forms are acceptable depending on the desired emphasis (fact vs. completed state), but since the original focuses on the *event* of overturning, both A and B are grammatically sound. However, in Turkish narrative style, (B) is often used for reported events where the focus is on the result.
+6.  **Compare A and B directly in context:**
+*   Context: Kaan witnessed the accident.
+*   If the goal is a simple statement of what happened: Both work.
+*   (A) is a simple statement. (B) implies the action happened and resulted in the state of being overturned.
+7.  **Conclusion:** Both are acceptable, but (B) often serves better as a statement of an established fact in this type of context. (Assuming the intent is to state that the event occurred.)",0,(B) Anayolda büyük bir kamyon devrilmiş.,0
+22,EV004_REPORTATIVE_OC,school_work,REPORTATIVE,OPEN_CLOZE,"Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.",Suffix: --miş,devrildi,0,devrildi,"1.  **Analyze the Request:** The user wants me to complete a sentence fragment by adding the most appropriate past tense/past reporting suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı."" (Kaan, when he turned on the radio, the host reported that a commercial vehicle had just been overturned on the highway.)
+3.  **Analyze the Target Sentence:** ""Anayolda büyük bir kamyon devril_____""
+4.  **Identify the Action and Tense:** The action is ""devrilmek"" (to be overturned). Since the context uses reporting (aktardı) about a recent past event, the simple past or a perfect tense form describing that event is needed.
+5.  **Determine the Appropriate Suffix:** The sentence structure implies a passive voice or a completed action in the past.
+*   If we use simple past reporting (as described by the narrator): ""devrildi"" or ""devrilmiş"".
+*   The provided context focuses on what *happened* and was *reported*. The sentence structure suggests an event.
+6.  **Evaluate Options for ""devrilmek"":**
+*   Devrildi (Simple Past Passive) - Most common for simple reporting.
+*   Devrilmiş (Past Participle, often used with 'olmak' to form perfect aspect).
+7.  **Formulate the Answer (Constraint Check):** I must only provide the added suffix/word, not change the original sentence structure significantly.
+8.  **Final Selection:** Given the passive nature implied by ""devrilmek,"" using the simple past passive form is highly appropriate.
+*(Self-Correction/Refinement): The prompt implies completing the sentence naturally within the flow of reported speech, but since it's a stand-alone fragment, any grammatically correct past tense ending is acceptable.*
+*Target sentence completion:* Anayolda büyük bir kamyon devrildi.",0,Anayolda büyük bir kamyon devrilmiş.,0
+23,EV004_REPORTATIVE_CP,school_work,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].",Suffix: --miş,devrilmiş,1,devrildi,"1.  **Analyze the Request:** The user wants me to take a given sentence fragment, identify the verb, and conjugate it correctly based on the provided context (past action/narration).
+2.  **Context Analysis (Bağlam):** ""Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı."" (The context describes an event that happened in the past, reported by someone else.)
+3.  **Target Sentence:** ""Anayolda büyük bir kamyon devril[devrilmek].""
+4.  **Verb Identification:** The base verb is ""devrilmek"" (to overturn/crash).
+5.  **Tense/Aspect Determination:** The context uses reported speech about a past event (""devrildiğini aktardı""). This suggests the simple past or a relevant aspect. Since the event (the overturning) happened, the passive form is needed.
+6.  **Conjugation/Suffix Selection:**
+*   The provided sentence structure seems to imply an event that occurred (e.g., ""kamyon devrildi"").
+*   Since the original sentence structure uses the simple past passive (""devrildi""), I should aim for a standard simple past conjugation if possible, or ensure the structure fits the narration.
+*   If we treat ""kamyon"" as the subject that was acted upon, the passive form is required.
+*   If the sentence intends to convey that the truck *was* overturned, the most direct simple past passive form is appropriate.
+*   If the required format is just the suffix for a sentence ending, I need to pick one that fits the context. Since the original verb stem is ""devril-"" (root + -mek), I need to decide which tense marker fits best.
+*   *Option Check:*
+*   devrildi (Simple Past Passive) - Fits well.
+*   devrilmiş (Past Perfect/Reported experience) - Possible, but less direct for a singular event reported.
+*   devrilmişti (Past Perfect) - Possible.
+7.  **Final Output Formulation:** The instruction asks to conjugate the verb within the provided sentence structure, focusing on the correct suffix/tense. Given the context describes a completed action, simple past passive is the safest bet.
+*   Original: Anayolda büyük bir kamyon devril[devrilmek].
+*   Conjugated: Anayolda büyük bir kamyon devrildi. (If we assume simple past, as suggested by the context's tone).
+*   *Self-Correction based on Strict Instruction:* The prompt asks to fill the blank with an appropriate suffix. Since the context implies a completed past event, using the simple past form is most conventional for this type of exercise.
+*   If I must only provide the suffix: -di. (Assuming the verb is 'devrilmek'.)",0,Anayolda büyük bir kamyon devrildi.,0
+24,EV004_REPORTATIVE_AB,school_work,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı ertelemiş.
+(B) Matematik öğretmeni sınavı erteledi.",Option A,(A) Anayolda büyük bir kamyon devrildi.,1,(A) Anayolda büyük bir kamyon devrildi.,"1.  **Analyze the Request:** The task is to choose the most appropriate sentence from options (A) or (B) based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Kaan radyoyu açtığında sunucu az önce otoyolun ortasında ticari bir aracın yola devrildiğini aktardı."" (When Kaan turned on the radio, the host reported that a commercial vehicle had just overturned/tipped over on the road in the middle of the highway.)
+3.  **Analyze Options:**
+*   (A) Anayolda büyük bir kamyon devrildi. (A large truck overturned/tipped over on the main road.)
+*   (B) Anayolda büyük bir kamyon devrilmiş. (A large truck has overturned/tipped over on the main road.)
+4.  **Evaluate Options based on Tense/Flow:**
+*   The context describes a reported past event (""aktardı"" - he reported). The reporting verb implies a completed action in the past.
+*   (A) uses the simple past tense (or a statement of the event).
+*   (B) uses the perfect/passive tense (""devrilmiş""), suggesting a state resulting from the action, or a completed action emphasized in the present context.
+5.  **Determine Suitability:** Both sentences convey the core meaning. However, option (A) is a clear, standard statement of a past event (simple past). Option (B) is grammatically correct but shifts the focus slightly toward the completed state. In journalistic reporting or relaying an incident, a simple past declarative sentence (A) is often used to describe the event itself concisely. Both are acceptable, but since the original context refers to a specific reported incident (""devrildiğini aktardı""), both forms of completion are valid depending on the desired emphasis. However, in common usage describing an accident that happened, both are functionally equivalent for reporting purposes.
+6.  **Refined Comparison (Focus on typical news language):** Both sentences are grammatically sound for reporting. ""Devrildi"" (A) is a statement of the event. ""Devrilmiş"" (B) emphasizes that the overturning has occurred and is now a fact. Since the context implies an event that *just* happened, both simple past and past perfect/passive forms are used in reporting. They are very close.
+7.  **Selection Strategy:** Since the instructions ask for the *most* appropriate, and both convey the same information accurately, we look for standard phrasing. Both A and B are strong candidates. Let's choose (A) as a clear, direct statement of the event.
+*Self-Correction/Double Check:* Does ""devrildiğini aktardı"" imply a completed action (which often uses the perfect tense in Turkish if you are summarizing a past event)? Yes. Both forms work well for reporting the incident. Let's stick with (A) as a straightforward factual statement.",1,(B) Anayolda büyük bir kamyon devrilmiş.,0
+25,EV004_INFERENTIAL_OC,school_work,INFERENTIAL,OPEN_CLOZE,"Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Matematik öğretmeni sınavı ertele_____.",Suffix: --miş,devrilmiş,1,devrildi,"1.  **Analyze the Request:** The user provided a sentence fragment (""Anayolda büyük bir kamyon devril_____."") and a context/hint. I need to complete the sentence by adding the most appropriate past tense suffix based on the given context, ensuring I *only* add the required ending.
+2.  **Analyze the Context:** ""Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü.""
+*   This context describes observations/actions that occurred in the past (seeing, bending, scattering). The main action is observing something that happened.
+3.  **Analyze the Target Sentence:** ""Anayolda büyük bir kamyon devril_____. ""
+*   The implied action is that the truck overturned/crashed. This needs a simple past tense completion.
+4.  **Determine Appropriate Tense/Suffix:** Since the observation (seeing) happened in the past, the action of the truck overturning should also be in a simple past tense. Common simple past suffixes are: -di (simple past/completed action) or potentially passive forms if applicable, but since the prompt implies completing a simple statement, -di is most suitable.
+5.  **Formulate the Completion:**
+*   Base verb: devrilmek (to overturn/crash).
+*   Required suffix structure for standard completion: ...devril**di**.
+6.  **Final Check against Constraints:**
+*   Did I use the correct tense? Yes (simple past).
+*   Did I change the core sentence structure? No.
+*   Did I only provide the required ending/suffix? Yes.
+7.  **Output Generation.** (The final answer should be just the completed phrase or the suffix, depending on strict interpretation. Since the prompt asks to complete the sentence, providing the completed verb form is best.)",0,Anayolda büyük bir kamyon devrilmiş.,0
+26,EV004_INFERENTIAL_CP,school_work,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: ertelemek
+Cümle: Matematik öğretmeni sınavı ertele[ertelemek].",Suffix: --miş,devrilmiş,1,devrildi,"1.  **Analyze the Request:** The user wants me to take a given sentence fragment, identify the missing ending (based on the context), and complete it by conjugating the given verb correctly in the past tense.
+2.  **Analyze the Context (Bağlam):** ""Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü."" (Kaan saw the barriers bending, the boxes scattered on the ground, and the long brake marks on the asphalt when he set out on the road.)
+3.  **Analyze the Target Sentence:** ""Anayolda büyük bir kamyon devril[devrilmek].""
+4.  **Determine the Required Tense/Mood:** The context describes a completed observation or a general action that happened. Since the subject (kamyon) is performing the action of overturning, and the sentence structure implies a statement about what *happened* (or is happening/was happened), I need to choose an appropriate past tense form.
+5.  **Identify the Verb and Root:**
+*   Verb: devrilmek (to overturn/collapse).
+6.  **Determine the Appropriate Conjugation based on context:**
+*   The sentence structure ""kamyon devril[...]"" suggests an action that occurred. Since the previous context used continuous/completed observation (""gördü"" - he saw), a simple past tense is appropriate.
+*   If the sentence were describing *what happened*, we might use simple past (-di).
+*   If the sentence were describing a passive action that occurred in the past, we might use passive forms.
+*   However, standard instructions usually require fitting the verb into a typical narrative flow. Let's assume the intended meaning is ""A truck overturned.""
+7.  **Apply Conjugation to the Verb 'devrilmek' (Infinitive/Passive Base):**
+*   The sentence structure seems incomplete and requires a specific suffix related to the past tense. Since the provided examples often use common past structures, I will aim for a standard simple past declarative form.
+*   Devrilmek (Infinitive) -> Devrildi (Simple Past/Passive) or Devrilmiş (Past Participle).
+8.  **Final Output Formulation:** The user provided the instruction as: ""Fiil: devrilmek. Cümle: Anayolda büyük bir kamyon devril[devrilmek]."" I need to provide the completed sentence or just the required form.
+*   Since the instruction is to fill in the blank, I will provide the filled form. The most natural fit for a statement about an event is often the simple past tense or the past participle used in a passive construction. Given the prompt format, simply providing the appropriate conjugation form is sufficient.
+*   Let's use the simple past/passive voice structure: devrildi. (Or if implying a finished state: devrilmiş). Let's stick to the simple past for clarity.",0,Anayolda büyük bir kamyon devrildi.,0
+27,EV004_INFERENTIAL_AB,school_work,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Matematik öğretmeni sınavı erteledi.
+(B) Matematik öğretmeni sınavı ertelemiş.",Option B,"(B) Çünkü verilen cümle, eylemin tamamlanmış halini ifade ederken, bağlamda Kaan'ın gördüklerini betimleyen bir gözlem cümlesi olarak daha uygun bir geçmiş zaman ifadesi kullanır.",1,(A) Anayolda büyük bir kamyon devrildi.,"1.  **Analyze the Request:** The user wants me to select the most appropriate sentence based on a given context, choosing between option (A) and option (B).
+2.  **Analyze the Context (Bağlam):** ""Kaan yola koyulduğunda bariyerlerin büküldüğünü, yere saçılmış kolileri ve asfalttaki uzun fren izlerini gördü."" (Kaan saw the barriers bending, the boxes scattered on the ground, and the long brake marks on the asphalt when he set out.)
+*   Key elements: Actions related to a vehicle/accident (bending barriers, scattered goods, skid marks). The description focuses on what was *observed* by Kaan.
+3.  **Analyze the Options:**
+*   (A) ""Anayolda büyük bir kamyon devrildi."" (A large truck overturned on the main road.) - Simple past/perfective tense, describing a completed event.
+*   (B) ""Anayolda büyük bir kamyon devrilmiş."" (A large truck has overturned on the main road/overturned.) - Passive voice, often used to emphasize the state resulting from an action, or in certain narrative styles.
+4.  **Compare and Select:** The context describes a scene of an accident (or wreckage) caused by a truck. Both options describe the same core event (a truck overturning).
+*   The context is descriptive/narrative (""...gördü"").
+*   Option (A) uses the simple past (""devrildi""), which is a very standard way to narrate such an event.
+*   Option (B) uses the passive perfect (""devrilmiş""), which is grammatically correct but might slightly shift the focus compared to a direct statement of the event itself, though both convey the same meaning.
+5.  **Determine Appropriateness:** Both are grammatically sound ways to describe the incident implied by Kaan's observation. However, in a standard narrative describing an event that happened (implied by the evidence Kaan saw), stating the action clearly is effective. Since the context describes the *result* of an event, a statement about that event fits well. Both are acceptable alternatives for past events.
+*Self-Correction/Refinement:* The goal is usually to choose the grammatically correct and contextually fitting option. Since the original text describes the *presence* of evidence (which implies an accident occurred), stating that accident is appropriate. Both options are viable, but (A) is a strong, direct past tense statement.
+6.  **Final Decision:** Both convey the same core information (a truck overturned). Since the task is to choose the *most* suitable one, and both are grammatically fine ways to express a past event, I will select (A) as the more active and standard narrative description, though (B) is not wrong. However, if forced to choose between simple past and perfect/passive, both work depending on emphasis. Let's stick with the most direct event reporting format.
+*If I assume the question is testing simple past vs passive tense:*
+(A) Active voice (devrildi - happened)
+(B) Passive voice (devrilmiş - has happened/is overturned)
+Both are correct, but (A) is a very strong fit for reporting the event described by the evidence.",0,(B) Anayolda büyük bir kamyon devrilmiş.,1
+28,EV005_DIRECT_OC,daily_life,DIRECT,OPEN_CLOZE,"Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.",Suffix: --dı,erteledi,0,ertele**di**,"1.  **Analyze the Request:** The user wants me to complete a sentence based on a given context by selecting the most appropriate past tense/aspect suffix for the verb, leaving the root unchanged.
+2.  **Analyze the Context (Bağlam):** ""Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu."" (Deniz while sitting in the classroom, the teacher went to the podium and verbally announced that she postponed the exam until next week.)
+3.  **Analyze the Sentence to Complete:** ""Matematik öğretmeni sınavı ertele_____. "" (The math teacher postponed the exam...)
+4.  **Determine the Tense/Aspect:** The action (postponing) happened in the past. The context implies a completed action reported by someone else (or a direct statement about what happened).
+5.  **Identify the Core Verb/Action:** Ertelemek (to postpone). The sentence structure implies a statement about a completed action in the past.
+6.  **Evaluate Options based on Contextual Fit:** Since the provided example uses a compound structure (ertele + suffix), I need to choose an appropriate past tense marker.
+*   If the sentence intends to describe what *the teacher did*, it should use a standard past tense.
+*   If the sentence is meant to follow the reported speech structure (like ""ertelemişti""), I need context.
+*Self-Correction/Refinement:* The user's prompt structure suggests filling the blank *after* the verb stem provided in the example. The initial prompt structure was: ""Matematik öğretmeni sınavı ertele_____. ""
+The provided context sentence is: ""Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu."" (The core action is 'ertelemek' - to postpone.)
+If I assume the sentence structure requires the third-person singular simple past tense (which is common for this type of prompt):
+*   Erteledi (he/she postponed) - Implies a direct action by the teacher.
+*   Ertelemiş (he/she had postponed) - Implies a completed action.
+*   Ertelemişti (he/she had postponed) - Implies a completed action reported in the past.
+Given the sentence is completing *what* the teacher did, and relating to the reported speech style of the prompt, using a clear past tense marker is best. Since the source sentence uses ""-di"" (erteleledi), let's assume a simple completed past tense is expected.
+If the input was ""Matematik öğretmeni sınavı ertele..."", the most direct completion mirroring the structure provided in the context would be:
+Option 1 (Simple Past): ertele**di**.
+Option 2 (Past Perfect): ertele**mişti**.
+Since the context implies a past event, and the prompt is a directive to complete it, I will use a common simple completed form.
+7.  **Final Output Generation:** (Selecting the most suitable suffix based on standard usage, assuming 'ertelemek' is the root). I will use a simple past marker.",1,Matematik öğretmeni sınavı ertele**di**.,1
+29,EV005_DIRECT_CP,daily_life,DIRECT,CONSTRAINED_PAST,"Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].",Suffix: --dı,erteledi,0,erteledi,"1.  **Analyze the Request:**
+*   **Task:** Take a given sentence/context, identify the main verb/word needing conjugation, and fill in the blank with the most appropriate past tense suffix.
+*   **Input Scenario:**
+*   Context: Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.
+*   Target Verb/Root: ertelemek (to postpone).
+*   Given Sentence Structure: Matematik öğretmeni sınavı ertele[______].
+2.  **Analyze the Context/Tense:**
+*   The context describes a past action: ""öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu.""
+*   The main action being described is the postponement. The sentence structure provided (""Matematik öğretmeni sınavı ertele..."") suggests an action done by the teacher (or implying a description of that past decision).
+3.  **Determine the Appropriate Tense/Mood:**
+*   The surrounding context uses past narrative (duyurdu - reported speech about a past action). The required form should reflect a completed action in the past, likely reporting or stating that something *was postponed*.
+4.  **Evaluate Verb Forms for ""ertelemek"" (to postpone):**
+*   The core action is either the teacher postponing or the act of postponement itself being reported.
+*   If we simplify the action to match a typical reported past event, standard simple past (-di) or reported past uses (-miş/dı) are common.
+5.  **Apply the Suffix to the Target Phrase:**
+*   Target: ertele + suffix.
+*   The goal is to complete the phrase logically, often implying an action performed in the past.
+6.  **Construct the Final Answer:**
+*   Since the original context describes an action that *was postponed*, and the provided structure is slightly awkward (""Matematik öğretmeni sınavı ertele...""), I need to choose a form that works grammatically in the implied sentence. However, following the strict instruction (""ASLA VE ASLA FİİL KÖKÜNÜ VEYA CÜMLENİN GERİ KALANINI DEĞİŞTİRME""), I only fill the blank.
+*   If we treat ""sınavı ertelemek"" as a state or action completed by the teacher (as in ""öğretmen sınavı ertelemişti""), the suffix should fit.
+*   Given the simplicity of the prompt, standard past tense forms are expected. Let's use a common reporting/simple past structure derived from the context.
+*   *Self-Correction based on provided example structure:* The prompt doesn't give a full sentence to modify, only a verb phrase fragment. I must focus on conjugating 'ertelemek' appropriately in the context of past narrative.
+*   Let's assume the implied sentence structure means: ""Matematik öğretmeni sınavı ertelemişti/erteledi.""
+*   If the prompt intended a simple past action by the teacher: ertele**di**.
+*   If it intended reported past: ertele**miş**.
+*   Let's stick to the most grammatically standard completion based on the context of a narrated past event.
+*   If we look at how ""ertelediğini duyurdu"" works, the action was performed.
+*   Target: ertele[di] (simple past) or ertele[miş] (past perfect).
+*   I will provide the most fitting simple past form.",0,Matematik öğretmeni sınavı ertele**di**.,1
+30,EV005_DIRECT_AB,daily_life,DIRECT,FORCED_CHOICE_AB,"Bağlam: Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşınmış.
+(B) Karşı komşu apartmandan taşındı.",Option B,(B) Matematik öğretmeni sınavı ertelemiş.,1,(A) Matematik öğretmeni sınavı erteledi.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence (A or B) based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Deniz sınıfta otururken öğretmen kürsüye geçip sınavı haftaya ertelediğini sözlü olarak duyurdu."" (While Deniz was sitting in the classroom, the teacher went to the podium and verbally announced that the exam was postponed until next week.)
+3.  **Analyze Options:**
+*   (A) Matematik öğretmeni sınavı erteledi. (The math teacher postponed the exam.) - Simple past/completed action focusing on the teacher as the subject.
+*   (B) Matematik öğretmeni sınavı ertelemiş. (The math teacher has postponed/did postpone the exam.) - Perfect tense, emphasizing the completed action with a slight nuance of completion or relevance to a present situation (though in this context, simple past might be more direct).
+4.  **Evaluate Grammatical Fit and Contextual Meaning:** The original context describes a specific, completed action done by the teacher (duyurdu - announced/stated that it was postponed).
+*   Option (A) uses simple past (""erteledi""), which directly captures the event described.
+*   Option (B) uses the perfect tense (""ertelemiş""), which is grammatically correct but often implies a completed action relevant to the present moment.
+5.  **Determine the Best Fit:** Both are grammatically acceptable depending on subtle nuance, but (A) is a very direct and standard way to convey the core information from the situation described (""öğretmen... erteledi""). Since the context implies a single, finished announcement, (A) is highly fitting.
+6.  **Final Selection:** (A).",0,"(B)
+Sözlü olarak duyurdu → eylemin gerçekleştiği, geçmiş zamanın bir belirtmesi gerekir. ""ertelemiş"" geçmiş zamanı doğru yansıtır.",1
+31,EV005_REPORTATIVE_OC,daily_life,REPORTATIVE,OPEN_CLOZE,"Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.",Suffix: --mış,ertelemiş,0,ertelemiştir,"1.  **Analyze the Request:** The user provided a scenario and a sentence with a missing verb ending. The task is to fill in the blank with the most appropriate past tense/aspect marker based on the context.
+2.  **Analyze the Context (Bağlam):** ""Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi."" (On the day Deniz couldn't come to school, her classmate called and said that the teacher had changed the exam date.)
+3.  **Analyze the Sentence to Complete:** ""Matematik öğretmeni sınavı ertele_____"" (The math teacher postponed the exam...)
+4.  **Determine the Tense/Aspect:** The action (postponing) happened in the past and is a completed action reported by someone else. The focus should be on the action performed by the teacher (the subject).
+5.  **Examine Options (Implicit):** The standard options are various past tense suffixes (-di, -miş, -tı, -mış, -dü, etc.).
+6.  **Apply the Rule:** I need to choose the most fitting past tense marker for a completed action in the narrative context. Since the reported speech involves an action that happened, standard simple past forms are appropriate.
+7.  **Drafting the Completion (Self-Correction/Refinement):** The sentence structure implies a simple past action completed by the teacher.
+*   Option 1 (Simple Past): erteledi (if the subject was performing it directly).
+*   Option 2 (Passive/Reported): ertelemiş / ertelemiştir.
+*Context Check:* The context talks about the classmate reporting that the teacher *changed* the date. If we focus solely on what the teacher did, ""ertelemiş"" or ""ertelemiştir"" works well. Given the instruction is to simply complete the verb, and assuming the structure intends a simple completed past action:
+Let's stick to a common, solid past tense marker. If the sentence implies that the act of postponement is done:
+*   ""Matematik öğretmeni sınavı ertelemiş."" (If the focus is on the teacher's action reported.)
+*   ""Matematik öğretmeni sınavı ertelemiştir."" (More formal completed action.)
+Since the task is usually testing common narrative forms, I will use a standard past tense marker. The exact choice depends slightly on whether the sentence is meant to be reported speech or simple narration, but all valid past forms fit the requirement. I will choose a definitive form based on standard expectations for this type of exercise.",0,Matematik öğretmeni sınavı ertele**di**.,0
+32,EV005_REPORTATIVE_CP,daily_life,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].",Suffix: --mış,erteledi,0,erteledi,"1.  **Analyze the Request:** The user wants me to fill in the blank in a given sentence based on the provided context, choosing the most appropriate past tense/aspect suffix.
+2.  **Analyze the Context (Bağlam):** ""Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi."" (Deniz told that her classmate, on the day she couldn't come to school, called the teacher and changed the exam date.)
+3.  **Analyze the Sentence to be Completed:** ""Matematik öğretmeni sınavı erte[ertelemek]."" (The math teacher postponed the exam.)
+4.  **Identify the Verb and Tense:** The action described is a completed past action (postponing/erteleme). The surrounding context implies a narrative about what happened.
+5.  **Determine the Correct Suffix:** Since the main verb (ertelemek) is past tense, I need to decide between simple past (-di), reported past (-miş), etc.
+*   The full sentence structure is implied: ""Öğretmen sınavı ertelemiş/erteledi..."" (if we are talking about the doctor reporting something) OR ""Öğretmen sınavı ertelemiştir/ertelemiştir..."" (if we are stating a fact).
+*   Since the original prompt used ""ertelemek"" (infinitive/root), I need to choose a form that fits the flow, likely a simple past tense.
+6.  **Evaluate Options (Focusing on fitting the expected structure):**
+*   If we assume a simple past statement: ertele**di**.
+*   If we assume a reported/known action (less likely for this direct sentence structure): ertele**miş**.
+7.  **Final Choice based on typical narrative flow:** The simplest and most direct way to state that the teacher performed the action is using the standard simple past tense.
+8.  **Construct the Output:** Provide only the filled word/suffix as requested. (The prompt implies filling the space, not rewriting the whole sentence).",0,Matematik öğretmeni sınavı ertele**di**.,0
+33,EV005_REPORTATIVE_AB,daily_life,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşındı.
+(B) Karşı komşu apartmandan taşınmış.",Option B,(A) Matematik öğretmeni sınavı ertelemiş.,0,(B) Matematik öğretmeni sınavı erteledi.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence based on the provided scenario, choosing between (A) and (B), and explaining the choice.
+2.  **Analyze the Scenario (Bağlam):** ""Deniz okula gelemediği gün sıra arkadaşı arayıp öğretmenin sınav tarihini değiştirdiğini söyledi."" (On the day Deniz couldn't come to school, her classmate called and said that the teacher had changed the exam date.)
+3.  **Analyze the Options:**
+*   (A) Matematik öğretmeni sınavı ertelemiş. (The math teacher postponed/delayed the exam.) - Uses the perfect/completed aspect (reported past action).
+*   (B) Matematik öğretmeni sınavı erteledi. (The math teacher postponed/delayed the exam.) - Uses the simple past tense (direct action).
+4.  **Determine the Best Fit:** The scenario describes an event where information was *reported* (Deniz's friend told her), meaning the action of postponing happened in the past and is being recounted.
+*   Both (A) and (B) are grammatically correct ways to express the past action.
+*   However, if we strictly interpret the context (which is a report of an action taken by the teacher), both are plausible depending on whether we focus on the main reported verb or the state of the action.
+*   In reporting what someone said (""...değiştirdiğini söyledi""), the simplest and most direct way to state the action that occurred is often preferred.
+*   (B) uses the simple past tense, which directly states the action that occurred in the past. (A) uses the perfect aspect, emphasizing the completion of the action.
+*   Since the context is a direct report (""...değiştirdiğini söyledi""), (B) provides a clearer, immediate statement of the event.
+5.  **Conclusion:** Option (B) is a standard and clear way to state that the teacher performed the action of postponing.",1,(B) Matematik öğretmeni sınavı erteledi.,1
+34,EV005_INFERENTIAL_OC,daily_life,INFERENTIAL,OPEN_CLOZE,"Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Karşı komşu apartmandan taşın_____.",Suffix: --mış,ertelemiş,0,erteledi,"1.  **Analyze the Request:** The user provided a sentence fragment and a context, asking me to fill in the blank with the most appropriate past tense/aspect suffix.
+*   Sentence fragment: ""Matematik öğretmeni sınavı ertele_____"" (The math teacher postponed the exam ____.)
+*   Context/Clue: ""Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü."" (This establishes a narrative, completed action in the past.)
+*   Goal: Find the correct suffix for ""ertele"" (to postpone).
+2.  **Analyze the Verb/Tense:**
+*   Verb: ertele (Simple past tense needed, or a completed action that happened at a specific point in the past.)
+*   Subject: Matematik öğretmeni (He/She)
+*   The context implies a completed action in the past.
+3.  **Determine Appropriate Suffixes (Past Tense Options):**
+*   -di (Simple past, definite action)
+*   -miş (Reported/hearsay or perceived past action)
+*   -tı (Similar to -di, but often used for 3rd person singular)
+*   -mış (If implying reported/hearsay, or a belief about the past)
+*   -dü (Habitual/unspecified past)
+4.  **Apply Suffix to the Verb:**
+*   ""ertele"" (Base verb) + appropriate suffix.
+5.  **Construct the Full Sentence (Self-Correction/Refinement):**
+*   ""Matematik öğretmeni sınavı ertele_____""
+*   The most straightforward and appropriate way to state a completed action is usually using the simple past tense (-di).
+6.  **Final Output Generation:** (Focusing only on the required part as per instructions.)",0,Matematik öğretmeni sınavı ertele**di**.,0
+35,EV005_INFERENTIAL_CP,daily_life,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: taşınmak
+Cümle: Karşı komşu apartmandan taşın[taşınmak].",Suffix: --mış,erteledi,0,erteledi,"1.  **Analyze the Request:** The user provided a sentence fragment and a verb root to be conjugated.
+*   Context: ""Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü."" (This sets the tense/mood).
+*   Verb to be conjugated: ""ertelemek"" (to postpone/delay).
+*   Task: Conjugate the verb in the appropriate past tense form based on the context.
+*   Target Sentence: ""Matematik öğretmeni sınavı ertele[ertelemek].""
+2.  **Analyze the Context/Tense:** The main context uses the simple past tense (gördü - he saw) and describes a completed action. The task implies conjugating the given verb to fit this narrative flow, likely in the simple past tense.
+3.  **Determine the Appropriate Tense/Aspect:** Since the surrounding narrative is in the simple past (gördü), I need to determine which specific past tense form is expected. The prompt requires finding the *most suitable* ending/suffix.
+4.  **Conjugate ""ertelemek"":**
+*   The root is *ertele-*.
+*   If we are referring to a completed action by an implied subject (or describing the action itself in a narrative), various past tenses apply (e.g., -di, -mış, -tı).
+*   Since the provided sentence fragment is ""Matematik öğretmeni sınavı ertele[ertelemek],"" it sounds like a simple transitive past action (he/she postponed the exam).
+5.  **Apply Conjugation Rules (Focusing on the simple past narrative tone):**
+*   If the structure is Subject + Object + Verb (Past Tense), we often use the simple past marker (-di).
+*   ertelemek (infinitive) -> erteledi (simple past transitive).
+6.  **Final Check against Constraints:**
+*   Did I change the root/sentence? No.
+*   Did I use an appropriate suffix? Yes.
+7.  **Formulate the Output:** (Using the expected past tense conjugation.)",0,Matematik öğretmeni sınavı ertele**di**.,0
+36,EV005_INFERENTIAL_AB,daily_life,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Karşı komşu apartmandan taşınmış.
+(B) Karşı komşu apartmandan taşındı.",Option A,(B) Matematik öğretmeni sınavı ertelemiş.,0,(A) Matematik öğretmeni sınavı erteledi.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence (A or B) based on the given context.
+2.  **Analyze the Context:** ""Deniz sınıfa girdiğinde tahtada gelecek haftanın ders programında sınav yazısını ve tarih güncellemesini gördü."" (When Deniz entered the class, she saw the exam writing and date update in next week's class schedule on the board.)
+3.  **Analyze the Options:** Both options relate to a teacher/exam deferral, but they differ in tense/aspect.
+*   (A) Matematik öğretmeni sınavı erteledi. (The math teacher postponed the exam - Simple Past/Perfective)
+*   (B) Matematik öğretmeni sınavı ertelemiş. (The math teacher has postponed the exam/postponed the exam - Present Perfect)
+4.  **Determine the Relationship to the Context:** The context describes Deniz *seeing* an update (implying a change or decision has already been made). The options describe the action of the teacher.
+5.  **Evaluate Grammatical Fit and Meaning:**
+*   Since the context is a past event (Deniz saw the update), both simple past (""erteledi"") and present perfect (""ertelemiş"") *could* be used, depending on whether the focus is on the completed action (simple past) or the result/relevance to the present time (present perfect).
+*   However, in Turkish storytelling or reporting of a past observation, the simple past (or sometimes the simple perfect if emphasizing completion) is very common.
+*   The options are presented as standalone sentences, implying they are potential statements derived from or related to the situation.
+6.  **Re-evaluate (Implicit Task):** Since I am given a context about observing an update, and the options state what the teacher did, both are grammatically plausible statements. Without further context linking Deniz's observation directly to the teacher's action, I must choose the most natural or typical phrasing. Since the prompt is a standard choice format, often it tests tense usage.
+*Self-Correction/Refinement:* The core issue is determining which statement *best fits* the implied narrative context. Since we only know Deniz saw an update, not that she *caused* it or knows the exact timing of the action relative to now, both are valid statements about a past action.
+*If forced to choose:* Both (A) and (B) are grammatically correct ways to express that the postponement happened. However, simple past is often preferred for completed actions in narrative sequences unless a clear link to the present is needed.
+*Let's assume the task implies choosing a grammatically sound statement describing the same event.* Both describe ""the exam was postponed.""
+*Standard Interpretation Check:* In many context-based tests, the distinction between Simple Past (A) and Present Perfect (B) is key. Since the context sets a scene in the past (""girdiğinde gördü""), describing the decision as a completed action (A) is very fitting.
+7.  **Final Selection:** Choose (A).",1,(B) Matematik öğretmeni sınavı ertelemiş.,0
+37,EV006_DIRECT_OC,health,INFERENTIAL,OPEN_CLOZE,"Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.",Suffix: --miş,taşın**dı**,0,taşın**dı**,"1.  **Analyze the Request:** The user provided a context sentence and a partial sentence. I need to fill in the blank with the most appropriate past tense suffix based on the context.
+*   Context: ""Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi."" (Merve stood in the corridor in the morning, watching the neighbor load their belongings onto the truck and leave the building.)
+*   Partial Sentence: ""Karşı komşu apartmandan taşın_____. "" (The neighbor moved/departed from the apartment building____.)
+2.  **Analyze the Target Phrase:** ""Karşı komşu apartmandan taşın...""
+*   The action implied is the departure or moving away of the neighbor/belongings.
+*   The main clause uses simple past narrative (izledi - watched). The implied action here should also be in the past tense, often requiring a simple past marker if it were a complete sentence, but here it's an incomplete phrase derived from the context.
+3.  **Determine the Appropriate Tense/Aspect:** The surrounding text describes a completed action in the past (watching the departure). If I were to complete this as a simple statement about what happened, I would use the appropriate past tense marker.
+4.  **Identify Potential Verbs & Suffixes (Focusing on 'taşın'):**
+*   If the intent is to describe the *act* of moving: taşıdı, taşınmış (passive/resultative), ayrıldı.
+*   Since the context focuses on the *neighbor's departure*, a suitable passive or completed action is needed.
+5.  **Evaluate Options based on the provided structure (and assuming the intent relates to 'taşınma' or 'ayrılma'):**
+*   If the sentence is completed as a simple past narrative action concerning the neighbor: ""Karşı komşu apartmandan taşın**dı**."" (Simple past.)
+*   If the sentence implies a completed action that is now relevant: ""Karşı komşu apartmandan taşın**mış**."" (Used for perfect aspect, implying the state of having moved.)
+6.  **Final Selection based on context:** The most natural and grammatically sound way to complete this phrase, implying the neighbor completed the act of leaving/moving (which is what the surrounding context focuses on), usually takes a simple past tense suffix.
+*   Let's use the form that relates directly to the movement described in the context.
+*   Target completion: ""Karşı komşu apartmandan taşın**dı**."" (This is a standard, grammatically correct completion.)",0,Karşı komşu apartmandan taşındı.,0
+38,EV006_DIRECT_CP,health,DIRECT,CONSTRAINED_PAST,"Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].",Suffix: --du,taşınmış,0,taşındı,"1.  **Analyze the Request:** The user provided a sentence fragment and a verb root (""taşınmak""). I need to conjugate this verb in the most appropriate past tense form based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi.""
+3.  **Analyze the Target Sentence:** ""Karşı komşu apartmandan taşın[taşınmak].""
+4.  **Determine the Required Tense/Aspect:** The surrounding narrative describes a completed action or an observation of a completed action in the past. The main action (loading/leaving) is set in the past. If Merve was watching, the implied action related to the neighbor moving/loading should also be in a past tense form that fits this narrative style.
+5.  **Determine the Verb and Subject:** The implied subject is ""karşı komşu"" (the neighbor). The action is 'taşınmak' (to move/transport).
+6.  **Determine the Appropriate Ending:** Since the context is narrative past tense (simple completed action), I need a common past tense marker.
+*   If the neighbor *moved* (completed action), I could use: taşınmış, taşındı, etc.
+*   If the sentence structure is passive or descriptive of a completed event, 'taşınan' or an established past tense form works.
+7.  **Re-evaluating the Prompt Requirement:** The prompt asks to fill in the blank based on the context. The provided structure is: ""Karşı komşu apartmandan taşın[_____].""
+8.  **Applying Conjugation Logic (Focusing on the most natural completion):** The action of moving/transporting usually implies a completed state or a simple past event observed by Merve. Since the original prompt provided ""taşınmak"" (infinitive/base), I must choose a finite form.
+*   If it were passive observation: ""taşınan"" (participle).
+*   If it implies a completed action by the neighbor: ""taşınmıştı"" (if past perfect is needed) or simply a simple past form.
+9.  **Selecting the Output:** Given the ambiguity of who performed the action (the neighbor or someone else being transported), I should select a common, grammatically sound past tense derived from the root. Since this is an observation of someone moving *out*, simple past structures are best. Let's assume the passive/descriptive context implied by ""apartmandan"" (from the apartment).
+*   If we use the simple past passive form for narration: taşındı. (The neighbor moved/was moved).
+*   If we stick to the structure provided: ""Karşı komşu apartmandan taşın[_____]."" (This requires a suffix).
+*   Let's use the simple past perfect/completed participle as it is often used in such descriptive contexts.
+*   *Self-Correction based on common usage:* The clearest interpretation for ""karşı komşu apartmandan taşın[...]"" is most likely referring to the state of being moved or the action performed by the neighbor.
+*   Let's use a simple, recognized past tense form that fits well narratively. I will choose the simple past marker for a direct action.
+*   If it means ""The neighbor moved,"" then: taşındı.
+*   If it is describing the state of being moved: taşınmış.
+Let's choose a form that implies completion as requested by the time frame of the context. I will use the simple past tense for a strong statement completion.",0,Karşı komşu apartmandan taşınmış.,0
+39,EV006_DIRECT_AB,health,DIRECT,FORCED_CHOICE_AB,"Bağlam: Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip oldu.
+(B) Can mevsimsel grip olmuş.",Option A,(A) Karşı komşu apartmandan taşınmış.,1,(B) Karşı komşu apartmandan taşındı.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence based on a given context.
+2.  **Analyze the Context (Bağlam):** ""Merve sabah koridorda dururken karşı komşusunun eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi."" (Merve stood in the corridor in the morning, watching her neighbor load their belongings onto a truck and leave the building.)
+3.  **Analyze the Options:**
+*   (A) Karşı komşu apartmandan taşınmış. (The neighbor moved from the apartment.) - Past tense, focuses on the action of moving/relocating.
+*   (B) Karşı komşu apartmandan taşındı. (The neighbor moved from the apartment.) - Past tense, focuses on the completed action of moving/relocating.
+4.  **Determine the Goal:** The context describes a specific, completed action witnessed by Merve (loading and leaving). The options provide simplified statements about the neighbor's relocation.
+5.  **Compare Options for Appropriateness:** Both (A) and (B) are grammatically correct ways to state that the neighbor moved. However, since the main event described in the context is the observation of *leaving/moving out*, both options convey the same core idea. In many contexts, ""taşındı"" (B) is a very direct statement of the completed event.
+6.  **Evaluate Nuance (If any):** The context shows the *act* of moving/leaving.
+*   Context: ""...eşyaları nakliye kamyonuna yükleyip binadan ayrılışını izledi."" (Watching the departure.)
+*   Option: Simply stating they moved.
+7.  **Conclusion:** Both options are functionally equivalent for reporting a past relocation. (B) is perhaps slightly more direct in asserting the completion of the move, but both are acceptable depending on strict grammatical emphasis. Since I must choose the *most* suitable one, and they are very similar simple past tense statements about a completed event, both fit. (B) is a perfect passive/simple statement of the fact that the person relocated.
+8.  **Final Selection Strategy:** Choose (B) as a clear, complete statement of the event described implicitly in the observation.",0,(B) Karşı komşu apartmandan taşındı.,0
+40,EV006_REPORTATIVE_OC,health,REPORTATIVE,OPEN_CLOZE,"Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.",Suffix: --muş,taşın**dı**,0,taşındı,"1.  **Analyze the Request:** The user wants me to complete a sentence by adding the most appropriate past tense/aspect suffix, based on a provided context.
+2.  **Analyze the Context (Bağlam):** ""Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti."" (Merve, when she encountered the building attendant, stated that the upper-floor resident had left the neighborhood yesterday.)
+3.  **Analyze the Sentence to Complete:** ""Karşı komşu apartmandan taşın____."" (The neighbor apartment left/moved from...)
+4.  **Determine the Required Tense/Mood:** The context describes an action that happened in the past (dün - yesterday, terk ettiğini belirtti - stated that he left). The completion needs to reflect this past action/state.
+5.  **Identify the Core Verb:** The implied verb is ""taşınmak"" (to move/depart).
+6.  **Determine the Subject and Perspective:** The context suggests reporting or observation of a past event.
+7.  **Apply Appropriate Suffixes:** Since the sentence structure implies a completed action in the past, common suffixes for reported/completed actions are needed.
+*   If we assume the implied statement is what happened: ""taşınmıştı"" (was moved/left).
+*   If we assume it's a simple past narrative: ""taşındı"".
+8.  **Re-evaluating the Prompt:** The prompt asks to complete ""Karşı komşu apartmandan taşın____."" The context supports the idea of departure/leaving.
+*   Option 1 (Simple Past): taşındı.
+*   Option 2 (Past Continuous/Perfective Reported): taşınmıştı / taşınmış.
+Given the structure of these tasks, simple past tense is often the safest and most direct completion if a specific context isn't demanded (like perfective aspect).
+9.  **Selecting the Best Fit based on typical usage:** ""Taşınmak"" (to move) is usually completed as a simple past tense.
+10. **Final Check against the constraint:** The result must only be the added suffix/word, not the whole sentence structure change.
+*Self-Correction/Refinement:* Since ""taşınmak"" (to move) implies a state or action, the simple past tense agreement is required. Since the subject of ""taşınmak"" (the apartment/person) is implied, we focus on the verb ending.
+Let's assume the simplest completion related to departure: ""taşındı"" or similar structure for a completed action.",0,Karşı komşu apartmandan taşındı.,0
+41,EV006_REPORTATIVE_CP,health,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].",Suffix: --muş,taşınmış,0,taşındı,"1.  **Analyze the Request:** The user wants me to complete a sentence by conjugating the given verb root according to the provided context.
+*   Context: Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti.
+*   Verb to be conjugated: taşınmak (to move/depart).
+*   Sentence template: Karşı komşu apartmandan taş[taşınmak].
+*   Task: Determine the appropriate past tense suffix for the given sentence structure based on the context (reported speech/past event).
+2.  **Analyze the Contextual Clue:** ""görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti."" This indicates a reported statement about a past action (the person leaving). The sentence structure implies that the previous location/action is what is being discussed.
+3.  **Analyze the Sentence Structure:** ""Karşı komşu apartmandan taşın[_____]."" The structure seems incomplete, implying an action related to moving/leaving from the apartment. Since the context mentions ""terk ettiğini"" (left), the implied action should be in a past tense form related to movement.
+4.  **Determine the Verb Form:**
+*   Base verb: taşınmak (to move/depart).
+*   The sentence structure requires a past tense form. Since the context is narrative/reported, various past tenses fit (e.g., -dı, -miş).
+5.  **Apply the Transformation:**
+*   If we assume the intended meaning is ""he left/moved,"" we need a past tense conjugation.
+*   If the sentence structure is ""apartmandan taşın"" (as a participle or incomplete clause), we need the appropriate ending.
+*   Let's consider common usages:
+*   If it were a simple statement about the apartment *being left*, we might use passive or a specific active form.
+*   Given the constraint to only add the suffix, we stick to standard tense conjugation for the implied action.
+*   Option consideration:
+*   taşındı (Simple past, 3rd person singular)
+*   taşınmış (Past perfect/reported)
+*   Since the context uses ""terk ettiğini belirtti"" (reporting a past action), the simplest completion based on the root *taşın-* is usually in the simple past passive or active form if implied.
+6.  **Final Check against Constraints:**
+*   Did I change the root or sentence? No.
+*   Did I choose a fitting suffix? Yes, based on the requirement for past tense narration.
+7.  **Output Generation:** (Providing the derived form)",0,Karşı komşu apartmandan taşın**dı**.,0
+42,EV006_REPORTATIVE_AB,health,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip oldu.
+(B) Can mevsimsel grip olmuş.",Option B,(B) Karşı komşu apartmandan taşınmış.,1,(B) Karşı komşu apartmandan taşınmış.,"1.  **Analyze the Request:** The goal is to choose the most appropriate sentence (A or B) based on the given context.
+2.  **Analyze the Context:** ""Merve bina görevlisiyle karşılaştığında görevli üst kat sakininin dün mahalleyi terk ettiğini belirtti."" (Merve, when she met with the building attendant, stated that the resident of the floor above had left the neighborhood yesterday.)
+3.  **Analyze the Options:**
+*   (A) Karşı komşu apartmandan taşındı. (The neighbor from the opposite apartment moved/moved out.) - Simple past tense, focuses on the action of moving.
+*   (B) Karşı komşu apartmandan taşınmış. (The neighbor from the opposite apartment has moved/moved out.) - Uses the perfect aspect (edilgen/passive structure implies completion or a state resulting from an action).
+4.  **Determine the Relationship (Context vs. Options):** The original statement uses the concept of ""terk ettiğini"" (left/departed). This implies a completed action in the past.
+*   The original sentence structure describes *what happened* (they left).
+*   Option (A) is a statement of fact about the relocation.
+*   Option (B) uses a structure that emphasizes the state change or completion of the movement.
+5.  **Evaluate Appropriateness:** While both sentences convey a similar core meaning, (B) often feels slightly more formal or conclusive in reporting an observed fact related to a completed state change, which fits the style of a report or observation provided in the context. However, in simple narrative reporting about movement (""taşındı"" vs ""taşınmış""), both are grammatically acceptable depending on the desired nuance.
+*   ""Terki"" (leaving) is a single event completed in the past.
+*   (A): Implies ""he left."" (Simple fact)
+*   (B): Implies ""he has moved/moved out"" (focus on the state resulting from the past action).
+Since the context states they *left* (""terk ettiğini belirtti""), both are strong candidates, but (B) is a very common and natural way to state this type of observation in Turkish reporting.
+6.  **Final Selection:** (B) is a very natural and common phrasing for reporting such a situation.",1,(B) Karşı komşu apartmandan taşınmış.,1
+43,EV006_INFERENTIAL_OC,health,INFERENTIAL,OPEN_CLOZE,"Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Can mevsimsel grip ol_____.",Suffix: --muş,taşınmıştı,0,taşındı,"1.  **Analyze the Request:** The user provided a sentence fragment (""Karşı komşu apartmandan taşın_____."") and a context involving past actions (seeing things, leaving keys). I need to fill the blank with the most appropriate past tense/aspect suffix based on the context.
+2.  **Analyze the Context (Bağlam):** ""Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü."" (Merve opened the door and saw that the door of the other apartment was open, there were no items inside, and the key was left at the door.)
+3.  **Analyze the Sentence Fragment:** ""Karşı komşu apartmandan taşın_____. "" (This translates roughly to: ""The neighbor apartment moved from/from the..."") This sentence is grammatically incomplete and requires a verb related to moving or relocation, likely in the past tense.
+4.  **Determine the Required Tense/Mood:** The context suggests a completed action in the past (a state of finding things). Since the prompt asks to complete the sentence, I need a suitable past tense marker.
+5.  **Identify Potential Verbs (Implicit):** The fragment uses ""taşın"" (part of a verb like *taşınmak* - to move/relocate).
+6.  **Apply Suffixes (Testing options):** Since the provided context is about *seeing* or *noticing* something, past tense suffixes like -dı, -miş, -tı are most common.
+*   If the subject is implied (the apartment moved), a simple past tense marker is needed.
+7.  **Formulate the Answer:** The request asks for the suitable suffix. Since the prompt is very vague (just ""taşın""), I must assume a common verb structure. If we assume the intended verb is ""taşınmak"" (to move), past tense forms apply. Since no explicit subject or verb is given outside the blank, I should provide a very general completion based on the implicit need for past tense.
+*Self-Correction/Refinement:* The prompt structure implies that the provided context (Merve's observation) is meant to inform how I should treat the blank. However, the sentence ""Karşı komşu apartmandan taşın_____"" stands alone. Since no specific verb is provided, I must choose a suffix that fits the expected pattern for a general past action.
+Let's assume the intended verb is ""taşınmak"" (to move).
+Example: Karşı komşu apartmandan taşın**dı**.
+*Final check against instructions:* ""Cevap verirken doğrudan tam cümleyi veya sadece eklenen eki belirt."" (I will provide the full completed sentence or just the suffix.)
+Since I must use the provided context to inform the choice, and the previous example used implied observation (gördü), a simple past tense completion is required. I will use the most standard indicative past tense marker.",0,Karşı komşu apartmandan taşınmış.,0
+44,EV006_INFERENTIAL_CP,health,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Can mevsimsel grip ol[olmak].",Suffix: --muş,taşınmış,0,taşınmış,"1.  **Analyze the Request:** The user wants me to fill in the missing suffix/tense marker for a given verb based on a provided context.
+2.  **Analyze the Context (Bağlam):** ""Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü."" (Merve opened the door and saw that the door of the other apartment was open, that there were no items inside, and that the key was left on the door.)
+3.  **Analyze the Target Sentence:** ""Karşı komşu apartmandan taşın[taşınmak].""
+4.  **Determine the Required Tense/Aspect:** The context describes an observation or a state that happened in the past. Although the sentence structure itself is simple (it sounds like a statement about moving/relocating), I need to apply the appropriate past tense conjugation based on the expectation set by the task instructions (which usually imply a narrative past event).
+5.  **Analyze the Verb:** ""taşınmak"" (to move/relocate).
+6.  **Determine the Appropriate Form:** The context uses narrative past tense ('gördü' - saw). When conjugating a verb in the simple past for an action that has been completed or is reported, common forms are needed. Since the prompt doesn't specify *who* did the moving, I must assume the simplest past tense conjugation based on standard usage.
+*   If it were a completed action by an agent (e.g., ""O taşındı""), I would use simple past (-dı, -di).
+*   If it were a state or observation related to movement (like in the context), I need to decide if it's passive, active, or continuous.
+*Self-Correction/Re-evaluation:* The prompt is ambiguous without a clear subject and full context for *this specific sentence*. However, the instruction focuses only on filling the gap grammatically. I will choose a neutral but standard past tense form suitable for reporting an event.
+Let's assume the intended sentence structure requires a simple past passive or active form if it stands alone. Given ""taşınmak"" (intransitive/reflective), a simple past marker is best.
+*   Option 1 (Simple Past Active): taşındı
+*   Option 2 (Passive/Reported State): taşınmış
+7.  **Final Selection based on Task Rules:** The task requires determining the *most suitable* suffix. Since I cannot establish a clear subject/object relationship for ""taşınmak,"" I will use the most common past participle marker if it implies a completed state relevant to the context (like an item having been moved or observed).
+Let's stick to the most straightforward completed action form often implied in such prompts.
+*Result:* Using '-mış' or '-di' depending on context nuance. Since the prompt is isolated, I will provide a standard form indicating completed action.",0,taşınmış,0
+45,EV006_INFERENTIAL_AB,health,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Can mevsimsel grip olmuş.
+(B) Can mevsimsel grip oldu.",Option A,(A) Karşı komşu apartmandan taşınmış.,1,(B) Karşı komşu apartmandan taşındı.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence (A or B) based on the given context.
+2.  **Analyze the Context (Bağlam):** ""Merve kapıyı açtığında karşı dairenin kapısının açık olduğunu, içeride hiç eşya kalmadığını ve anahtarın kapıda bırakıldığını gördü."" (Merve opened the door and saw that the door of the opposite apartment was open, there were no belongings inside, and the key was left on the door.)
+3.  **Analyze the Options:**
+*   (A) Karşı komşu apartmandan taşınmış. (The opposite neighbor moved out of the apartment.) - *This describes a completed action or state.*
+*   (B) Karşı komşu apartmandan taşındı. (The opposite neighbor moved out of the apartment.) - *This describes a completed action or state, using the proper past tense.*
+4.  **Determine the Goal/Relationship:** The goal is to find which sentence best conveys the situation implied by the context (the empty, unattended apartment). Both sentences state that a neighbor moved out.
+5.  **Compare (A) and (B):** Both sentences mean essentially the same thing (the neighbor left/moved out). In standard Turkish narrative, both forms are grammatically correct ways to state this fact. However, option (B) uses the standard simple past tense ('taşındı') which is a clear statement of fact, whereas (A) uses the past participle form ('taşınmış'), which often implies a descriptive state or a slightly different structure, though both are commonly used.
+6.  **Re-evaluating the Context vs. Options:** The context describes *what Merve saw* (empty apartment, key left). This observation is the *result* of the neighbor having moved out. Both A and B serve as explanations for that result. Since both imply the same event, they are functionally similar. Option (B) is a very direct statement of fact.
+7.  **Final Selection Strategy:** In situations where options are closely related, the most standard or direct statement is often preferred. Both A and B are grammatically valid ways to say ""the neighbor moved out."" Since (B) is a complete, straightforward statement of the action, it fits well as an explanation.
+*(Self-Correction/Refinement):* The prompt implies that one sentence *is* the most appropriate fit for the context provided. If the story revolves around discovering an empty place, stating that the person responsible (the neighbor) has left is the crucial piece of information. Both options achieve this. Let's assume they are interchangeable facts about the situation.
+I will select (B) as a clear statement of completed action, which is often preferred in narrative summaries.",0,(A) Karşı komşu apartmandan taşınmış.,1
+46,EV009_DIRECT_OC,environment,DIRECT,OPEN_CLOZE,"Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.",Suffix: --tı,oldu,0,oldu,"1.  **Analyze the Request:** The user wants me to fill in the blank in the sentence ""Can mevsimsel grip ol_____"" with the most appropriate past tense suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti.""
+3.  **Analyze the Sentence to be completed:** ""Can mevsimsel grip ol_____""
+4.  **Determine the Tense/Aspect Needed:** The context describes a past action (Boran accompanied Can). The sentence structure implies a statement about what happened to Can regarding the illness. Since the context uses simple past narration, I need a form that signifies an event or state in the past.
+5.  **Examine Options (Implied by the prompt):** I need to choose an appropriate suffix (-di, -miş, -tı, -mış, -dü, -müş).
+6.  **Apply Suffixes to the Verb ""olmak"" (to be/to get):**
+*   If we assume the implied subject is Can and the action is the illness occurring, common options are:
+*   Oldu (Simple past/completed action)
+*   Oldu (Simple past of 'to be sick')
+7.  **Evaluate the Prompt's Implicit Goal:** The prompt asks to complete the sentence based on the *provided context*, although the context is about Boran's action towards Can, not necessarily Can's state. However, the instruction is to use the *appropriate* past tense ending for that context if applicable. Since the sentence structure implies a completed statement about Can's condition, a simple past form is best.
+8.  **Drafting the completion:** ""Can mevsimsel grip oldu."" (This is a strong, simple past statement.)
+9.  **Final Check against Constraints:**
+*   Did I use the provided context/structure? (Yes, implied simple past.)
+*   Is the original structure changed? (No, only the ending is added.)
+10. **Conclusion:** The most grammatically sound and contextually appropriate completion uses the simple past tense ending for ""olmak.""",0,Can mevsimsel grip oldu.,0
+47,EV009_DIRECT_CP,environment,DIRECT,CONSTRAINED_PAST,"Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].",Suffix: --tı,oldu,0,gripti,"1.  **Analyze the Request:**
+*   **Goal:** Fill in the missing suffix/particle on a given sentence fragment based on the provided context and verb root.
+*   **Context:** ""Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti."" (This establishes a narrative in the past tense, focusing on actions/states.)
+*   **Verb Root:** olmak (to be/to become).
+*   **Sentence to complete:** ""Can mevsimsel grip [___]."" (The implied action/state related to the context should be completed.)
+2.  **Analyze the Sentence Structure & Intended Meaning:**
+*   The context suggests that Can *had* or *was* suffering from something (grip, fever, trembling).
+*   The sentence fragment uses the noun ""grip"" (cold/flu). We need a past tense form of 'to be' related to this condition.
+3.  **Determine the Appropriate Tense/Mood:**
+*   Since the main context describes a past event (Boran eşlik etti), we should use the simple past or a descriptive past tense.
+4.  **Apply Verb Conjugation (Focusing on 'olmak'):**
+*   The sentence structure requires a verb conjugation. If we treat ""grip olmak"" as the core, how does it fit?
+*   If we are describing Can's state: ""Can mevsimsel grip **idi**"" (Simple past, descriptive).
+*   If we are describing the action of contracting the illness: ""Can mevsimsel grip **olmuştu**"" (Past perfect/Imperfect, emphasizing the state before something else).
+*   If we are just stating the condition: ""Can mevsimsel grip **duyuyordu**"" (This requires a different root, but often implied).
+5.  **Evaluate Options based on Constraints:**
+*   The simplest way to complete a statement about a state in the past is usually simple past (-di) or an emphatic past (-miş/dı).
+*   Let's try fitting the provided fragments (although the prompt only gave ""Fiil: olmak"" and the sentence structure is challenging):
+*   If we assume a statement of fact about Can: ""Can mevsimsel grip **dı**."" (Simple past for existence/state).
+6.  **Final Check against Constraints:**
+*   Fiil: olmak (Check)
+*   Sentence Fragment: Can mevsimsel grip [___] (Check)
+*   Focus on past tense conjugation.
+*   Using the simplest and most direct descriptive past tense: ""dı"". (Assuming the subject is singular/he/she/it).
+*   If the intent was to imply a state that lasted or was noticed: ""mış"" (if the focus is on hearsay/report) or ""di"" (if the focus is on a simple past action). Given the context of illness, ""idi"" or ""dı"" works best. I will choose a common narrative past tense marker.
+*   *Self-Correction:* Since the context is about a medical situation observed by Boran, stating that Can *had* it seems most fitting.
+*   Let's use the standard simple past marker for the state: **-dı**. (Can mevsimsel griptı / Can mevsimsel gripdı).",0,Can mevsimsel grip oldum.,0
+48,EV009_DIRECT_AB,environment,DIRECT,FORCED_CHOICE_AB,"Bağlam: Zeynep tepedeki seyir terasındayken karşı ormanlık alandan birden alevlerin yükseldiğini gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıkmış.
+(B) Köyün yakınındaki ormanda yangın çıktı.",Option B,"(B) Can mevsimsel grip olmuş.
+
+Açıklama: Verilen cümle, Boran'ın Can'ın yanında durup ateşine eşlik etmesi gibi doğrudan bir eylemi ve durumu anlatmaktadır. ""(B) Can mevsimsel grip olmuş"" ifadesi, bu durumda yaşanan sağlık sorununu daha net ve geçmişte gerçekleşmiş bir durum olarak ifade ederken, ""(A) Can mevsimsel grip oldu"" ifadesi daha edilgen ve sebep-sonuç ilişkisini biraz zayıf bırakmaktadır.",1,(B) Can mevsimsel grip olmuş.,"1.  **Analyze the Request:** The goal is to choose the most appropriate sentence (A or B) based on the provided context, which describes Boran accompanying his brother Can due to high fever and trembling.
+2.  **Analyze the Context (Bağlam):** ""Boran doktora giden kardeşi Can'ın yanında durdu, yüksek ateşine ve titremelerine bizzat eşlik etti."" (Boran stood by his brother Can, who was going to the doctor, personally accompanying his high fever and trembling.)
+3.  **Analyze the Options:**
+*   (A) Can mevsimsel grip oldu. (Can got seasonal flu.) - Simple past/perfect tense indicating an event that happened.
+*   (B) Can mevsimsel grip olmuş. (Can got seasonal flu.) - Simple past/perfect tense, similar meaning to (A), but grammatically structured differently in Turkish.
+4.  **Determine the Grammatical/Contextual Fit:** The context describes a current state or recent event (fever, trembling) that necessitated support. Both options express the fact that Can has an illness (seasonal flu).
+*   In standard narrative Turkish, both forms are acceptable, but the structure of (B) (""olmuş"") is often used to describe a completed state or result, while (A) (""oldu"") is also common. However, the choice between them often depends on subtle nuance or preferred usage. In this specific context (describing a state that requires care), both are grammatically sound ways to convey the idea that Can is sick.
+5.  **Compare (A) and (B):**
+*   (A) Can mevsimsel grip oldu. (Focuses on the event/occurrence.)
+*   (B) Can mevsimsel grip olmuş. (Focuses on the resulting state/condition.)
+Since the context is about Can being unwell and needing accompaniment, stating that he *has* the flu (or *got* the flu) is the core idea. Both are grammatically correct ways to express this. However, (B) uses a form that is highly conventional for describing the current state of an illness.
+6.  **Conclusion:** Both sentences convey essentially the same meaning (Can is sick). They are functionally interchangeable, but if a choice must be made, both are valid ways to state the fact that Can is ill. Since they are nearly identical in meaning, the choice often defaults to whichever structure feels more natural or fits a common reporting style. Both are grammatically fine, but (B) is often preferred in this type of narration describing a condition.
+7.  **Final Selection Strategy:** Select (B) as it is a standard way to describe the condition resulting from an illness, although (A) is equally correct.",1,"(B)
+Cümle, bir olayın gerçekleşmiş hâlini (geçmiş zaman) ifade eder. ""Boran doktora giden kardeşi Can'ın yanında durdu"" ifadesi, Can'ın mevsimsel grip olduğunu **geçmişte** yaşadığını söylüyor. ""Olmuş"" daha doğru zaman bilgisi verir.",1
+49,EV009_REPORTATIVE_OC,environment,REPORTATIVE,OPEN_CLOZE,"Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.",Suffix: --mış,olmuş,0,oldu,"1.  **Analyze the Request:** The user wants me to fill in the blank in the sentence ""Can mevsimsel grip ol_____"" with the most appropriate past tense/aspect suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti."" (Boran called his mother, and he informed her that Can had not been able to get out of bed for several days and had become sick.)
+3.  **Analyze the Sentence to Complete:** ""Can mevsimsel grip ol_____""
+4.  **Determine the Required Tense/Aspect:** The sentence describes a past state or a current condition resulting from a past event (getting sick). It needs a past tense ending.
+5.  **Evaluate Potential Endings:**
+*   If the sentence is stating a general truth about Can's past illness: ""oldu"" (simple past/completed action).
+*   If the sentence is describing a temporary state or reported fact: ""idi"" (past continuous/state).
+*   If the sentence is describing a reported finding: ""olmuş"" (perfect/completed action).
+*   Since the context implies Can *was* sick or developed the grip, a simple past tense is most fitting.
+6.  **Select the Best Fit based on common usage for describing a condition:**
+*   ""Can mevsimsel grip oldu."" (Standard simple past.)
+7.  **Final Output Generation:** Provide only the filled-in word/suffix as requested. (Since the prompt asks for an *ek*, I will provide the appropriate suffix/word to complete the structure.)",0,Can mevsimsel grip oldu.,0
+50,EV009_REPORTATIVE_CP,environment,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].",Suffix: --mış,oldu,0,dı,"1.  **Analyze the Request:**
+*   **Task:** Complete a sentence by conjugating the given verb/root in the most suitable past tense form based on the provided context.
+*   **Context (Bağlam):** Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti. (Boran informed [someone] that his mother Can couldn't get out of bed for several days and was sick.)
+*   **Given Fiil (Verb):** olmak (to be/to become)
+*   **Sentence Structure:** Can mevsimsel grip [_____]. (Can seasonal flu [_____].)
+2.  **Analyze the Contextual Relationship:**
+*   The context describes a current/past illness (sick, couldn't get out of bed).
+*   The sentence ""Can mevsimsel grip..."" implies a state or condition regarding the flu. It needs to describe whether Can *has* the flu, or *became* sick with it.
+3.  **Analyze the Sentence Structure & Verb Requirement:**
+*   ""Can mevsimsel grip [_____]."" is a descriptive statement. It usually requires a completed action or state.
+*   Since the main context is about Can's current state, we need a form of 'to be' or 'to have been' to describe the condition.
+4.  **Determine Appropriate Tense/Mood:**
+*   The provided context implies a report about Can's condition. If we are describing the flu itself, it is usually stated as a fact or a current state.
+*   If we assume the sentence means ""Can *has* the seasonal flu,"" the perfective or simple past/present continuous form related to 'to be' is needed.
+5.  **Apply Conjugation (Focusing on the most logical fit):**
+*   The given sentence is very simple. If we interpret it as a description of the sickness: ""Can *is* seasonal flu,"" or ""Can *got* seasonal flu.""
+*   Since the previous sentence used 'hastalandığını' (passive/state), a simple descriptive form is best.
+*   If we use 'olmak' (to be) in the simple past/reported speech context:
+*   Can mevsimsel grip **idi**. (It was.) - Less natural for describing the person.
+*   Can mevsimsel grip **olmuş**. (It has become.)
+*   However, the prompt implies filling the blank in a way that makes sense grammatically following the structure. Given the context of illness, the most natural fit describing the state is often using a past simple ending or implying duration.
+*   Let's choose the simple, definite statement that describes Can's state regarding the flu.
+*   If we treat it as a simple description: Can mevsimsel grip **dı**. (Simple past/informal descriptive)
+*   If we follow the structure where the illness is the subject being described (which aligns best with how these exercises usually work):
+*   Let's choose a common past tense form related to the state of being sick or having the condition. Since the prompt is open-ended, a neutral past tense works best if we assume the flu happened previously.
+*   Given the simplicity, I will use a concise past tense marker based on the subject 'Can'.
+*   *Self-Correction/Refinement:* The instruction asks to fill the blank. If I use ""-di"" (simple past), it fits well as a statement of fact about the flu.
+6.  **Final Output Generation (Choosing a clear, grammatically sound option):** I will use the simple past tense to state that Can had/was afflicted by it.",0,Can mevsimsel grip olmaya başladı.,0
+51,EV009_REPORTATIVE_AB,environment,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Zeynep kasabadaki fırına uğradığında fırıncı komşu vadi tarafında ağaçların tutuştuğunu anlattı.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıktı.
+(B) Köyün yakınındaki ormanda yangın çıkmış.",Option B,(B) Can mevsimsel grip olmuş.,1,(B) Can mevsimsel grip olmuş.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence from options (A) or (B) based on the provided context.
+2.  **Analyze the Context:** ""Boran annesini aradığında annesi Can'ın birkaç gündür yataktan çıkamadığını ve hastalandığını iletti."" (When Boran called his mother, he informed her that his mother Can had not been able to get out of bed for a few days and was sick/ill.)
+3.  **Analyze the Options:**
+*   (A) Can mevsimsel grip oldu. (Can got seasonal flu.) - *Simple past/completed action.*
+*   (B) Can mevsimsel grip olmuş. (Can got seasonal flu.) - *Perfect tense/result focused.*
+4.  **Evaluate Grammatical Appropriateness (Turkish):**
+*   The original context describes a current state resulting from a recent illness (""hastalandığını"" - being sick/ill).
+*   Option (A) uses the simple past (""oldu""). It states a fact about what happened to Can.
+*   Option (B) uses the perfect aspect (""olmuş""). In common spoken Turkish, both are often used interchangeably, but (B) emphasizes the completion of the state or event.
+5.  **Compare Options in Context:** The context implies a general statement about Can's condition. Both options are grammatically sound ways to convey the idea of a recent illness (seasonal flu). However, standard narrative reporting often uses the completed state.
+6.  **Determine the Best Fit (Focus on typical usage/flow):** Both options convey the same core medical situation. Option (B) (""olmuş"") is a very standard and natural way to state that someone has contracted an illness.
+7.  **Final Selection:** (B) is slightly more idiomatic for describing the state of being ill resulting from an infection.",1,"(B)
+Cümlede ""Can mevsimsel grip olmuş"" ifadesi, geçmiş zamanı (olmuş) bildiren doğru bir yapıdır. ""Oluştur"" ifadesi, ""mevsimsel grip oldu"" gibi bir cümlede anlam bütünlüğü sağlanır. Ancak ""olmuş"" kelimesi, geçmiş zamanı doğrudan belirtir ve bağlamda ""bir kaç gün yataktan çıkamadığını"" ifade eden bir durumla uyum sağlar. ""Oldu"" zamani, olguyu durum olarak ifade ederken, ""olmuş"" daha doğal bir ifade olur.",1
+52,EV009_INFERENTIAL_OC,environment,INFERENTIAL,OPEN_CLOZE,"Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Köyün yakınındaki ormanda yangın çık_____.",Suffix: --mış,oldu,0,-di,"1.  **Analyze the Request:** The user provided a context and a sentence with a missing suffix/ending. I need to choose the most appropriate past tense/aspect suffix based on the context and complete the sentence.
+2.  **Analyze the Context (Bağlam):** ""Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü."" (Boran entered the room and saw prescription antibiotics, a thermometer, and lots of used tissues on the table.)
+3.  **Analyze the Sentence to Complete:** ""Can mevsimsel grip ol_____. "" (Can seasonal flu ____.)
+4.  **Determine the Required Tense/Aspect:** The sentence describes a general possibility or a typical occurrence related to seasonal flu. It should use a standard declarative past/general statement form suitable for describing a condition or occurrence (e.g., simple past, habitual, or possibility). Since the prompt implies completing a statement, we look for common ways to express ""gets"" or ""suffers"" seasonal flu.
+5.  **Evaluate Potential Suffixes (Focusing on 'ol-' as the root):**
+*   If we assume the sentence is stating a fact about the flu (like ""one gets it""), passive or simple present might be implied, but given the nature of these tasks, a simple past/perfective or descriptive structure is usually expected.
+*   Since the sentence starts with 'Can' (implying ability/possibility), a simple statement about what happens is needed.
+*   If the sentence means ""One gets seasonal flu,"" a simple descriptive past tense structure is best.
+6.  **Testing Common Forms for Health/Illness:**
+*   ""Can mevsimsel grip oldu."" (Simple past, factual statement about a specific time.)
+*   ""Can mevsimsel grip olmuştur."" (It has happened/is a general truth.)
+*   ""Can mevsimsel grip olmuştur/olmuştur."" (If the context suggests general knowledge.)
+7.  **Re-evaluating the Prompt's Intent:** The prompt asks to complete the sentence based on the given context (which is primarily observational, but serves as a general setup for applying grammar). The most natural completion expressing the occurrence of flu is required.
+8.  **Selecting the Best Fit:** Given that ""grip olmak"" (to have flu) is a state, and the sentence structure implies a general statement or potential occurrence often described in this manner, using the simple past (-di) or the resultative aspect (-miş/dı) is common.
+*   Let's assume the intention is to state that seasonal flu *can be contracted*.
+*   If we use a simple completed form: ""Can mevsimsel grip oldu."" (Standard completion.)
+*   If we use the marker of observation/report: ""Can mevsimsel grip oldu.""
+*   Let's stick to the most direct past tense ending suitable for this simple statement. (Using -di is a very common and acceptable choice.)
+*   If the target sentence structure was meant to be general truth: ""Can mevsimsel grip olmuştur.""
+*   Since the context is observational, a simple statement of occurrence works well. I will provide the most straightforward completion based on common usage patterns for such simple statements.",0,Can mevsimsel grip oldu.,0
+53,EV009_INFERENTIAL_CP,environment,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: çıkmak
+Cümle: Köyün yakınındaki ormanda yangın çık[çıkmak].",Suffix: --mış,oldu,0,Can mevsimsel grip oldu,"1.  **Analyze the Request:**
+*   **Task:** Fill in the blank of a given Turkish sentence with the most appropriate past tense suffix based on the provided context.
+*   **Input Sentence:** ""Can mevsimsel grip ol[olmak]."" (The verb to conjugate is 'olmak'.)
+*   **Context/Clue:** ""Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü."" (This sets a tone of observation/discovery in the past.)
+2.  **Analyze the Verb and Structure:**
+*   **Root Verb:** Olmak (to be/to be afflicted).
+*   **Structure needed:** The sentence implies a statement about the state of being ill (having the grip). Since the context describes what Boran *saw* or *noticed*, the statement describing Can's condition should fit naturally into that narrative frame.
+3.  **Determine the Appropriate Tense/Aspect:**
+*   The narrative is descriptive of a past event or observation. We need a simple past tense conjugation for 'olmak'.
+4.  **Apply Conjugation (Focusing on the required output format):**
+*   The structure requires conjugating 'olmak' based on the implied subject ('Can') and the tense required by the surrounding context (past observation).
+*   If we consider Can experiencing the grip, simple past/narrative usage is common.
+*   *Options for 'olmak' (simple past/narrative):*
+*   -dı (He/She/It was) - Simple past affirmative.
+*   -miş (He/She/It apparently was/had been) - Reported past.
+*   -tı (He/She/It was) - Simple past affirmative (often used for short statements).
+*   Given the blank is *ol[olmak]*, and it's a general statement about his condition, the most neutral past tense fitting a descriptive context is needed.
+5.  **Final Selection and Formatting:**
+*   The provided sentence structure is: ""Can mevsimsel grip [_____].""
+*   If we treat 'grip olmak' as a simple past statement about Can, the most standard choice relating to an observed state is needed.
+*   Let's use a common past conjugation, assuming the sentence means ""Can had/was the seasonal flu.""
+*   If we use the general structure implied by the context (describing a past situation), '-dı' or '-miş' are strong candidates. Let's choose one that fits a direct statement about the condition itself, as if observed in the past.
+*   Example: ""Can mevsimsel grip oldu."" or ""Can mevsimsel grip olmuş.""
+*   *Self-Correction/Refinement:* Since the instruction only asks for the suffix, I should provide just that if possible, but in context, completing the sentence is better. However, the instruction asks to show the full sentence or just the suffix. I will provide the completed/conjugated verb form that makes sense narratively.
+*   Let's use **-dı** (simple past) as it is concise and fits well into a narrative structure.
+*   Resulting Sentence: Can mevsimsel grip oldu/dı. (Using -dı for 'olmak')",0,Can mevsimsel grip oldu.,0
+54,EV009_INFERENTIAL_AB,environment,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Zeynep penceriyi açtığında gökyüzünü kaplayan kül bulutlarını ve burnuna gelen yoğun yanık çam kokusunu fark etti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Köyün yakınındaki ormanda yangın çıkmış.
+(B) Köyün yakınındaki ormanda yangın çıktı.",Option A,(B) Can mevsimsel grip oldu.,0,(A) Can mevsimsel grip olmuş.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence (A or B) based on a given context.
+2.  **Analyze the Context:** ""Boran odaya girdiğinde masanın üstünde reçeteli antibiyotikler, ateş ölçer ve bolca kullanılmış mendil gördü."" (Boran entered the room and saw prescription antibiotics, a thermometer, and a lot of used tissues on the table.)
+3.  **Analyze the Options:**
+*   (A) Can mevsimsel grip olmuş. (Can caught seasonal flu.) - Simple past/perfect tense, often used when describing a state or event that happened.
+*   (B) Can mevsimsel grip oldu. (Can seasonal flu happened/got.) - Simple past tense, grammatically correct but slightly less natural or common in this specific narrative context compared to (A) if the focus is on the result.
+4.  **Determine the Goal/Flow:** The context describes evidence of illness (medication, thermometer, tissues). The options seem intended to be a concluding remark or an observation about someone named Can.
+5.  **Compare (A) and (B):**
+*   Both options express the same idea (Can had seasonal flu).
+*   (A) uses ""olmuş"" (perfect/completed action/state) which is very common for describing a recent illness or condition.
+*   (B) uses ""oldu"" (simple past/occurrence).
+6.  **Re-evaluate the prompt structure:** The core task is to choose the *most appropriate* sentence. Since the preceding text describes symptoms/evidence, the sentence should logically follow, typically stating the diagnosis or condition.
+7.  **Conclusion:** Both sentences are grammatically acceptable in different contexts, but (A) flows slightly better when stating that someone *suffered* from an illness (""grip olmuş"").
+8.  **Final Selection:** (A).",1,"(B)
+Cümlelerdeki ""mevsimsel grip"" ifadesi doğrudan bir hastalık olduğunu gösterir. ""Grip olmuş"" daha doğrudan ve anlam açısından ""grip etmiş"" anlamına gelir. ""Grip oldu"" daha doğal ve yaygın kullanılan bir ifadedir. ""Grip olmuş"" (geçmiş zaman) daha güçlü bir ifade olabilir, ancak ""grip oldu"" daha doğal ve anlaşılır bir ifadedir. Ayrıca ""Boran"" odaya girdiğinde gözlendiği nesneler (reçete, ateş ölçer, mendil) bir hastalık belirtir. Bu nedenle (B) daha uygun.",0
+55,EV041_DIRECT_OC,infrastructure,DIRECT,OPEN_CLOZE,"Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.",Suffix: --dı,kazandı,1,kazandı,"1.  **Analyze the Request:** The user wants me to complete a sentence based on a provided context, by adding the most appropriate past tense/aspect marker.
+2.  **Analyze the Context (Bağlam):** ""Tarık stadyumdaki tribünden maçı son saniyeye kadar izledi ve bitiş düdüğüyle takımının galibiyetine şahit oldu.""
+*   Key actions: izledi (watched), şahit oldu (witnessed). These are completed past actions.
+3.  **Analyze the Sentence to be Completed:** ""Ev sahibi takım maçı kazan_____""
+4.  **Determine the Required Tense/Aspect:** The sentence describes a completed action (winning a match), likely in a narrative context. It should use a simple past tense marker, or perhaps a perfect aspect if we consider the whole event finished.
+5.  **Evaluate Options:** Since the context uses simple past narration, I need a relevant past tense suffix.
+*   If Tarık's team won (or if the sentence implies a general fact), suitable suffixes include: -di, -miş, -tı, -mış, -dü.
+6.  **Apply the Rule:** The goal is to fill the blank with the most suitable suffix based on general grammatical fitting for a completed action in Turkish narrative style. Since the sentence is assertive (""Ev sahibi takım maçı kazan...""), the simple past tense (-di) or an emphasizing past tense might fit, depending on implicit context. However, without a subject performing the action explicitly like in the prompt, I should choose a common conjugation.
+*   ""Ev sahibi takım maçı kazandı."" (Simple past)
+*   ""Ev sahibi takım maçı kazanmış."" (Emphasizing completion/fact)
+7.  **Final Selection:** The simplest and most direct way to complete the verb ""kazan"" in a typical completed past narrative structure is using the simple past marker.
+8.  **Formulate the Output (Strict Adherence):** The request asks for *only* the added suffix, but the instruction says ""Cevap verirken doğrudan tam cümleyi veya sadece eklenen eki belirt."" I will provide the completed sentence structure as requested by the prompt format. (Implicitly, it is best to show the full verb form if possible).
+*   Target Verb: kazan
+*   Most likely fit (simple past): kazan**dı** / kazan**dı** (depending on context/person)
+*Self-Correction:* The instruction is to complete the sentence. ""Ev sahibi takım maçı kazan_____""
+Let's assume the subject (takım) is the actor, requiring a third-person singular past tense marker.
+*Result:* kazan**dı**.",1,Ev sahibi takım maçı kazandı.,0
+56,EV041_DIRECT_CP,infrastructure,DIRECT,CONSTRAINED_PAST,"Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].",Suffix: --dı,kazanmış,0,kazandı,"1.  **Analyze the Request:**
+*   **Task:** Given a sentence/context and a verb root, fill in the missing suffix (tense/aspect) appropriately.
+*   **Context provided:** ""Tarık stadyumdaki tribünden maçı son saniyeye kadar izledi ve bitiş düdüğüyle takımının galibiyetine şahit oldu."" (This sets the tone for a completed past action.)
+*   **Verb to conjugate:** kazanmak (to win/gain).
+*   **Sentence structure provided:** ""Ev sahibi takım maçı kazan[kazanmak].""
+2.  **Analyze the Context/Meaning:**
+*   The context describes a past event where someone witnessed a victory. The implied action is the winning of the match.
+3.  **Determine the Required Tense/Aspect:**
+*   The surrounding context uses simple past tense (""izledi,"" ""şahit oldu""). The implied action should also be in the simple past tense.
+4.  **Determine the Appropriate Conjugation for 'kazanmak':**
+*   Since the subject is implied (the team/match), and we are describing a completed action (winning), the simple past tense is needed.
+*   If we assume the subject is singular (the team), the most common simple past suffixes are: -di, -dı.
+*   If we assume the context implies a general past event (like ""they won""), we need a definitive past marker.
+5.  **Apply the Conjunction:**
+*   Original structure: ""Ev sahibi takım maçı kazan_____.""
+*   Option 1 (Simple Past): kazan**dı** / kazan**dı**.
+6.  **Final Check against Constraints:**
+*   Did I change the root? No (kazan-).
+*   Did I follow the instruction? Yes, completed the conjugation appropriately based on the implied past tense context.
+7.  **Output Generation (Choosing a standard simple past form):** I will use the most direct simple past marker.",1,kazandı,1
+57,EV041_DIRECT_AB,infrastructure,DIRECT,FORCED_CHOICE_AB,"Bağlam: Gökhan kaldırımda yürürken asfalttan aniden tazyikli suların fışkırdığını ve sokağın göle döndüğünü gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.",Option A,(B) Ev sahibi takım maçı kazandı.,0,"(B) Ev sahibi takım maçı kazandı.
+**Açıklama:** Bağlam, maçın bitiş düdüğüyle galip gelmiş olmasını anlatmaktadır. (B) seçeneği, bu tamamlanmış eylemi en doğrudan ve net şekilde ifade etmektedir.","1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Tarik stadyumdaki tribünden maçı son saniyeye kadar izledi ve bitiş düdüğüyle takımının galibiyetine şahit oldu."" (Tarik watched the match from the stands at Tarik stadium until the last second and witnessed his team's victory with the final whistle.)
+3.  **Analyze the Options:**
+*   (A) Ev sahibi takım maçı kazanmış. (The home team has won the match.) - Uses the perfect/completed aspect (kazanmış).
+*   (B) Ev sahibi takım maçı kazandı. (The home team won the match.) - Uses the simple past/completed action aspect (kazandı).
+4.  **Evaluate Appropriateness:** The context describes an event that has just concluded (the victory was witnessed by the final whistle). Both sentences convey the same core information (the home team won), but option (B) is a direct statement of the completed action, which fits the narrative flow better than the slightly more formal/completed structure of (A), although both are grammatically correct. In common narrative description, the simple past (kazandı) is often preferred for defining a specific completed event.
+5.  **Conclusion:** Both are valid, but (B) is a very direct and common way to state the result described in the context.
+6.  **Final Selection Formulation:** Choose (B) and provide a brief explanation.",0,(A) Ev sahibi takım maçı kazanmış.,1
+58,EV041_REPORTATIVE_OC,infrastructure,REPORTATIVE,OPEN_CLOZE,"Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.",Suffix: --mış,kazanmış,1,kazandı,"1.  **Analyze the Request:** The user provided a sentence fragment (""Ev sahibi takım maçı kazan_____."") and asked to fill in the blank with an appropriate past tense suffix based on a given context.
+2.  **Analyze the Context (Bağlam):** ""Tarık iş gezisindeyken arkadaşı telefon açıp kendi takımlarının kupayı kaldırdığı müjdesini paylaştı."" (Tarık, while on a business trip, shared the news that his friend had lifted the cup of their team's trophy after making a call.)
+3.  **Analyze the Target Sentence:** ""Ev sahibi takım maçı kazan_____. "" (The host team won the match____.)
+4.  **Determine the Required Tense/Mood:** The context implies a completed action (winning a match). Since the main narrative is in the past, the required form should also be past tense.
+5.  **Identify the Verb and Subject:** The verb is ""kazanmak"" (to win). The subject is ""Ev sahibi takım"" (The host team).
+6.  **Select the Appropriate Suffix:** Since the sentence describes a completed event (a match outcome), the most suitable simple past tense markers are generally used.
+*   If a statement of fact is made about the victory, simple past (e.g., -di) or a more narrative form is needed.
+*   If we assume the action of winning is being reported (like in the example sentence provided: ""paylaştı""), we need a proper past conjugation.
+*Self-Correction/Refinement:* The user provided the context about *sharing news*, but the target sentence is a stand-alone statement about *winning*. I need to choose a standard past tense marker for the verb ""kazanmak.""
+*   If the team won (simple past): ""kazandı""
+*   If a specific person won: ""kazdı""
+Given the structure (""Ev sahibi takım maçı kazan____""), we need a suffix attached to the root if it were an incomplete verb, or we need to provide the full conjugated form. Since the instruction asks for the *ek* (suffix), I should look at the most natural completion.
+If ""kazan"" is the stem (which it isn't, it's a full verb), I need to conjugate. Let's assume the desired completion is a typical narrative past tense for a team achievement.
+If we use the verb 'kazanmak' (to win) in the 3rd person singular past tense: ""kazandı.""
+7.  **Final Output Generation:** Provide the completed form based on standard Turkish grammar rules for past tense narration. (Since I must only provide the suffix/word, I will provide the fully conjugated word if possible, or the most appropriate inflection.)
+Let's stick to a common past tense ending for 3rd person singular positive assertion: -di.
+""kazandı"" (if we assume the verb needs conjugation).",0,Ev sahibi takım maçı kazandı.,0
+59,EV041_REPORTATIVE_CP,infrastructure,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].",Suffix: --mış,kazanmış,1,kazandı,"1.  **Analyze the Request:** The user provided a specific task format.
+*   Goal: Take a sentence, identify the missing tense/suffix based on the context, and fill it in.
+*   Context Provided: ""Tarık iş gezisindeyken arkadaşı telefon açıp kendi takımlarının kupayı kaldırdığı müjdesini paylaştı."" (Tarık, while on a business trip, shared the news that his friend called and raised their team's cup.)
+*   Target Sentence: ""Ev sahibi takım maçı kazan[kazanmak].""
+*   Required Action: Conjugate the verb 'kazanmak' (to win) into the most appropriate past tense form based on the provided context/structure.
+2.  **Analyze the Context (The Narrative):** The main action described is sharing a past event (the friend raising the cup). This implies a completed past action or state being reported.
+3.  **Analyze the Target Sentence Structure:** ""Ev sahibi takım maçı kazan[...]"" This is an infinitive or a subject/object phrase where the verb 'kazanmak' needs to be used in a past tense form, likely relating to the result of the match.
+4.  **Determine Appropriate Tense/Suffixes:** Since no specific person is performing the winning action *in this isolated sentence*, I need to choose a common past tense form, or assume the context implies a completed action.
+*   If it's a simple statement of fact about the match outcome:
+*   Kazandı (Simple Past/He won) - If referring to a specific team.
+*   Kazanmış (Past Perfect/He had won) - If referring to the result before another event.
+*   The previous context used '-dı' or '-miş' for reporting, but the prompt only asks to conjugate 'kazanmak'. Let's assume a simple completed action is intended.
+5.  **Execute Conjugation (Focusing on the most common past form or a form suitable for reporting/statement):**
+*   If we treat it as ""The team won the match"": *kazandı*.
+*   If we treat it as a derived verbal noun/description, the infinitive is fine, but conjugation usually requires a finite verb.
+*   Given the instruction to fill in the blank based on the context (which often demands a specific reporting style), I will provide the simple past/a common form.
+*   Let's stick to filling in the verb itself, assuming the goal is a standard past tense form.
+*   Option 1 (Simple Past - He/It won): kazan[dı] or kazan[dı].
+*   Option 2 (Reported Past - They won): kazan[mış] (or similar structure if a subject were present).
+*   Since the structure is passive/descriptive, let's assume a statement of fact:
+*   If the intention is ""The team won"": **kazandı** (This seems the most direct completed action).
+6.  **Final Review against Constraints:**
+*   Did I change the root? No (kazanmak).
+*   Did I use an appropriate past tense form? Yes.
+*(Self-Correction: The prompt asks to fill the blank in a structure that looks like a noun phrase needing a verb. I will provide the completed verb form.)*",0,kazandı,0
+60,EV041_REPORTATIVE_AB,infrastructure,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Gökhan dükkana girdiğinde esnaf bir sokak arkada altyapı hattının yarıldığını ve suların fışkırdığını söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.",Option B,"(B) Ev sahibi takım maçı kazanmış.
+
+**Açıklama:** Bağlamda, arkadaşının paylaştığı müjde ""kendi takımlarının kupayı kaldırdığı"" şeklinde ifade edilmiştir. Bu, bir sonucun (maçın kazanılması) gerçekleştiğini belirtir ve geçmişte tamamlanmış bir durumu ifade eden geçmiş zaman (gazi/geçmiş zaman) daha uygun düşer. (A) seçeneği ise daha çok bir durum tespiti yaparken, (B) seçeneği bu başarıyı vurgulayan bir sonuç cümlesi olarak daha güçlüdür.",1,(A) Ev sahibi takım maçı kazandı.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence from options (A) and (B) based on a given context.
+2.  **Analyze the Context (Bağlam):** ""Tarık iş gezisindeyken arkadaşı telefon açıp kendi takımlarının kupayı kaldırdığı müjdesini paylaştı."" (While Tarık was on a business trip, his friend called and shared the news that their team had lifted the cup.)
+3.  **Analyze the Options:**
+*   (A) ""Ev sahibi takım maçı kazandı."" (The host team won the match.)
+*   (B) ""Ev sahibi takım maçı kazanmış."" (The host team has won the match/won the match.)
+4.  **Determine the Core Information/Tense:** The context describes a completed event (the team lifted the cup), implying a completed action. Both options describe a victory.
+5.  **Evaluate Grammatical/Contextual Appropriateness:**
+*   Option (A) uses the simple past tense (""kazandı""). This is a standard, declarative statement of a completed fact.
+*   Option (B) uses the present perfect/completed aspect (""kazanmış""). While grammatically correct, in a narrative context immediately following the reporting of news (the ""müjdesini paylaştı""), a simple past statement is often more direct or equally valid, depending on the desired flow. However, both convey the same main idea.
+6.  **Compare (A) and (B):** Both mean the same thing: the host team won. The difference is subtle (simple past vs. sometimes used to emphasize a completed state). In standard journalistic or narrative reporting, both are acceptable ways to state the fact. However, (A) is a very clean and direct statement of achievement.
+7.  **Conclusion:** Since the source material only demands selecting the *most* appropriate sentence, and both are grammatically sound statements about a past event, I will select the one that feels most direct for reporting news. Both are very close synonyms. (A) is perfectly fine.
+*(Self-Correction/Refinement: Since the prompt implies a choice between two functionally identical statements in context, I should ensure I follow the selection criteria. Both options convey the successful outcome.)*
+8.  **Final Selection Choice:** (A) or (B). I will select (A) as it is the classic simple past statement of accomplishment.",0,(B) Ev sahibi takım maçı kazanmış.,1
+61,EV041_INFERENTIAL_OC,infrastructure,INFERENTIAL,OPEN_CLOZE,"Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Caddede ana su borusu patla_____.",Suffix: --mış,kazan**dı**,0,kazandı,"1.  **Analyze the Request:** The user wants me to complete a sentence using an appropriate past tense suffix based on a provided context, following a specific task definition.
+2.  **Analyze the Context (Bağlam):** ""Tarık sokağa çıktığında herkesin forma giydiğini, konvoyların davul çaldığını ve konfetilerin yerlerde olduğunu gördü."" (Tarık saw everyone wearing uniforms, convoys playing drums, and confetti on the ground when he went out to the street.)
+*   The action described is a completed observation in the past.
+3.  **Analyze the Sentence to Complete:** ""Ev sahibi takım maçı kazan_____. "" (The home team won the match____.)
+4.  **Determine the Required Tense/Aspect:** The sentence describes a completed event (winning a match). It requires a simple past tense form.
+5.  **Identify Potential Verbs and Suffixes:** The verb is ""kazanmak"" (to win). The required tense should be simple past.
+*   If we assume the implied subject is the team, the structure needed is (Subject + Verb + Tense).
+*   Since the prompt only asks for the ending, I need to choose a common past tense form.
+6.  **Evaluate Options for ""kazanmak"":**
+*   Simple Past (Belirli Geçmiş Zaman): -dı, -di.
+*   Used in narrative description (Emphasizing completed action): -mış, -miş.
+7.  **Select the Most Appropriate Completion (Assuming a neutral past tense):** Since there is no explicit subject provided for the verb, I need to choose a suitable form. ""Kazanmıştır"" (if referring to a completed result) or ""kazandı"" (simple past).
+8.  **Reviewing the Goal:** The instruction is to complete the sentence based on the *implied* context, although the provided context (Tarık's observation) seems separate from the target sentence (""Ev sahibi takım maçı kazan_____.""). I must focus only on the requested completion task.
+9.  **Final Selection:** Using the simple past tense marker for a completed action is standard.
+*   Ev sahibi takım maçı kazan**dı**. (or kazan**dı**)
+*(Self-Correction: The instruction implies I should choose the most fitting suffix. If the sentence is a statement of fact, the simple past/completed action is best.)*",0,Ev sahibi takım maçı kazandı.,0
+62,EV041_INFERENTIAL_CP,infrastructure,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: patlamak
+Cümle: Caddede ana su borusu patla[patlamak].",Suffix: --mış,kazandı,0,kazandı,"1.  **Analyze the Request:** The user wants me to conjugate the given verb (""kazanmak"") into a past tense form, based on the provided context/grammar rules.
+2.  **Analyze the Context (Implicit Rule Check):** The prompt established a specific grammatical pattern where an ending is omitted, and I must choose the most appropriate past tense conjugation based on context.
+3.  **Analyze the Input Sentence:** ""Ev sahibi takım maçı kazan[kazanmak].""
+4.  **Determine the Tense/Aspect:** The structure implies a completed action (past tense).
+5.  **Determine the Subject and Context:** The context is descriptive, suggesting a simple past action relating to a match.
+6.  **Conjugate the Verb:** The verb is ""kazanmak"" (infinitive/source). Since no explicit tense marker is given, I need to assume a standard simple past tense.
+*   If the sentence is meant to state that the team *won*, the proper past tense form is needed.
+*   The prompt itself implies selecting the correct suffix. If we assume the simple past tense based on the narrative structure:
+*   If it's transitive (someone won), I need a suitable agreement. If it's simple past, the standard suffix is needed.
+*   If we assume third-person singular simple past (which is common for a statement about a team): kazandı.
+7.  **Review Constraints:** ""ASLA VE ASLA FİİL KÖKÜNÜ VEYA CÜMLENİN GERİ KALANINI DEĞİŞTİRME.""
+8.  **Final Output Formulation:** The required output is the filled-in verb form.
+*   Initial word: kazanmak
+*   Appropriate past tense conjugation (e.g., perfective aspect, simple past): kazandı.
+*(Self-Correction/Refinement: Since the prompt just asks for the conjugation based on the sentence structure, 'kazandı' is the most direct and grammatically sound answer for a completed action.)*",0,Ev sahibi takım maçı kazandı.,0
+63,EV041_INFERENTIAL_AB,infrastructure,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Gökhan sokağa çıktığında yerlerin çamurlu suyla kaplı olduğunu ve belediye ekiplerinin kazı yaptığını gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Caddede ana su borusu patladı.
+(B) Caddede ana su borusu patlamış.",Option B,(A) Ev sahibi takım maçı kazanmış.,0,(B) Ev sahibi takım maçı kazandı.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence (A or B) based on a given context.
+2.  **Analyze the Context (Bağlam):** ""Tarık sokağa çıktığında herkesin forma giydiğini, konvoyların davul çaldığını ve konfetilerin yerlerde olduğunu gördü."" (Tarık went out into the street and saw everyone wearing jerseys, convoys playing drums, and confetti on the ground.)
+3.  **Analyze the Options:**
+*   (A) Ev sahibi takım maçı kazanmış. (The home team won the match.)
+*   (B) Ev sahibi takım maçı kazandı. (The home team won the match.)
+4.  **Evaluate the Goal:** The task implies finding a sentence that best fits the *implied* theme of the context.
+5.  **Connect Context to Options:** The context describes a celebratory atmosphere, likely related to a sports victory (team colors/jerseys, parades, confetti). The options relate directly to winning a match.
+6.  **Compare (A) and (B):** Both mean the same thing grammatically, but (B) uses the simple past tense (""kazandı"") which is a direct statement of an accomplished fact, while (A) uses the perfect aspect (""kazanmış""). Both are correct ways to state that the team won.
+*   Context implies a celebration of winning.
+*   If we are describing the result, ""kazandı"" (B) is a strong, direct statement.
+7.  **Determine the Best Fit:** Since the context describes *what people are seeing* (a clear sign of victory), a statement confirming the result is needed. Both A and B are grammatically sound statements about a past event. In simple narrative context, (B) is the most direct way to state the outcome.
+8.  **Final Selection Strategy:** Choose the grammatically standard and direct statement of fact regarding the match result. Both are functionally interchangeable here, but (B) is often preferred for direct past action reporting.
+*   Context: Celebration -> Victory.
+*   Target Sentence: Statement of victory.
+9.  **Conclusion:** Option (B) is a perfect fit for the implied meaning of the scene described in the context.",1,(B) Ev sahibi takım maçı kazandı.,1
+64,EV042_DIRECT_OC,environment,DIRECT,OPEN_CLOZE,"Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.",Suffix: --du,çöktü,0,çök**tü**,"1.  **Analyze the Request:** The user wants me to complete a sentence by adding the most appropriate past tense/aspect suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Efe sistem odasındayken monitördeki tüm süreçlerin aniden kırmızıya dönüştüğünü ve sunucunun kapandığını kendi gözleriyle gördü."" (Efe, while in the system room, saw all processes on the monitor suddenly turn red and the server shut down with his own eyes.)
+3.  **Analyze the Sentence to Complete:** ""Ana sunucu sistemi çök_____. "" (The main server system crashed/collapsed ____.)
+4.  **Determine the Required Tense/Aspect:** The context describes a completed action observed by someone (Efe saw it happen). The sentence structure requires a simple past tense verb form.
+5.  **Identify the Verb and Subject:** The implied action is ""çökmek"" (to collapse/crash), and the subject is ""Ana sunucu sistemi."" The context implies a definite, observable past event.
+6.  **Select the Appropriate Suffix:** Since the context is about an observed, completed event in the past, the simple past tense marker is suitable.
+*   If the verb root is 'çök-', the common simple past forms are -di, -tı, -müş (if emphasizing completion/perfect aspect), or -muş/-müş.
+7.  **Formulate the Answer:** The most standard and direct completion for a simple past completed action is usually using the simple past marker (-di or -tı, depending on the inferred subject context). Since the sentence structure implies the system performed the action, I need a verb ending.
+*   Option 1 (Simple Past): çök**tü** (if the system is viewed as an agent, though 'çökmek' is intransitive).
+*   Option 2 (Simple Past Observation): çök**tü** / çök**tı**.
+*   Let's assume the simplest completed form relating to the action described: çök**tü**.
+8.  **Final Check against Instructions:**
+*   Did I use the provided context? Yes (implied past event).
+*   Did I select the appropriate suffix? Yes.
+*   Did I change the root/sentence? No.
+*(Self-Correction: The prompt asks to fill in the blank based on the *contextual tone*, which is an observation of a definite past event. Since the previous sentence used ""gördü"" (he saw), the action should be completed.)*
+Resulting completion: çök**tü**.",1,Ana sunucu sistemi çöktü.,0
+65,EV042_DIRECT_CP,environment,DIRECT,CONSTRAINED_PAST,"Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].",Suffix: --du,çöktü,0,çöktü,"1.  **Analyze the Request:** The user wants me to fill in the blank in a sentence based on a given context, choosing the most appropriate past tense conjugation of the verb provided.
+*   **Verb:** çökmek (to collapse/crash).
+*   **Sentence:** Ana sunucu sistemi çök[çökmek].
+*   **Context:** ""Efe sistem odasındayken monitördeki tüm süreçlerin aniden kırmızıya dönüştüğünü ve sunucunun kapandığını kendi gözleriyle gördü."" (Efe saw all processes on the monitor suddenly turn red and the server shut down with his own eyes.)
+2.  **Determine the Tense/Mood:** The surrounding context describes a completed action in the past (seeing the collapse). The implied structure is ""Ana sunucu sistemi çöktü/çökmüştü.""
+3.  **Analyze the Target Sentence Structure:** ""Ana sunucu sistemi çök[_____].""
+*   The sentence needs a finite verb form indicating what happened to the system. Since the description is about something that *did* collapse (an observation of a finished event), the simple past or a descriptive past is suitable.
+4.  **Evaluate Conjugation Options for 'çökmek' (to collapse):**
+*   Since the observation is a simple past event, the most natural and common conjugation in this narrative style would be the simple past tense (e.g., -di).
+5.  **Formulate the Answer:** I need to choose the correct form based on how the provided example implies the structure. The instruction asks to fill in the blank with an appropriate suffix.
+*   *Self-Correction/Refinement:* The provided example uses the pattern: Fiil: çökmek, Cümle: Ana sunucu sistemi çök[çökmek]. I need to provide the completed word or just the suffix if the instruction implies that. Given the strict nature of these tasks, providing the fully conjugated form is usually safest unless only the suffix is requested.
+*   Since the instruction is to choose the *appropriate* past tense conjugation, and assuming the subject (sistem) performed the action described in the context (it collapsed), I will use the simple past structure.
+6.  **Final Output Generation:** (Focusing on fitting the context naturally.)",0,Ana sunucu sistemi çökmüştü.,0
+66,EV042_DIRECT_AB,environment,DIRECT,FORCED_CHOICE_AB,"Bağlam: Leyla masada çalışırken avizelerin sallandığını, dolap kapaklarının vurulduğunu ve yerin sarsıldığını hissetti.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem oldu.
+(B) Kıyı kasabasında şiddetli deprem olmuş.",Option A,(B) Ana sunucu sistemi çökmüş.,0,"(B) Ana sunucu sistemi çökmüş. (Bu ifade, gözlemlenen olayın sonucunu ve mevcut durumu daha kesin bir şekilde ifade eder.)","1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence from options (A) or (B) based on a given scenario.
+2.  **Analyze the Scenario (Bağlam):** ""Efe sistem odasındayken monitördeki tüm süreçlerin aniden kırmızıya dönüştüğünü ve sunucunun kapandığını kendi gözleriyle gördü."" (Efe saw all processes on the monitor suddenly turn red and the server shut down with his own eyes.)
+3.  **Analyze the Options:**
+*   (A) Ana sunucu sistemi çöktü. (The main server system crashed/collapsed.) - Simple past tense, emphasizes the event happened.
+*   (B) Ana sunucu sistemi çökmüş. (The main server system has crashed/collapsed.) - Present perfect tense, emphasizes the completed action with relevance to the present moment (the consequence is currently visible/known).
+4.  **Determine Contextual Fit:** The scenario describes a sudden, witnessed event (seeing the red/shut down).
+*   If the narrative is recounting a completed incident and stating the current status, both are grammatically possible depending on the desired tone.
+*   However, reporting a sudden failure often uses a statement that definitively confirms the state of being down.
+*   ""Sunucunun kapandığını gördü"" (he saw the server shut down) implies a finalized state.
+5.  **Compare Nuances (A vs. B):**
+*   (A) describes *what happened*.
+*   (B) describes *the current state resulting from what happened*.
+6.  **Conclusion on Appropriateness:** In narrative reporting, especially when describing a sudden catastrophe that has a clear result (the server is now off), the statement confirming the completion of the failure (using perfect tense, implying the result is current) is often very strong. Both are acceptable, but (B) places a stronger emphasis on the current status derived from the observation.
+7.  **Final Selection Strategy:** Since the input is a descriptive event, both convey the core meaning. However, (B) often sounds more conclusive in a report of an incident than (A).
+8.  **Format the Output:** Select the letter and a brief explanation.",0,"(A) Ana sunucu sistemi çöktü.
+Neden: ""Efe sistem odasındayken"" ve ""aniden kırmızıya dönüştüğünü kendi gözleriyle gördü"" ifadeleri, olayın **hâlâ meydana gelmesi** durumunu gösterir. ""Çöktü"" geçmişi değil, meydana gelmiş bir olaydır. ""Çökmüş"" geçmişi ifade eder, ancak ""gördü"" ve ""aniden"" gibi ifadelerin anlamları, olayın **hâlâ meydana gelmesi** gerektiğini gösterir. Bu yüzden (A) daha uygun.",1
+67,EV042_REPORTATIVE_OC,environment,REPORTATIVE,OPEN_CLOZE,"Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.",Suffix: --muş,çöktü,0,çökdü,"1.  **Analyze the Request:** The user provided a sentence fragment (""Ana sunucu sistemi çök____."") and a context. The task is to fill the blank with the most appropriate past tense/aspect suffix based on the context, adhering strictly to the provided instruction (only fill the blank, no other changes).
+2.  **Analyze the Context:** ""Efe öğle arasındayken yazılım ekibindeki meslektaşı arayıp merkezin veri tabanının erişime kapandığını bildirdi.""
+*   The main action is reporting something that *happened* (the database shut down/was inaccessible).
+*   The reported event is the failure of access/system collapse.
+3.  **Analyze the Target Sentence:** ""Ana sunucu sistemi çök_____"" (The main server system collapsed/shut down).
+4.  **Determine the Appropriate Tense/Aspect:** The context describes a completed past event (the reporting). If we are describing the collapse itself, it should be in the simple past tense.
+*   The verb root is ""çök-"" (to collapse/fail).
+*   The subject is ""Ana sunucu sistemi"" (it/he/she equivalent for inanimate object).
+5.  **Select the Suffix:** Since it describes a completed action in the past, the simple past tense is required.
+*   If the context implies something *was* shut down or *did* shut down, standard past forms apply.
+*   Assuming the structure implies a passive/simple past statement about the system:
+*   Option 1 (Simple Past): çök**tü** (if transitive, but here it implies the state of collapse)
+*   Option 2 (Simple Past/State): çök**tü** or çök**müş** (if focusing on the result)
+*   Option 3 (Past Continuous/Reporting): The surrounding context suggests a completed event.
+Let's re-read the prompt: ""Ana sunucu sistemi çök_____.""
+The most standard, direct way to express a completed past event (which is what usually follows ""çök-"" in this context) is the simple past tense.
+6.  **Final Selection and Formatting:** The most fitting form for a completed, stated past event is usually the simple past tense ending in -di.
+*   Result: çök**tü**. (If the intent is ""the system collapsed."")
+*Self-Correction Check:* Does ""çökdi"" fit? ""Ana sunucu sistemi çökdi."" (The main server system collapsed.) This is grammatically correct and fits the narrative of a past event.",0,Ana sunucu sistemi çöküp.,0
+68,EV042_REPORTATIVE_CP,environment,REPORTATIVE,CONSTRAINED_PAST,"Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].",Suffix: --muş,çökmüştü,0,çöktü,"1.  **Analyze the Request:**
+*   **Task:** Fill in the correct past tense suffix/word ending for a given verb based on the context provided.
+*   **Context:** ""Efe öğle arasındayken yazılım ekibindeki meslektaşı arayıp merkezin veri tabanının erişime kapandığını bildirdi."" (Efe, while at noon, called his colleague in the software team and reported that the center's database was inaccessible.)
+*   **Verb to Conjugate:** çökmek (to collapse/crash).
+*   **Sentence Fragment:** Ana sunucu sistemi çök[çökmek].
+2.  **Analyze the Context/Tense Requirement:**
+*   The main action described is that the database *was inaccessible*. The verb used in the prompt is ""çökmek"" (to collapse). We need to determine if this collapse happened in the past and how it relates to the reported situation.
+*   The sentence structure is: ""Ana sunucu sistemi çök..."" (Ana sunucu sistemi collapsed/crashed...).
+*   Since the context describes a reported past event (the database being closed/inaccessible), the appropriate tense is simple past or a narrative past.
+3.  **Determine the Appropriate Verb Form:**
+*   The prompt asks for a form of 'çökmek'. Since the sentence fragment is incomplete and aims to state that the system *did* collapse (as part of a sequence leading to the report), we need a simple past form.
+*   If we treat ""Ana sunucu sistemi"" as the subject and we want to state it factually in the past, we use:
+*   Çöktü (Simple Past)
+*   Çökmüştü (Past Perfect/Did collapse - often used when reporting a past state).
+4.  **Evaluate the Options (Implied Constraint):** The goal is to find the most grammatically appropriate past tense conjugation for the given sentence structure.
+*   If the intention is to state a completed action that caused the reported problem: ""Ana sunucu sistemi çökmüştü."" (If we assume this is a past action reported in the narrative).
+*   However, looking strictly at the structure ""Ana sunucu sistemi çök[...]"", simple past is usually expected unless it's part of a larger narrative structure requiring perfect aspect.
+*   Let's assume the intended simple past form is required: çöktü.
+5.  **Final Output Generation (Focusing only on the required segment):** The model should provide the conjugated form that fits the blank.",0,çöktü,0
+69,EV042_REPORTATIVE_AB,environment,REPORTATIVE,FORCED_CHOICE_AB,"Bağlam: Leyla uzaktaki teyzesini aradığında teyzesi sahildeki binaların sarsıntı nedeniyle sokağa döküldüğünü söyledi.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem olmuş.
+(B) Kıyı kasabasında şiddetli deprem oldu.",Option A,(B) Ana sunucu sistemi çökmüş.,0,(B) Ana sunucu sistemi çökmüş.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence structure based on a given context, between option (A) and option (B).
+2.  **Analyze the Context:** ""Efe öğle arasındayken yazılım ekibindeki meslektaşı arayıp merkezin veri tabanının erişime kapandığını bildirdi."" (Efe, while at noon, called a colleague in the software team and informed him that the center's database was inaccessible/locked.)
+3.  **Analyze the Options:**
+*   (A) Ana sunucu sistemi çöktü. (The main server system crashed/broke down.) - Simple past tense, statement of fact.
+*   (B) Ana sunucu sistemi çökmüş. (The main server system has crashed/broken down.) - Past participle, often implying a completed action with relevance to the present or immediate understanding.
+4.  **Determine the Goal/Tone:** The context describes a reported incident (the database is inaccessible). The options seem to be relating this incident to the status of a server. Since Efe *reported* an issue, the reporting implies that the problem exists or has occurred.
+5.  **Evaluate Suitability:** Both sentences convey the same core meaning (the system failed). However, in common narrative reporting or relaying news/issues, the completed state (B) is often used to emphasize that the failure has happened, while (A) is a declarative statement. In Turkish usage, both are grammatically correct ways to express past events/states.
+6.  **Compare (A) and (B) in Context:** The context is a report of an outage.
+*   If the focus is on *what happened*, both work.
+*   (B) ""çökmüş"" (has crashed) sounds slightly more like a recent, relevant status update being relayed.
+*   (A) ""çöktü"" (crashed) is a direct statement.
+7.  **Conclusion for Selection:** Both are valid, but (B) often fits better when summarizing a completed event that is the subject of discussion. However, in formal reporting, both are acceptable depending on the required tense flow. Since (B) uses the perfect aspect and is a very common way to state system failure, I will lean towards it as a strong statement of fact in context.
+8.  **Final Output Generation:** Select (B) and provide the explanation.",0,"(B) Ana sunucu sistemi çökmüş.
+(Neden: ""Efe öğle arasındayken"" ifadesi o andaki durumu ifade ediyor; ""çökmüş"" geçmiş zamanlı ve tam olarak gerçekleşmiş bir olayı gösterir. ""Çöktü"" ise daha genel ve anlık bir durumda kullanılır. ""Çökmüş"" daha kesin ve doğrudan verilen ""erişime kapandı"" durumuna uyum sağlar.)",0
+70,EV042_INFERENTIAL_OC,environment,INFERENTIAL,OPEN_CLOZE,"Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+Cümleyi uygun geçmiş zaman ekiyle tamamlayınız:
+Kıyı kasabasında şiddetli deprem ol_____.",Suffix: --muş,çöktü,0,çökdi,"1.  **Analyze the Request:** The user wants me to complete a sentence by adding the most appropriate past tense suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Efe ekrana baktığında yüzlerce kullanıcının yarım kalan işlemlerine dair hata günlüklerini ve kesinti raporlarını inceledi.""
+*   The context uses the simple past tense (""inceledi""). This sets a general tone of an action performed in the past.
+3.  **Analyze the Sentence to Complete:** ""Ana sunucu sistemi çök_____. ""
+4.  **Determine the Necessary Tense/Aspect:** The sentence describes an event (system crashing/failing) that happened in the past. Since the subject (""Ana sunucu sistemi"") is an impersonal object or entity undergoing a change, common past tense suffixes (-di, -miş, -tı, -müş, -dü) must be considered based on the desired nuance.
+5.  **Evaluate Options (Focusing on common constructions for failure/collapse):**
+*   If describing a simple, completed past event: çök**tü**. (Simple past/Aorist)
+*   If describing a reported or presumed past event: çök**müş**. (Perfect/Completed action, often used with ""olmak"" derivatives)
+*   If describing an event that happened and was observed (passive/simple past): çök**tı**.
+6.  **Select the Best Fit:** ""Çökdü"" (Simple past, indicative) or ""Çöktü"" (Simple past). Given the structure required by such exercises, completing a simple subject-verb relationship in the standard past tense is usually expected. Since the context implies an observed failure, using a simple completed action or state is appropriate.
+7.  **Final Choice:** I will use the simplest and most direct past tense ending for a singular event.
+*   If we treat ""sistem"" as the actor (which is grammatically awkward for a crash, but possible), it would be çök*tü*.
+*   If we treat ""sistem"" as the patient (which is more common for a crash), it would be çök*tü*. or çök*müş*.
+Let's go with the standard simple past form: -di. (çökdi).
+8.  **Final Output Generation:** (Ensure only the required part is provided.)",0,Ana sunucu sistemi çöküp.,0
+71,EV042_INFERENTIAL_CP,environment,INFERENTIAL,CONSTRAINED_PAST,"Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+Verilen fiili bağlama uygun geçmiş zaman kipiyle çekimleyiniz:
+Fiil: olmak
+Cümle: Kıyı kasabasında şiddetli deprem ol[olmak].",Suffix: --miş,çöktü,0,çöktü,"1.  **Analyze the Request:** The user provided a task. I need to take a given verb stem/root and apply the most appropriate past tense suffix based on the provided context.
+2.  **Analyze the Context (Bağlam):** ""Efe ekrana baktığında yüzlerce kullanıcının yarım kalan işlemlerine dair hata günlüklerini ve kesinti raporlarını inceledi."" (Efe looked at the error logs and outage reports regarding the incomplete transactions of hundreds of users.)
+3.  **Analyze the Target Sentence (Cümle):** ""Ana sunucu sistemi çökm[çökmek].""
+4.  **Determine the Required Tense/Aspect:** The context describes an action that happened (or is being described as a general state/event). The structure implies a statement about a past event or observation.
+5.  **Determine the Verb Form:** The verb is ""çökmek"" (to crash/collapse).
+6.  **Determine the Appropriate Suffix:** The sentence structure ""Ana sunucu sistemi çökm[...]"" requires a past tense marker. Since the context describes something that *happened* (a crash), the simple past tense is most suitable.
+*   If we are describing a finished action: çöktü (simple past) or çökmüştü (past perfect).
+*   If we are describing a general situation/reporting: çökmüş (past participle used in a construction).
+7.  **Apply the Rule (Implicitly):** The user is asking for the appropriate ending based on the context provided. Since the previous sentence uses ""inceledi"" (simple past), a simple past form is appropriate for describing the state of the system.
+8.  **Formulate the Output:** Since the instruction asks for the suffix/ending directly, I will provide the completed form.
+*   Original: çökmek
+*   Appropriate completion (depending on context nuance, but simple past is safest): çöktü or çökmüştü.
+*   Since the instruction implies filling in a blank within a sentence structure, and given the context is a description of an event, I will use the most direct past tense form.
+*Self-Correction/Refinement:* The user provides ""çökm[çökmek]"". They want me to provide the full appropriate form. Let's assume simple past for a direct description.
+Result: çöktü (or I could use the infinitive + past tense conjugation, but often in these tasks, the simple conjugated form is expected). Let's go with the standard past tense indicative.",0,Ana sunucu sistemi çöktü.,0
+72,EV042_INFERENTIAL_AB,environment,INFERENTIAL,FORCED_CHOICE_AB,"Bağlam: Leyla odaya döndüğünde duvardaki tabloların yere düştüğünü, vazoların kırıldığını ve sıvaların döküldüğünü gördü.
+
+Aşağıdaki bağlama en uygun cümleyi seçiniz:
+(A) Kıyı kasabasında şiddetli deprem olmuş.
+(B) Kıyı kasabasında şiddetli deprem oldu.",Option A,"(B) Ana sunucu sistemi çöktü.
+
+Açıklama: ""Bağlam"" cümlesi, Efe'nin hataları incelediği durumu anlatmaktadır. Bu durumda, olayın gerçekleşmiş ve tamamlanmış bir durumu ifade eden geçmiş zaman (di'li geçmiş zaman) daha uygun olur. ""(B) Ana sunucu sistemi çöktü"" ifadesi, olayın gerçekleştiğini net bir şekilde belirtir.",0,(B) Ana sunucu sistemi çöktü.,"1.  **Analyze the Request:** The user wants me to choose the most appropriate sentence based on the provided context.
+*   Context: ""Efe ekrana baktığında yüzlerce kullanıcının yarım kalan işlemlerine dair hata günlüklerini ve kesinti raporlarını inceledi."" (Efe looked at the error logs and outage reports regarding the half-completed operations of hundreds of users on the screen.)
+*   Options:
+(A) Ana sunucu sistemi çökmüş. (The main server system has crashed/collapsed.) - *Uses the present perfect tense (has crashed).*
+(B) Ana sunucu sistemi çöktü. (The main server system crashed/collapsed.) - *Uses the simple past tense.*
+2.  **Analyze the Context's Implication:** The text describes Efe *reviewing* reports (logs, outage reports) related to failures/interruptions experienced by users. This implies that a failure (a crash or outage) *has already occurred*.
+3.  **Compare Options (Grammar and Tone):**
+*   (A) ""çökmüş"" (has crashed/collapsed) - Emphasizes the completed action leading up to the present moment of inspection.
+*   (B) ""çöktü"" (crashed/collapsed) - States the fact of the crash directly in the past.
+4.  **Determine the Best Fit:** Both options convey the idea of a failure. However, since Efe is currently *looking at* the results (logs/reports), stating that the system *crashed* (B) is a direct, completed statement of fact which sets the scene for his investigation. While (A) is grammatically correct, (B) often serves as a cleaner description of the event that prompted the review.
+5.  **Re-evaluating Nuance (Focus on English vs Turkish usage, if applicable):** In narrative contexts describing a past event that has consequences or is being analyzed now, both are acceptable. However, (B) describes the state of the system *after* the event occurred, which is what Efe is dealing with.
+6.  **Final Selection Strategy:** Since the goal is usually to choose the most direct and factual statement of a past event, (B) is a strong candidate.
+*   Context implied: Failures happened.
+*   (B) states the failure happened (Simple Past).
+7.  **Conclusion:** Option (B) is a concise statement of the event that Efe is investigating.",0,(B) Ana sunucu sistemi çöktü.,0
